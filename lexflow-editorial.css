@@ -99,8 +99,13 @@
 .v2 .ui-spread>.screen:first-child { margin-top:clamp(24px,6.3vw,93px); }
 .v2 .screen .media-link { background:#f0eee3; }
 .v2 .screen.focus .media-link { background:radial-gradient(ellipse at 50% 15%,#f9faf1,#dfe9dc); }
-.v2 .screen.focus .pin { opacity:.63; }
-.v2 .ui-spread[data-focus="0"] .pin:nth-of-type(1),.v2 .ui-spread[data-focus="1"] .pin:nth-of-type(2),.v2 .ui-spread[data-focus="2"] .pin:nth-of-type(3) { opacity:1;background:#224a34;box-shadow:0 0 0 3px #f4ffef; }
+.v2 .screen.focus .pin { background: #3c594c; }
+.v2 .ui-spread[data-focus="0"] .pin:nth-of-type(1),
+.v2 .ui-spread[data-focus="1"] .pin:nth-of-type(2),
+.v2 .ui-spread[data-focus="2"] .pin:nth-of-type(3) {
+  background: #183a2b;
+  box-shadow: 0 0 0 2px #f4ffef, 0 0 0 4px #7a9f5c;
+}
 .decision-inspector { align-self:center;padding:18px 0;border-block:1px solid var(--line); }
 .decision-inspector h3 { font:400 clamp(24px,3.3vw,42px)/1.12 var(--serif);letter-spacing:-.034em;margin:6px 0 12px; }
 .focus-controls button span { margin-right:4px;font-size:.69rem; }
@@ -170,7 +175,7 @@
   .map-cell strong { font-size:.78rem; }
   .v2 .ui-spread { gap:10px 13px; }
   .v2 .ui-spread>.screen:first-child { margin-top:29px; }
-  .v2 .screen.focus .pin { right:-4px;width:16px;height:16px;font-size:.6rem; }
+  .v2 .screen.focus .pin { right: -4px; width: 18px; height: 18px; font-size: .6875rem; }
   .decision-inspector { padding:13px 0; }
   .focus-panels .crop { max-width:none; }
   .v2 .card-spread { grid-template-columns:1fr;gap:22px; }

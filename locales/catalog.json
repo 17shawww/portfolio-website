@@ -4894,139 +4894,844 @@
     "zh": "阅读 LexFlow 案例",
     "keep": false
   },
+  "9340f8969fde": {
+    "en": "View Final Design",
+    "zh": "查看最终设计",
+    "keep": false
+  },
+  "89e313e15d5a": {
+    "en": "Project overview",
+    "zh": "项目概览",
+    "keep": false
+  },
+  "d71b14f19b01": {
+    "en": "The company’s mobile platform brings together production, safety and internal services. On the original Workbench, business systems had similar visual weight, which made frequent tasks harder to spot. The redesign aimed to clarify entry points and group information around existing workflows.",
+    "zh": "武汉船机移动综合管理平台整合了生产、安全和内部服务。原工作台中，各业务系统的视觉权重接近，高频任务不易辨认。改版旨在明确业务入口，并围绕现有工作流程重新组织信息。",
+    "keep": false
+  },
+  "c7ec4b92c29b": {
+    "en": "Deliverables",
+    "zh": "交付内容",
+    "keep": false
+  },
+  "4cc40bcc5b7c": {
+    "en": "Product research, information architecture, UX/UI and AI-assisted frontend prototyping",
+    "zh": "产品研究、信息架构、体验与界面设计，以及 AI 辅助前端原型开发",
+    "keep": false
+  },
+  "3a71b298ea4f": {
+    "en": "Design files, page and field inventory, and an interactive prototype with mock data",
+    "zh": "设计文件、页面及字段清单，以及使用模拟数据的可交互原型",
+    "keep": false
+  },
+  "4ed157c32e2b": {
+    "en": "August 10, 2026 handoff. Submitted to the company. Production release is unconfirmed.",
+    "zh": "2026 年 8 月 10 日交付版本。成果已提交公司，正式上线情况尚未确认。",
+    "keep": false
+  },
+  "081cc61fc1fa": {
+    "en": "Summer 2026",
+    "zh": "2026 年夏季",
+    "keep": false
+  },
+  "78c45cff3813": {
+    "en": "A mobile redesign for clearer access to production tasks, safety alerts, and internal services.",
+    "zh": "优化移动平台，让生产任务、安全提醒和内部服务更容易找到。",
+    "keep": false
+  },
+  "6dcd0a118bf1": {
+    "en": "Original message center",
+    "zh": "原始消息中心",
+    "keep": false
+  },
+  "153215160496": {
+    "en": "Business systems open from the message center.",
+    "zh": "原始消息中心也提供按业务系统划分的入口。",
+    "keep": false
+  },
+  "899a87ac9935": {
+    "en": "Original machining form",
+    "zh": "原始加工记录表单",
+    "keep": false
+  },
+  "0d4e4333de32": {
+    "en": "Dispatch and pickup answers determine which supporting fields apply.",
+    "zh": "是否派工和领工影响需要填写的补充字段。",
+    "keep": false
+  },
+  "32f7ca805301": {
+    "en": "Select a finding, then use the number on the original screen to show or hide its explanation.",
+    "zh": "选择一条发现，再点击原图上的数字标记，展开或收起解释。",
+    "keep": false
+  },
+  "de5304722e15": {
+    "en": "Toggle annotated finding",
+    "zh": "展开或收起标注说明",
+    "keep": false
+  },
+  "285313f2bd59": {
+    "en": "Original and redesigned",
+    "zh": "原始与改版",
+    "keep": false
+  },
+  "a719eee9ef36": {
+    "en": "Related evidence: original Safety hub",
+    "zh": "相关资料：原始安全生产入口",
+    "keep": false
+  },
+  "a7cde704cc8a": {
+    "en": "Research scope",
+    "zh": "研究范围",
+    "keep": false
+  },
+  "ea9563ae974d": {
+    "en": "Reference material",
+    "zh": "原始资料",
+    "keep": false
+  },
+  "ed0dcb2dc021": {
+    "en": "See original product evidence",
+    "zh": "查看原始产品资料",
+    "keep": false
+  },
+  "4893211927a3": {
+    "en": "Page inventory",
+    "zh": "页面清单",
+    "keep": false
+  },
+  "dd3f81cbc1a1": {
+    "en": "Browse all five inventory groups",
+    "zh": "查看五类页面清单",
+    "keep": false
+  },
+  "3849da149c94": {
+    "en": "Form analysis",
+    "zh": "表单分析",
+    "keep": false
+  },
+  "595a64252db1": {
+    "en": "form configurations",
+    "zh": "表单配置",
+    "keep": false
+  },
+  "eb82386d80bb": {
+    "en": "field definitions",
+    "zh": "字段定义",
+    "keep": false
+  },
+  "0785067a057c": {
+    "en": "See a form comparison",
+    "zh": "查看表单对比",
+    "keep": false
+  },
+  "4e21c3e0e414": {
+    "en": "Design structure",
+    "zh": "设计结构",
+    "keep": false
+  },
+  "72b825238850": {
+    "en": "Four primary destinations",
+    "zh": "四个主入口",
+    "keep": false
+  },
+  "2de572a07c12": {
+    "en": "Explore the system map",
+    "zh": "探索系统结构图",
+    "keep": false
+  },
+  "b13d6313a387": {
+    "en": "Visual explorations",
+    "zh": "视觉探索",
+    "keep": false
+  },
+  "c62118044282": {
+    "en": "Editable design",
+    "zh": "可编辑设计",
+    "keep": false
+  },
+  "743bce8e737c": {
+    "en": "August 10 r6 handoff",
+    "zh": "8 月 10 日 r6 交付",
+    "keep": false
+  },
+  "6e98194373e3": {
+    "en": "Open all six source explorations",
+    "zh": "查看六个探索方向的原始设计图",
+    "keep": false
+  },
+  "905433f5a62f": {
+    "en": "Workbench / final handoff",
+    "zh": "工作台 / 最终交付版",
+    "keep": false
+  },
+  "a5ce7daf320f": {
+    "en": "Open a frequent service",
+    "zh": "打开高频业务",
+    "keep": false
+  },
+  "2e59cd5c9162": {
+    "en": "Workbench → Safety Production → safety registration",
+    "zh": "工作台 → 安全生产 → 安全事项登记",
+    "keep": false
+  },
+  "444e39cf652a": {
+    "en": "Keep frequent services on Workbench and open the relevant form directly.",
+    "zh": "将高频业务留在工作台，从对应入口直达表单。",
+    "keep": false
+  },
+  "acd1b91ae96f": {
+    "en": "Find Safety Production",
+    "zh": "找到安全生产",
+    "keep": false
+  },
+  "b470cd630fb7": {
+    "en": "Register a safety issue",
+    "zh": "登记安全事项",
+    "keep": false
+  },
+  "ac1872ee58e7": {
+    "en": "Issue information and risk controls",
+    "zh": "事项信息与风险管控",
+    "keep": false
+  },
+  "92a472347ef8": {
+    "en": "Management / final handoff",
+    "zh": "管理 / 最终交付版",
+    "keep": false
+  },
+  "46cf0a6ffe40": {
+    "en": "Adjust message preferences",
+    "zh": "调整消息偏好",
+    "keep": false
+  },
+  "7c6c8ee35b3b": {
+    "en": "Management → new message notifications",
+    "zh": "管理 → 新消息通知",
+    "keep": false
+  },
+  "679256b34bab": {
+    "en": "Keep account settings and notification preferences in separate groups.",
+    "zh": "将账号设置和消息偏好分组呈现。",
+    "keep": false
+  },
+  "824b6aea9fa6": {
+    "en": "Find notification settings",
+    "zh": "找到消息通知设置",
+    "keep": false
+  },
+  "d83d578ccc1f": {
+    "en": "More r6 examples: safety forms and interaction states",
+    "zh": "更多 r6 示例：安全表单与交互状态",
+    "keep": false
+  },
+  "30e8e5fa2e25": {
+    "en": "Browse all four handoff screens",
+    "zh": "查看四张交付主界面",
+    "keep": false
+  },
+  "ba1cd0acdc6a": {
+    "en": "Components in the delivered Workbench",
+    "zh": "交付版工作台中的组件",
+    "keep": false
+  },
+  "2a92d065593e": {
+    "en": "The shift card, business icons and bottom navigation work together on the same screen. The editable specimens show individual component states.",
+    "zh": "班次卡片、业务图标和底部导航在同一界面协同呈现。可编辑组件样本展示各自的状态。",
+    "keep": false
+  },
+  "bedbc6626801": {
+    "en": "Editable component inventory",
+    "zh": "可编辑组件目录",
+    "keep": false
+  },
+  "1acb8d19535c": {
+    "en": "r6 frontend demo",
+    "zh": "r6 前端演示",
+    "keep": false
+  },
+  "f6df1230303e": {
+    "en": "What the handoff lets the next team inspect",
+    "zh": "交付后，接手团队可以查看什么",
+    "keep": false
+  },
+  "84e2242b9042": {
+    "en": "Checked locally",
+    "zh": "本地已核验",
+    "keep": false
+  },
+  "4f174fd8c0c2": {
+    "en": "The r6 build ran in mock mode. The handoff checks covered the page inventory, form configurations and field definitions.",
+    "zh": "r6 构建已在模拟模式下运行。交付检查覆盖页面清单、表单配置和字段定义。",
+    "keep": false
+  },
+  "49148460fccf": {
+    "en": "Still unconfirmed",
+    "zh": "尚未确认",
+    "keep": false
+  },
+  "4e3ee06bac19": {
+    "en": "Production launch, adoption, employee usability validation and measured impact.",
+    "zh": "正式上线、实际采用、员工可用性验证及量化成效。",
+    "keep": false
+  },
+  "a6439d8a1422": {
+    "en": "Connected prototype",
+    "zh": "可交互原型",
+    "keep": false
+  },
+  "3b6594044cd4": {
+    "en": "Task paths and interface states",
+    "zh": "任务路径与界面状态",
+    "keep": false
+  },
+  "e5b669917a06": {
+    "en": "Packaged frontend",
+    "zh": "前端交付包",
+    "keep": false
+  },
+  "1292fb88c793": {
+    "en": "Explore four main destinations in the August 10 r6 handoff, plus safety forms and interaction states.",
+    "zh": "探索 8 月 10 日 r6 交付版的四个主入口，以及安全表单和交互状态。",
+    "keep": false
+  },
+  "fc9847fef661": {
+    "en": "Audit comparison view",
+    "zh": "审查对比视图",
+    "keep": false
+  },
+  "415bdab042a7": {
+    "en": "Audit comparison",
+    "zh": "审查对比",
+    "keep": false
+  },
+  "08a0abc81180": {
+    "en": "Follow-up actions in the delivered task detail",
+    "zh": "交付版任务详情中的后续操作",
+    "keep": false
+  },
+  "e8f2ad331410": {
+    "en": "Pending status in the delivered inbox",
+    "zh": "交付版收件箱中的待处理状态",
+    "keep": false
+  },
+  "4dff8eb9a5d9": {
+    "en": "Inline validation in the delivered form",
+    "zh": "交付版表单中的字段校验",
+    "keep": false
+  },
+  "022e2b8bf518": {
+    "en": "Toggles in the delivered notification settings",
+    "zh": "交付版消息通知设置中的开关",
+    "keep": false
+  },
+  "1416743aeecd": {
+    "en": "Compare hierarchy and placement across the original and r6 screens. The screenshots use different framing and data.",
+    "zh": "对照原版与 r6 界面中的信息层级及位置。截图的取景与数据有所不同。",
+    "keep": false
+  },
+  "2c0b9c900d8f": {
+    "en": "The original message center lists business systems.",
+    "zh": "原始消息中心列出了业务系统。",
+    "keep": false
+  },
+  "5fa44a825afc": {
+    "en": "Three findings from original screenshots and a heuristic review.",
+    "zh": "从原始界面与启发式审查中提炼的三条发现。",
+    "keep": false
+  },
+  "97c276b3b35a": {
+    "en": "Read the finding",
+    "zh": "阅读这条发现",
+    "keep": false
+  },
+  "77f7f46f8c72": {
+    "en": "Frequent work had no clear starting point.",
+    "zh": "高频工作没有醒目的入口。",
+    "keep": false
+  },
+  "b7f27c06ca82": {
+    "en": "r6 prototype",
+    "zh": "r6 原型",
+    "keep": false
+  },
+  "b784883378e8": {
+    "en": "Two routes into the same work.",
+    "zh": "同一项工作出现在两个入口。",
+    "keep": false
+  },
+  "d34cc70b6f08": {
+    "en": "One form pattern, different field rules.",
+    "zh": "表单结构可以统一，字段规则各有不同。",
+    "keep": false
+  },
+  "49a28c7cb03e": {
+    "en": "Heuristic findings from product analysis. No employee testing was used for these findings.",
+    "zh": "这些发现基于产品启发式分析，未使用员工测试结果。",
+    "keep": false
+  },
+  "3164f75ca59b": {
+    "en": "Three findings from the original product.",
+    "zh": "从原始产品界面发现的三个问题。",
+    "keep": false
+  },
+  "d336849c7737": {
+    "en": "01 / Entry points",
+    "zh": "01 / 业务入口",
+    "keep": false
+  },
+  "f57509ff3846": {
+    "en": "02 / Messages",
+    "zh": "02 / 消息",
+    "keep": false
+  },
+  "d15b8a9191ec": {
+    "en": "03 / Form fields",
+    "zh": "03 / 表单字段",
+    "keep": false
+  },
+  "ca0e8dd4bc3a": {
+    "en": "See the r6 response",
+    "zh": "查看 r6 的设计响应",
+    "keep": false
+  },
+  "df428b39550f": {
+    "en": "Task paths in the r6 prototype",
+    "zh": "r6 原型中的任务路径",
+    "keep": false
+  },
+  "052bd3f5ca99": {
+    "en": "Three paths shaped the redesign",
+    "zh": "影响改版的三条任务路径",
+    "keep": false
+  },
+  "2825c6d988ed": {
+    "en": "Original and redesigned Workbench",
+    "zh": "原版与改版工作台",
+    "keep": false
+  },
+  "85ef636c19bf": {
+    "en": "Screens along the message path",
+    "zh": "消息处理路径界面",
+    "keep": false
+  },
+  "8e25591ef09f": {
+    "en": "Safety and form evidence",
+    "zh": "安全与表单界面",
+    "keep": false
+  },
+  "f116c3718668": {
+    "en": "LexFlow is an independent legal-service design concept connecting guided consultation, physical evidence cards and moot-court practice.",
+    "zh": "LexFlow 是一项独立法律服务设计概念，将引导式咨询、实体证据卡与模拟法庭练习连接起来。",
+    "keep": false
+  },
+  "d7df949ba886": {
+    "en": "Evidence & simulation",
+    "zh": "证据与模拟",
+    "keep": false
+  },
+  "3981a2b9c1ef": {
+    "en": "Communication",
+    "zh": "沟通",
+    "keep": false
+  },
+  "93f8e6b03cdf": {
+    "en": "Research record",
+    "zh": "研究记录",
+    "keep": false
+  },
+  "d782ad7697c0": {
+    "en": "The interview board records that unfamiliar legal terms can make it harder to ask questions.",
+    "zh": "访谈板记录了当事人面对陌生法律术语时不敢追问的情况。",
+    "keep": false
+  },
+  "a5b2207c5b78": {
+    "en": "Explain the first step",
+    "zh": "解释咨询的第一步",
+    "keep": false
+  },
+  "027d53601b68": {
+    "en": "Guide the client through intake, then explain why a professional was suggested.",
+    "zh": "引导当事人填写案件信息，再解释推荐律师的理由。",
+    "keep": false
+  },
+  "b037afcbcf38": {
+    "en": "The research materials describe manual case-file management and evidence submission.",
+    "zh": "研究资料记录了手工管理案卷和提交证据的工作。",
+    "keep": false
+  },
+  "3d771c51f120": {
+    "en": "Give case material a structure",
+    "zh": "让案件材料有组织",
+    "keep": false
+  },
+  "08b7df2ace31": {
+    "en": "Organize case details digitally and use physical cards to give participants a shared reference during practice.",
+    "zh": "用数字工具组织案件信息，用实体卡片为模拟讨论提供共同参照。",
+    "keep": false
+  },
+  "73e0212c5086": {
+    "en": "Participation",
+    "zh": "庭审参与",
+    "keep": false
+  },
+  "124d30e6cc8e": {
+    "en": "The interview board records anxiety about participating in court and concern about being at a disadvantage.",
+    "zh": "访谈板记录了参与庭审时的压力，以及担心在庭审中处于不利位置的感受。",
+    "keep": false
+  },
+  "19bfde520e3d": {
+    "en": "Make room to rehearse",
+    "zh": "为练习留出空间",
+    "keep": false
+  },
+  "bfc04a225690": {
+    "en": "Let participants read evidence, discuss a position and practice an argument in a fictional case.",
+    "zh": "让参与者在虚构案例中阅读证据、讨论立场并练习论证。",
+    "keep": false
+  },
+  "7a0b7e4033d3": {
+    "en": "Case intake",
+    "zh": "案件填写",
+    "keep": false
+  },
+  "bc92e0e35c9a": {
+    "en": "Recommendation",
+    "zh": "查看推荐",
+    "keep": false
+  },
+  "42a71cdecdee": {
+    "en": "Lawyer profile",
+    "zh": "律师资料",
+    "keep": false
+  },
+  "8a4f957e08cb": {
+    "en": "Appointment",
+    "zh": "预约",
+    "keep": false
+  },
+  "460b3a7da007": {
+    "en": "Chat",
+    "zh": "沟通",
+    "keep": false
+  },
+  "56d3133aecfa": {
+    "en": "The case context",
+    "zh": "案件背景",
+    "keep": false
+  },
+  "db03e8a73ae3": {
+    "en": "Echo the case category, consultation preference and location from intake.",
+    "zh": "展示填写阶段提供的案件类别、咨询方式偏好和所在地。",
+    "keep": false
+  },
+  "2af74b8b7dbb": {
+    "en": "The match criteria",
+    "zh": "匹配依据",
+    "keep": false
+  },
+  "9f48dbe76c98": {
+    "en": "Explain the suggested match through practice area, service type and availability.",
+    "zh": "用执业领域、服务类型和可预约情况说明推荐理由。",
+    "keep": false
+  },
+  "ee8c78e11c3a": {
+    "en": "A clear next step",
+    "zh": "清楚的下一步",
+    "keep": false
+  },
+  "64eea2c38ff2": {
+    "en": "Give clients a profile to review before choosing to book.",
+    "zh": "让当事人在决定预约前先查看律师资料。",
+    "keep": false
+  },
+  "edf9c4e4a54a": {
+    "en": "Independent concept · 2024",
+    "zh": "独立概念项目 · 2024",
+    "keep": false
+  },
+  "82270a7a5d7a": {
+    "en": "A clearer way into legal consultation and court preparation.",
+    "zh": "让法律咨询与庭审准备更容易理解。",
+    "keep": false
+  },
+  "32a564b14eec": {
+    "en": "I designed LawPath, a guided consultation prototype, and a physical card system for rehearsing a fictional case.",
+    "zh": "我设计了引导式法律咨询原型 LawPath，以及一套用虚构案件练习论证的实体卡片。",
+    "keep": false
+  },
+  "07fbd2a5259c": {
+    "en": "Explore the design",
+    "zh": "查看设计方案",
+    "keep": false
+  },
+  "f39331ea3ddb": {
+    "en": "Independent designer",
+    "zh": "独立设计师",
+    "keep": false
+  },
+  "f675623fe8d4": {
+    "en": "Research, service design, UI and prototyping",
+    "zh": "研究、服务设计、界面与原型",
+    "keep": false
+  },
+  "8526e2293bc1": {
+    "en": "Project status",
+    "zh": "项目状态",
+    "keep": false
+  },
+  "dd198978b273": {
+    "en": "Concept prototypes and qualitative feedback",
+    "zh": "概念原型与定性反馈",
+    "keep": false
+  },
+  "73e5a443f919": {
+    "en": "Research & decisions",
+    "zh": "研究与决策",
+    "keep": false
+  },
+  "08cc3e5ce02a": {
+    "en": "Three barriers shaped the service.",
+    "zh": "三个问题塑造了服务设计。",
+    "keep": false
+  },
+  "cbfc2c37b92b": {
+    "en": "I used law-firm site research and interview materials to connect points of uncertainty to specific design responses.",
+    "zh": "我结合律所实地调研与访谈资料，将服务中的不确定性转化为具体的设计决策。",
+    "keep": false
+  },
+  "2b595305bd99": {
+    "en": "Research summaries retain qualitative observations. Sample size and recruitment details are undocumented.",
+    "zh": "研究摘要保留了定性观察，样本量与招募方式没有完整记录。",
+    "keep": false
+  },
+  "41106497bda9": {
+    "en": "LawPath consultation",
+    "zh": "LawPath 咨询",
+    "keep": false
+  },
+  "fdd8b6f74ce7": {
+    "en": "The concept carries what a client shares in intake into a recommendation they can read before booking a consultation.",
+    "zh": "这个概念把当事人填写的信息带入推荐页，让他们在预约咨询前看懂推荐依据。",
+    "keep": false
+  },
+  "e6d194f5d509": {
+    "en": "Consultation concept path",
+    "zh": "咨询概念路径",
+    "keep": false
+  },
+  "5dbd4abe0937": {
+    "en": "Open full image: Share the case",
+    "zh": "打开原图：填写案件",
+    "keep": false
+  },
+  "06d754c2d245": {
+    "en": "LawPath case intake with progress, category and description fields",
+    "zh": "LawPath 案件填写界面，包含步骤进度、案件类别和描述字段",
+    "keep": false
+  },
+  "501f9d29d61e": {
+    "en": "Choose a category and describe what needs attention.",
+    "zh": "选择案件类别并简要描述所需帮助。",
+    "keep": false
+  },
+  "162ef79a7928": {
+    "en": "Open full image: Understand the match",
+    "zh": "打开原图：看懂推荐理由",
+    "keep": false
+  },
+  "9e1407dfbb24": {
+    "en": "LawPath recommendation prototype showing case context, match criteria and a profile action",
+    "zh": "LawPath 推荐原型，显示案件信息、匹配理由和查看律师资料入口",
+    "keep": false
+  },
+  "540cb70c653e": {
+    "en": "Review the criteria before opening the profile.",
+    "zh": "先核对匹配依据，再查看律师资料。",
+    "keep": false
+  },
+  "82b746d3e9a7": {
+    "en": "What the design makes visible",
+    "zh": "这个设计交代了什么",
+    "keep": false
+  },
+  "0e9e677cbb97": {
+    "en": "Professional identities and details in the prototype are illustrative.",
+    "zh": "原型中的律师身份与专业资料为示例。",
+    "keep": false
+  },
+  "debcc5ac6a89": {
+    "en": "Physical evidence & simulation",
+    "zh": "实体证据与模拟",
+    "keep": false
+  },
+  "94aecee14a1c": {
+    "en": "Evidence, made tangible.",
+    "zh": "把证据变成可以对照的材料。",
+    "keep": false
+  },
+  "d98c893cf3cb": {
+    "en": "In the fictional Missing Works of Art case, the cards give participants a shared reference before discussion and debate.",
+    "zh": "在虚构的《失踪的艺术品》案件中，参与者在讨论与辩论前可以对照同一套卡片。",
+    "keep": false
+  },
+  "758b203e108d": {
+    "en": "Open full image: Clue · context for investigation",
+    "zh": "打开原图：线索 · 提供调查背景",
+    "keep": false
+  },
+  "1964fac7d905": {
+    "en": "Original orange Clue card titled Lost Surveillance",
+    "zh": "原版橙色线索卡，主题为监控录像缺失",
+    "keep": false
+  },
+  "ffcf6678cdcb": {
+    "en": "Clue · context for investigation",
+    "zh": "线索 · 提供调查背景",
+    "keep": false
+  },
+  "57d711c87590": {
+    "en": "Missing surveillance footage leaves a gap in the account of what happened.",
+    "zh": "监控录像缺失，提醒参与者留意叙述中尚未解释的部分。",
+    "keep": false
+  },
+  "ffb180463d18": {
+    "en": "Open full image: Evidence · material for argument",
+    "zh": "打开原图：证据 · 提供论证材料",
+    "keep": false
+  },
+  "2e4b772f14b4": {
+    "en": "Original blue Evidence card titled Transition Agreement",
+    "zh": "原版蓝色证据卡，主题为运输交接协议",
+    "keep": false
+  },
+  "1a6e1c056742": {
+    "en": "Evidence · material for argument",
+    "zh": "证据 · 提供论证材料",
+    "keep": false
+  },
+  "9330a7cd8fcf": {
+    "en": "A disputed time in the agreement gives participants something specific to compare.",
+    "zh": "协议中的时间记录存在争议，参与者可以据此对照不同说法。",
+    "keep": false
+  },
+  "0017eefc8870": {
+    "en": "Original card designs from the physical prototype. The scenario is fictional.",
+    "zh": "卡面来自实体原型设计，案例为虚构。",
+    "keep": false
+  },
+  "975dca1c872a": {
+    "en": "How the cards enter the simulation",
+    "zh": "卡片如何进入模拟流程",
+    "keep": false
+  },
+  "443f6279c60b": {
+    "en": "Participants move from reviewing case material to comparing accounts and preparing an argument.",
+    "zh": "参与者先阅读案件材料，再对照不同说法，为庭审论证做准备。",
+    "keep": false
+  },
+  "ebd62e781fcd": {
+    "en": "Moot-court concept path",
+    "zh": "模拟法庭概念路径",
+    "keep": false
+  },
+  "9d50b8f7aabe": {
+    "en": "Case briefing",
+    "zh": "介绍模拟案件",
+    "keep": false
+  },
+  "cb7cdb53516f": {
+    "en": "Present evidence",
+    "zh": "呈现证据与线索",
+    "keep": false
+  },
+  "f47c070be579": {
+    "en": "Analyze and discuss",
+    "zh": "分析与讨论",
+    "keep": false
+  },
+  "b005ba15b986": {
+    "en": "Debate",
+    "zh": "庭审辩论",
+    "keep": false
+  },
+  "302e4f6a3092": {
+    "en": "Prototype feedback & reflection",
+    "zh": "原型反馈与反思",
+    "keep": false
+  },
+  "897278df27f3": {
+    "en": "Where the prototypes needed more guidance.",
+    "zh": "原型在哪些地方需要更多指引。",
+    "keep": false
+  },
+  "39fcc4e7691a": {
+    "en": "The project retained qualitative feedback on the physical mock-court prototype and the low-fidelity app prototype.",
+    "zh": "项目保留了实体模拟法庭和低保真 App 两类原型的定性反馈。",
+    "keep": false
+  },
+  "d43b57091d9e": {
+    "en": "Feedback called for clearer legal terminology and a lighter reading load for beginners.",
+    "zh": "反馈提到，新手需要更清楚的术语解释与更低的阅读负担。",
+    "keep": false
+  },
+  "f15010479054": {
+    "en": "The prototype record includes requests for first-use guidance, better case filters and faster access to evidence previews.",
+    "zh": "原型记录中提到了首次使用指引、案件筛选和快速预览证据的需求。",
+    "keep": false
+  },
+  "0d7b5066c7f3": {
+    "en": "I would observe first-time participants sorting a small evidence set and explaining which material supports an argument, then test whether inline definitions help them proceed.",
+    "zh": "我会观察首次参与者如何整理少量证据，并解释哪些材料支持其论点，再验证就地术语解释能否帮助他们继续。",
+    "keep": false
+  },
+  "82a1c3e9fdd2": {
+    "en": "LexFlow remained an independent concept. Test outcomes and production impact have not been measured.",
+    "zh": "LexFlow 停留在独立概念阶段。目前没有量化测试结果或上线影响数据。",
+    "keep": false
+  },
+  "8697cd5530bf": {
+    "en": "Moot-court appointment",
+    "zh": "预约模拟法庭",
+    "keep": false
+  },
   "580bdc07d033": {
     "en": "A Rutgers MBS team redesigned the Navigate360 advising flow. Yixiao Peng led the booking confirmation experience.",
     "zh": "罗格斯大学 MBS 团队重新设计了 Navigate360 学业咨询预约流程，由 Yixiao Peng 负责预约确认体验。",
     "keep": false
   },
-  "5e9ca6b5cef0": {
-    "en": "A checkmark and “Appointment confirmed” give the result first.",
-    "zh": "用勾选图标和「预约成功」先给出结果。",
+  "e3666f9f78c5": {
+    "en": "Navigate360 — Yixiao Peng",
+    "zh": "Navigate360 — Yixiao Peng",
+    "keep": true
+  },
+  "d0b22cb9ea63": {
+    "en": "Navigate360 desktop appointment confirmation",
+    "zh": "Navigate360 桌面版预约确认页",
     "keep": false
   },
-  "37487f89550b": {
-    "en": "A clear status, a summary and an optional calendar action.",
-    "zh": "清楚的预约状态、摘要和可选的日历操作。",
+  "05f50df7909a": {
+    "en": "Rutgers MBS · Contextual Design",
+    "zh": "罗格斯大学 MBS · 情境设计",
     "keep": false
   },
-  "d3a513c99d0b": {
-    "en": "A task can be technically complete while still feeling incomplete to the user.",
-    "zh": "系统可以已经完成任务，用户却仍然觉得事情没有办妥。",
+  "543f9dcf2cca": {
+    "en": "Navigate360",
+    "zh": "Navigate360",
+    "keep": true
+  },
+  "841dfe0196e4": {
+    "en": "Make it clear when an advising appointment is booked.",
+    "zh": "让学生一眼确认预约成功。",
     "keep": false
   },
-  "f5d6ae77d849": {
-    "en": "Add to Calendar",
-    "zh": "添加到日历",
+  "053825e7081b": {
+    "en": "Our four-person team redesigned how graduate students book academic advising. I led the confirmation experience, from the first sketch to the final prototype screen.",
+    "zh": "我们四人团队重新设计了研究生预约学业咨询的流程。我负责预约确认体验，从最初的手绘草图推进到原型界面。",
     "keep": false
   },
-  "3703dbe3804a": {
-    "en": "Advisor & Time Selection",
-    "zh": "顾问与时段选择",
-    "keep": false
-  },
-  "9a17933e596f": {
-    "en": "After a pilot, we observed six Rutgers MBS students booking an advising appointment in the existing system, then asked them about the moments they hesitated or checked again. All six completed the task.",
-    "zh": "预试之后，我们观察了六名罗格斯大学 MBS 学生在原系统中预约学业咨询，并在访谈中追问他们在哪些地方犹豫或反复核对。六人都完成了预约。",
-    "keep": false
-  },
-  "a09ff67896d1": {
-    "en": "After · Figma prototype detail",
-    "zh": "改版后 · Figma 原型局部",
-    "keep": false
-  },
-  "b7c6c6f73382": {
-    "en": "All six participants in the original study also completed the task. In the prototype test, students hesitated less, and all five moved through advisor and time selection without backtracking.",
-    "zh": "前期观察中的六人也都完成了预约。原型测试中，学生的犹豫更少，五人都在顾问与时段选择阶段顺利继续，没有回退。",
-    "keep": false
-  },
-  "25efff85a2f8": {
-    "en": "An advising booking redesign that helps Rutgers MBS students choose a goal and know when their appointment is booked.",
-    "zh": "为罗格斯大学 MBS 学生重设计学业咨询预约，让他们按目标选择服务，并清楚确认是否约好。",
-    "keep": false
-  },
-  "f89c0e38d540": {
-    "en": "Appointment summary",
-    "zh": "预约摘要",
-    "keep": false
-  },
-  "1269f3fd4159": {
-    "en": "Ask what they need in their own words",
-    "zh": "先问学生想解决什么问题",
-    "keep": false
-  },
-  "345b4b1d1d49": {
-    "en": "Before · Existing flow",
-    "zh": "改版前 · 原预约流程",
-    "keep": false
-  },
-  "29151853690a": {
-    "en": "Booking flow",
-    "zh": "预约流程",
-    "keep": false
-  },
-  "a5362b493a94": {
-    "en": "Booking flow steps",
-    "zh": "预约流程步骤",
-    "keep": false
-  },
-  "d202c709cd93": {
-    "en": "Carry their goal into the next decision",
-    "zh": "让已选目标影响下一步",
-    "keep": false
-  },
-  "fcc0df176654": {
-    "en": "Checked again after booking",
-    "zh": "完成预约后再次核对",
-    "keep": false
-  },
-  "df0a8b6fc878": {
-    "en": "Choose a goal written in the student’s own language. · Shounak Singh",
-    "zh": "用学生熟悉的表达来选择预约目标。· Shounak Singh",
-    "keep": false
-  },
-  "790fb1b462df": {
-    "en": "Close image",
-    "zh": "关闭图片",
-    "keep": false
-  },
-  "de79f81e7b35": {
-    "en": "Completed the task",
-    "zh": "完成预约任务",
-    "keep": false
-  },
-  "d743070540a1": {
-    "en": "Confirmation",
-    "zh": "预约确认",
-    "keep": false
-  },
-  "4f4852b899fb": {
-    "en": "Confirmation design",
-    "zh": "确认页设计",
-    "keep": false
-  },
-  "24173a475481": {
-    "en": "Confirmation detail with a success heading, Done status, appointment summary, next steps and Add to Calendar",
-    "zh": "确认页局部包含成功提示、完成状态、预约摘要、后续步骤和添加到日历",
-    "keep": false
-  },
-  "e5450b730aa3": {
-    "en": "Confirmation lead · UX researcher",
-    "zh": "确认体验负责人 · 用户研究",
-    "keep": false
-  },
-  "52bfe584a5fc": {
-    "en": "Delivery",
-    "zh": "交付",
-    "keep": false
-  },
-  "e34e1abfbe04": {
-    "en": "Design decision",
-    "zh": "设计决策",
-    "keep": false
-  },
-  "ff0b546fd1ad": {
-    "en": "Design process",
-    "zh": "设计推导",
+  "eb8881401cd6": {
+    "en": "Mobile exploration of the booking confirmation screen",
+    "zh": "手机端预约确认页的设计探索",
     "keep": false
   },
   "5e39b8bbe2c6": {
@@ -5034,29 +5739,24 @@
     "zh": "Figma 中的桌面原型与手机端设计探索",
     "keep": false
   },
-  "a448dc5444c7": {
-    "en": "Education · UX research and product design",
-    "zh": "教育 · 用户研究与产品设计",
+  "e5450b730aa3": {
+    "en": "Confirmation lead · UX researcher",
+    "zh": "确认体验负责人 · 用户研究",
     "keep": false
   },
-  "a79843b2e40d": {
-    "en": "Everyone finished. Most felt sure they were done.",
-    "zh": "五人都完成了预约，四人确信已经约好。",
+  "5985039f106d": {
+    "en": "Team",
+    "zh": "团队",
     "keep": false
   },
-  "2edbcb8fb909": {
-    "en": "Expanded design image",
-    "zh": "放大的设计图片",
+  "8ab92cba748e": {
+    "en": "Rutgers MBS · 4 designers",
+    "zh": "罗格斯大学 MBS · 四人团队",
     "keep": false
   },
-  "eb81a808fbbd": {
-    "en": "Explain what to expect and where to change the booking.",
-    "zh": "说明后续安排，以及在哪里改期或取消。",
-    "keep": false
-  },
-  "92acc3c630d4": {
-    "en": "Five Rutgers MBS students booked a course-registration advising appointment in a moderated think-aloud test. Three also took part in the earlier research.",
-    "zh": "五名罗格斯大学 MBS 学生在主持式出声思考测试中完成同一项选课咨询预约，其中三人也参加过前期研究。",
+  "52bfe584a5fc": {
+    "en": "Delivery",
+    "zh": "交付",
     "keep": false
   },
   "ad2e89b690c2": {
@@ -5064,14 +5764,54 @@
     "zh": "四屏预约原型",
     "keep": false
   },
-  "035e40793494": {
-    "en": "From a student’s goal to a booked appointment.",
-    "zh": "从学生的问题出发，走到预约成功。",
+  "4f4852b899fb": {
+    "en": "Confirmation design",
+    "zh": "确认页设计",
     "keep": false
   },
-  "61abea57fe36": {
-    "en": "Fully confident at confirmation",
-    "zh": "在确认页明确表示有信心",
+  "29151853690a": {
+    "en": "Booking flow",
+    "zh": "预约流程",
+    "keep": false
+  },
+  "7e6f4cf43deb": {
+    "en": "Prototype testing",
+    "zh": "原型测试",
+    "keep": false
+  },
+  "cf2529680dec": {
+    "en": "What we observed",
+    "zh": "我们观察到什么",
+    "keep": false
+  },
+  "5eb858367b8f": {
+    "en": "Students booked successfully and still double-checked.",
+    "zh": "学生约上了，却还要反复确认。",
+    "keep": false
+  },
+  "8543a93dd518": {
+    "en": "After a pilot, we watched six Rutgers MBS students book advising in the existing system, starting from the university’s student website. Each session ended with a short interview. All six completed the task.",
+    "zh": "预试后，我们观察了六名罗格斯大学 MBS 学生从学校学生网站进入现有系统，完成学业咨询预约，并在每次观察后进行简短访谈。六人都完成了任务。",
+    "keep": false
+  },
+  "48ea858b41e3": {
+    "en": "Guessed what a label meant",
+    "zh": "靠猜测理解服务标签",
+    "keep": false
+  },
+  "61e975f77b28": {
+    "en": "Students came in with a goal, such as choosing courses. The system asked them to translate it into an institutional category.",
+    "zh": "学生带着选课等具体问题而来，却要先判断它对应学校系统中的哪个类别。",
+    "keep": false
+  },
+  "fcc0df176654": {
+    "en": "Checked again after booking",
+    "zh": "完成预约后再次核对",
+    "keep": false
+  },
+  "fd0d55335f35": {
+    "en": "Students reread the confirmation, took a screenshot, or asked if the task was really done.",
+    "zh": "学生重新阅读确认页、截图留存，或询问自己是否真的已经约好。",
     "keep": false
   },
   "063b232b7509": {
@@ -5079,64 +5819,159 @@
     "zh": "让学生知道预约已经办妥。",
     "keep": false
   },
-  "e676f683b202": {
-    "en": "Goal Selection",
-    "zh": "目标选择",
+  "1c3dbe50085c": {
+    "en": "I sketched a confirmation page around three questions students should be able to answer at a glance. What did I book? What happens next? Where can I keep the details?",
+    "zh": "我从三个学生需要一眼弄清的问题出发绘制确认页：我约了什么？下一步是什么？怎么保存预约信息？",
     "keep": false
   },
-  "e9a24c797517": {
-    "en": "Guessed what institutional labels meant",
-    "zh": "靠猜测理解校方术语",
+  "d9cb62a4638f": {
+    "en": "Yixiao Peng’s original hand-drawn booking confirmation sketch",
+    "zh": "Yixiao Peng 的预约确认页原始手绘草图",
     "keep": false
   },
-  "5cc11fe25ebe": {
-    "en": "Hesitated when selecting a service category",
-    "zh": "选择服务类别时犹豫",
+  "afd7451afc5c": {
+    "en": "Original vision sketch · Yixiao Peng",
+    "zh": "原始愿景草图 · Yixiao Peng",
     "keep": false
   },
-  "d1e758408c79": {
-    "en": "Home Dashboard",
-    "zh": "预约首页",
+  "dd5a6e9af546": {
+    "en": "Figma prototype · Later confirmation design",
+    "zh": "Figma 原型 · 后续确认页设计",
     "keep": false
   },
-  "9b50ae0932bb": {
-    "en": "I led the Success Finalization storyboard and designed the Confirmation focus place. I wanted students to know their booking had gone through, check the details in one place and leave knowing what to expect.",
-    "zh": "我负责 Success Finalization（预约收尾）故事板和 Confirmation（预约确认）任务节点的设计。我希望学生能确认预约成功，在一处核对详情，并在离开前知道接下来会发生什么。",
+  "03473d23b40f": {
+    "en": "Confirm the status",
+    "zh": "明确预约状态",
     "keep": false
   },
-  "74f2a3a552de": {
-    "en": "I now design the last screen around what people need to know before they can confidently move on.",
-    "zh": "现在设计最后一屏时，我会先问：用户还需要知道什么，才能放心地继续做下一件事？",
+  "555ac2f6067e": {
+    "en": "Lead with a checkmark and “Appointment confirmed,” then summarize the purpose, advisor, time and meeting format.",
+    "zh": "用勾选图标和「预约成功」先给出结论，再汇总预约目的、顾问、时间和会面形式。",
     "keep": false
   },
-  "36242eecd1bf": {
-    "en": "Interface solution",
-    "zh": "界面方案",
+  "75e8b6b0ec77": {
+    "en": "Explain what follows",
+    "zh": "解释后续步骤",
     "keep": false
   },
-  "a0c88470f28b": {
-    "en": "Iteration & reflection",
-    "zh": "迭代与反思",
+  "7c354b781336": {
+    "en": "Place next steps beside the booking details so students know where to look for updates or make changes.",
+    "zh": "把后续提示放在预约详情旁，告诉学生去哪里查看更新、改期或取消。",
     "keep": false
   },
-  "2ed86a0dfd22": {
-    "en": "Keep saving the appointment an optional action.",
-    "zh": "把保存日程作为可选操作。",
+  "6354504cca8a": {
+    "en": "Make it easy to save",
+    "zh": "方便保存信息",
     "keep": false
   },
-  "dfce3f2d7d66": {
-    "en": "Later Figma confirmation screen · Select image to enlarge",
-    "zh": "后续 Figma 确认页 · 点击图片放大",
+  "a8709bbaaa77": {
+    "en": "Offer an optional calendar action so students can keep the appointment details where they plan their day.",
+    "zh": "提供可选的「添加到日历」操作，让学生把预约信息放进自己的日程。",
     "keep": false
   },
-  "841dfe0196e4": {
-    "en": "Make it clear when an advising appointment is booked.",
-    "zh": "让学生一眼确认预约成功。",
+  "e03bfe663d8d": {
+    "en": "Team prototype",
+    "zh": "团队原型",
     "keep": false
   },
-  "d1ba727773dc": {
-    "en": "Make success and next steps explicit",
-    "zh": "明确告知预约结果与下一步",
+  "035e40793494": {
+    "en": "From a student’s goal to a booked appointment.",
+    "zh": "从学生的问题出发，走到预约成功。",
+    "keep": false
+  },
+  "142063773e9b": {
+    "en": "The team kept the redesign to one task. Students start with what they need, see relevant advisors and times, then get a clear confirmation.",
+    "zh": "团队把重设计聚焦在一项任务上。学生先选自己需要的帮助，再查看相关顾问和时段，最后获得清楚的预约确认。",
+    "keep": false
+  },
+  "a5362b493a94": {
+    "en": "Booking flow steps",
+    "zh": "预约流程步骤",
+    "keep": false
+  },
+  "281873953d35": {
+    "en": "Choose a goal",
+    "zh": "选择目标",
+    "keep": false
+  },
+  "be8a17200150": {
+    "en": "Find a match",
+    "zh": "匹配顾问",
+    "keep": false
+  },
+  "eebdd24a77d9": {
+    "en": "Confirm",
+    "zh": "确认",
+    "keep": false
+  },
+  "3224f66174cc": {
+    "en": "Prototype home with a Book advising action and goal shortcuts",
+    "zh": "原型首页展示咨询预约入口和常用目标快捷操作",
+    "keep": false
+  },
+  "716b96f1845a": {
+    "en": "Start with a prominent booking entry and common student goals. · Pranu Sharma",
+    "zh": "突出预约入口与常见学生目标。· Pranu Sharma",
+    "keep": false
+  },
+  "0bafe12ed0d1": {
+    "en": "Prototype goal selection with course planning and graduation progress options",
+    "zh": "原型目标选择页展示课程规划和毕业进度等选项",
+    "keep": false
+  },
+  "df0a8b6fc878": {
+    "en": "Choose a goal written in the student’s own language. · Shounak Singh",
+    "zh": "用学生熟悉的表达来选择预约目标。· Shounak Singh",
+    "keep": false
+  },
+  "f3c664ee5f14": {
+    "en": "Prototype advisor and time selection filtered to the chosen goal",
+    "zh": "原型按所选目标筛选顾问和可预约时段",
+    "keep": false
+  },
+  "921327badd53": {
+    "en": "See advisors and times relevant to the selected goal. · Yuan Feng",
+    "zh": "查看与预约目标相关的顾问和时段。· Yuan Feng",
+    "keep": false
+  },
+  "97daef46ee0d": {
+    "en": "Review the booking and decide whether to add it to a calendar. · Yixiao Peng",
+    "zh": "核对预约详情，并按需添加到日历。· Yixiao Peng",
+    "keep": false
+  },
+  "e96ce85bbdf7": {
+    "en": "The same decisions on a smaller screen.",
+    "zh": "在小屏上保留同样的决策顺序。",
+    "keep": false
+  },
+  "78cc76cd4efc": {
+    "en": "The mobile exploration keeps the same order and stacks the goal choices and booking summary for narrow screens. These Figma screens illustrate the direction.",
+    "zh": "手机端探索沿用同一顺序，将目标选项和预约摘要纵向排列，以适应窄屏。这两张 Figma 界面展示了这个设计方向。",
+    "keep": false
+  },
+  "047294c74421": {
+    "en": "Mobile exploration showing stacked advising goal choices",
+    "zh": "手机端探索以纵向列表展示咨询目标",
+    "keep": false
+  },
+  "8e87e7235dfa": {
+    "en": "What the prototype test showed",
+    "zh": "原型测试结果",
+    "keep": false
+  },
+  "22c5ac8cf65a": {
+    "en": "Everyone finished. One student still needed a clearer next step.",
+    "zh": "五人都完成了任务，仍有一人想知道下一步。",
+    "keep": false
+  },
+  "e7b095de16bd": {
+    "en": "Five Rutgers MBS students attempted the same course-registration advising task in a moderated think-aloud test. Three had participated in the earlier research.",
+    "zh": "五名罗格斯大学 MBS 学生在主持式出声思考测试中完成同一项选课咨询预约任务，其中三人也参加过前期研究。",
+    "keep": false
+  },
+  "de79f81e7b35": {
+    "en": "Completed the task",
+    "zh": "完成预约任务",
     "keep": false
   },
   "a7f7d0cb7b5e": {
@@ -5149,39 +5984,44 @@
     "zh": "平均任务用时",
     "keep": false
   },
-  "eb8881401cd6": {
-    "en": "Mobile exploration of the booking confirmation screen",
-    "zh": "手机端预约确认页的设计探索",
+  "704772fa0103": {
+    "en": "Expressed confidence at confirmation",
+    "zh": "到达确认页后表示有信心",
     "keep": false
   },
-  "047294c74421": {
-    "en": "Mobile exploration showing stacked advising goal choices",
-    "zh": "手机端探索以纵向列表展示咨询目标",
+  "ac1c40a5973e": {
+    "en": "Two choices sounded too similar",
+    "zh": "两个选项听起来太接近",
     "keep": false
   },
-  "91c5556be5e4": {
-    "en": "My takeaway",
-    "zh": "我的收获",
+  "545d5ae56fc9": {
+    "en": "Two participants changed their choice during goal selection. Short explanations beside similar goals are the next thing to test.",
+    "zh": "两位参与者在目标选择阶段改选过。下一轮可以测试：在相似选项旁添加简短说明，能否帮助学生区分。",
     "keep": false
   },
-  "543f9dcf2cca": {
-    "en": "Navigate360",
-    "zh": "Navigate360",
-    "keep": true
-  },
-  "d0b22cb9ea63": {
-    "en": "Navigate360 desktop appointment confirmation",
-    "zh": "Navigate360 桌面版预约确认页",
+  "973ac404acb5": {
+    "en": "One question remained after booking",
+    "zh": "预约完成后还留了一个问题",
     "keep": false
   },
-  "e3666f9f78c5": {
-    "en": "Navigate360 — Yixiao Peng",
-    "zh": "Navigate360 — Yixiao Peng",
-    "keep": true
+  "1eaadf33743c": {
+    "en": "One participant asked about an email or calendar invitation. The later Figma design adds an email expectation. Whether the message resolves the uncertainty is still open.",
+    "zh": "一位参与者问是否会收到邮件或日历邀请。后续 Figma 画面加入了邮件提示，这条提示能否消除疑问仍待验证。",
+    "keep": false
   },
-  "5ff68c8fdadf": {
-    "en": "One participant asked this while rereading the confirmation details.",
-    "zh": "有位参与者重读确认信息时，问了这句话。",
+  "05bd1f783dc9": {
+    "en": "These results describe the five-person class prototype study. The Figma screens shown above include later design explorations.",
+    "zh": "这些数据来自课程项目中五人参与的原型测试。上方展示的 Figma 画面包含后续设计探索。",
+    "keep": false
+  },
+  "3640a0dc681d": {
+    "en": "← All work",
+    "zh": "← 返回作品列表",
+    "keep": false
+  },
+  "2edbcb8fb909": {
+    "en": "Expanded design image",
+    "zh": "放大的设计图片",
     "keep": false
   },
   "ba7aa2e9d7ed": {
@@ -5189,9 +6029,69 @@
     "zh": "打开原图 ↗",
     "keep": false
   },
-  "5299f011f27b": {
-    "en": "Original User Environment Design diagram linking Home Dashboard, Goal Selection, Advisor and Time, and Confirmation",
-    "zh": "原始 UED 图连接首页、目标选择、顾问与时段和预约确认四个任务节点",
+  "790fb1b462df": {
+    "en": "Close image",
+    "zh": "关闭图片",
+    "keep": false
+  },
+  "84192c79ff0f": {
+    "en": "View the Navigate360 case study",
+    "zh": "查看 Navigate360 案例",
+    "keep": false
+  },
+  "a448dc5444c7": {
+    "en": "Education · UX research and product design",
+    "zh": "教育 · 用户研究与产品设计",
+    "keep": false
+  },
+  "25efff85a2f8": {
+    "en": "An advising booking redesign that helps Rutgers MBS students choose a goal and know when their appointment is booked.",
+    "zh": "为罗格斯大学 MBS 学生重设计学业咨询预约，让他们按目标选择服务，并清楚确认是否约好。",
+    "keep": false
+  },
+  "b9f8abd2e570": {
+    "en": "Read the Navigate360 case study",
+    "zh": "阅读 Navigate360 案例",
+    "keep": false
+  },
+  "548271030a70": {
+    "en": "Our four-person Rutgers MBS team redesigned the Navigate360 advising appointment flow for MBS students. I led the confirmation experience, from storyboard to prototype.",
+    "zh": "我们是罗格斯大学 MBS 的四人团队，为 MBS 学生重设计了 Navigate360 学业咨询预约。我负责确认体验，从故事板推进到原型。",
+    "keep": false
+  },
+  "f8dd0cccbd9e": {
+    "en": "Research & problem discovery",
+    "zh": "研究与问题发现",
+    "keep": false
+  },
+  "9a17933e596f": {
+    "en": "After a pilot, we observed six Rutgers MBS students booking an advising appointment in the existing system, then asked them about the moments they hesitated or checked again. All six completed the task.",
+    "zh": "预试之后，我们观察了六名罗格斯大学 MBS 学生在原系统中预约学业咨询，并在访谈中追问他们在哪些地方犹豫或反复核对。六人都完成了预约。",
+    "keep": false
+  },
+  "e9a24c797517": {
+    "en": "Guessed what institutional labels meant",
+    "zh": "靠猜测理解校方术语",
+    "keep": false
+  },
+  "c2c8e6c9228e": {
+    "en": "Use goals students recognize, such as “Plan my courses.”",
+    "zh": "用学生熟悉的目标来命名，例如「规划选课」。",
+    "keep": false
+  },
+  "5cc11fe25ebe": {
+    "en": "Hesitated when selecting a service category",
+    "zh": "选择服务类别时犹豫",
+    "keep": false
+  },
+  "833b2eaeaf66": {
+    "en": "Use the selected goal to narrow the advisor and time options.",
+    "zh": "根据已选目标缩小顾问和时段的选择范围。",
+    "keep": false
+  },
+  "3f114e10b19b": {
+    "en": "Show that the booking went through and give students the details they need before leaving.",
+    "zh": "明确告知预约已成功，把离开页面前需要核对的信息集中展示。",
     "keep": false
   },
   "4c2d317d4519": {
@@ -5204,214 +6104,9 @@
     "zh": "原始亲和图笔记 · 术语理解与预约信心",
     "keep": false
   },
-  "65c77d1f267b": {
-    "en": "Original confirmation screenshot pending · Observation source: team report",
-    "zh": "原系统确认页截图待补 · 观察记录来自团队报告",
-    "keep": false
-  },
-  "35193fa5aea3": {
-    "en": "Original team UED · Confirmation is the end focus place",
-    "zh": "团队原始 UED · 预约确认是流程最后一个任务节点",
-    "keep": false
-  },
-  "afd7451afc5c": {
-    "en": "Original vision sketch · Yixiao Peng",
-    "zh": "原始愿景草图 · Yixiao Peng",
-    "keep": false
-  },
-  "548271030a70": {
-    "en": "Our four-person Rutgers MBS team redesigned the Navigate360 advising appointment flow for MBS students. I led the confirmation experience, from storyboard to prototype.",
-    "zh": "我们是罗格斯大学 MBS 的四人团队，为 MBS 学生重设计了 Navigate360 学业咨询预约。我负责确认体验，从故事板推进到原型。",
-    "keep": false
-  },
-  "f3c664ee5f14": {
-    "en": "Prototype advisor and time selection filtered to the chosen goal",
-    "zh": "原型按所选目标筛选顾问和可预约时段",
-    "keep": false
-  },
-  "0bafe12ed0d1": {
-    "en": "Prototype goal selection with course planning and graduation progress options",
-    "zh": "原型目标选择页展示课程规划和毕业进度等选项",
-    "keep": false
-  },
-  "3224f66174cc": {
-    "en": "Prototype home with a Book advising action and goal shortcuts",
-    "zh": "原型首页展示咨询预约入口和常用目标快捷操作",
-    "keep": false
-  },
-  "7e6f4cf43deb": {
-    "en": "Prototype testing",
-    "zh": "原型测试",
-    "keep": false
-  },
-  "a5db861ea531": {
-    "en": "Purpose, advisor, time and meeting format are together.",
-    "zh": "把目的、顾问、时间和会面形式放在一起。",
-    "keep": false
-  },
-  "b9f8abd2e570": {
-    "en": "Read the Navigate360 case study",
-    "zh": "阅读 Navigate360 案例",
-    "keep": false
-  },
-  "f8dd0cccbd9e": {
-    "en": "Research & problem discovery",
-    "zh": "研究与问题发现",
-    "keep": false
-  },
-  "3536e690fdd3": {
-    "en": "Research insight",
-    "zh": "研究观察",
-    "keep": false
-  },
-  "d9e88b4fcd14": {
-    "en": "Results are from one five-person course prototype study. The Figma screens above include later explorations.",
-    "zh": "结果来自一次五人课程原型测试。上方的 Figma 画面还包括后续设计探索。",
-    "keep": false
-  },
-  "97daef46ee0d": {
-    "en": "Review the booking and decide whether to add it to a calendar. · Yixiao Peng",
-    "zh": "核对预约详情，并按需添加到日历。· Yixiao Peng",
-    "keep": false
-  },
-  "8ab92cba748e": {
-    "en": "Rutgers MBS · 4 designers",
-    "zh": "罗格斯大学 MBS · 四人团队",
-    "keep": false
-  },
-  "05f50df7909a": {
-    "en": "Rutgers MBS · Contextual Design",
-    "zh": "罗格斯大学 MBS · 情境设计",
-    "keep": false
-  },
-  "921327badd53": {
-    "en": "See advisors and times relevant to the selected goal. · Yuan Feng",
-    "zh": "查看与预约目标相关的顾问和时段。· Yuan Feng",
-    "keep": false
-  },
-  "3f114e10b19b": {
-    "en": "Show that the booking went through and give students the details they need before leaving.",
-    "zh": "明确告知预约已成功，把离开页面前需要核对的信息集中展示。",
-    "keep": false
-  },
-  "716b96f1845a": {
-    "en": "Start with a prominent booking entry and common student goals. · Pranu Sharma",
-    "zh": "突出预约入口与常见学生目标。· Pranu Sharma",
-    "keep": false
-  },
-  "79eb909fd7cb": {
-    "en": "Student-facing goals replace service jargon.",
-    "zh": "用学生熟悉的目标替代校方术语。",
-    "keep": false
-  },
-  "5eb858367b8f": {
-    "en": "Students booked successfully and still double-checked.",
-    "zh": "学生约上了，却还要反复确认。",
-    "keep": false
-  },
-  "b1e9dd659926": {
-    "en": "Students guessed what labels meant",
-    "zh": "学生靠猜测理解标签",
-    "keep": false
-  },
-  "ae977d868bcd": {
-    "en": "Students paused or reread similar options",
-    "zh": "学生在相似选项间停顿或重读",
-    "keep": false
-  },
-  "632f3d5552ed": {
-    "en": "Students verified an already completed booking",
-    "zh": "预约成功后，学生仍要再次核对",
-    "keep": false
-  },
-  "2e747f2d0ec2": {
-    "en": "Success Finalization storyboard · Yixiao Peng",
-    "zh": "预约收尾故事板 · Yixiao Peng",
-    "keep": false
-  },
-  "84031919ffee": {
-    "en": "Success feedback",
-    "zh": "成功反馈",
-    "keep": false
-  },
-  "25b128ae6598": {
-    "en": "System status",
-    "zh": "系统状态",
-    "keep": false
-  },
-  "5985039f106d": {
-    "en": "Team",
-    "zh": "团队",
-    "keep": false
-  },
-  "e03bfe663d8d": {
-    "en": "Team prototype",
-    "zh": "团队原型",
-    "keep": false
-  },
-  "2300e78d45d4": {
-    "en": "Test wording that spells out which notification to expect and when. The later Figma version shows an email message we can bring into that test.",
-    "zh": "测试更明确的通知文案，说明会收到什么、什么时候收到。后续 Figma 画面中的邮件提示可以作为复测起点。",
-    "keep": false
-  },
-  "85c14426bf3b": {
-    "en": "The advisor list is filtered by goal.",
-    "zh": "按目标筛选顾问，再选可预约时段。",
-    "keep": false
-  },
-  "78cc76cd4efc": {
-    "en": "The mobile exploration keeps the same order and stacks the goal choices and booking summary for narrow screens. These Figma screens illustrate the direction.",
-    "zh": "手机端探索沿用同一顺序，将目标选项和预约摘要纵向排列，以适应窄屏。这两张 Figma 界面展示了这个设计方向。",
-    "keep": false
-  },
-  "e96ce85bbdf7": {
-    "en": "The same decisions on a smaller screen.",
-    "zh": "在小屏上保留同样的决策顺序。",
-    "keep": false
-  },
-  "142063773e9b": {
-    "en": "The team kept the redesign to one task. Students start with what they need, see relevant advisors and times, then get a clear confirmation.",
-    "zh": "团队把重设计聚焦在一项任务上。学生先选自己需要的帮助，再查看相关顾问和时段，最后获得清楚的预约确认。",
-    "keep": false
-  },
-  "f5d66da944d3": {
-    "en": "The “Done” indicator shows where the flow ends.",
-    "zh": "用「已完成」标明流程已经走完。",
-    "keep": false
-  },
-  "4c802faecbd5": {
-    "en": "Try a short explanation or contextual tooltip beside overlapping options, then see whether students can distinguish them on the first try.",
-    "zh": "在容易混淆的选项旁加一行说明或情境提示，再看学生能否第一次就分清它们。",
-    "keep": false
-  },
-  "c2c8e6c9228e": {
-    "en": "Use goals students recognize, such as “Plan my courses.”",
-    "zh": "用学生熟悉的目标来命名，例如「规划选课」。",
-    "keep": false
-  },
-  "833b2eaeaf66": {
-    "en": "Use the selected goal to narrow the advisor and time options.",
-    "zh": "根据已选目标缩小顾问和时段的选择范围。",
-    "keep": false
-  },
-  "84192c79ff0f": {
-    "en": "View the Navigate360 case study",
-    "zh": "查看 Navigate360 案例",
-    "keep": false
-  },
-  "f52c66a2aa6b": {
-    "en": "We used User Environment Design to map each decision to a screen. Goal Selection would translate a student’s need into a service category. Confirmation would give them what they needed to finish.",
-    "zh": "我们用 User Environment Design（UED）把每项决策放到对应界面。目标选择页负责把学生需求对应到服务类别，确认页负责交代预约结果和后续安排。",
-    "keep": false
-  },
-  "c27fe5726f47": {
-    "en": "What Happens Next",
-    "zh": "接下来会怎样",
-    "keep": false
-  },
-  "119f518a30cb": {
-    "en": "What I would test next.",
-    "zh": "下一轮我会验证什么？",
+  "ff0b546fd1ad": {
+    "en": "Design process",
+    "zh": "设计推导",
     "keep": false
   },
   "0fa49159740f": {
@@ -5419,9 +6114,99 @@
     "zh": "每一屏该解决什么？",
     "keep": false
   },
-  "8e87e7235dfa": {
-    "en": "What the prototype test showed",
-    "zh": "原型测试结果",
+  "f52c66a2aa6b": {
+    "en": "We used User Environment Design to map each decision to a screen. Goal Selection would translate a student’s need into a service category. Confirmation would give them what they needed to finish.",
+    "zh": "我们用 User Environment Design（UED）把每项决策放到对应界面。目标选择页负责把学生需求对应到服务类别，确认页负责交代预约结果和后续安排。",
+    "keep": false
+  },
+  "3536e690fdd3": {
+    "en": "Research insight",
+    "zh": "研究观察",
+    "keep": false
+  },
+  "e34e1abfbe04": {
+    "en": "Design decision",
+    "zh": "设计决策",
+    "keep": false
+  },
+  "36242eecd1bf": {
+    "en": "Interface solution",
+    "zh": "界面方案",
+    "keep": false
+  },
+  "b1e9dd659926": {
+    "en": "Students guessed what labels meant",
+    "zh": "学生靠猜测理解标签",
+    "keep": false
+  },
+  "1269f3fd4159": {
+    "en": "Ask what they need in their own words",
+    "zh": "先问学生想解决什么问题",
+    "keep": false
+  },
+  "e676f683b202": {
+    "en": "Goal Selection",
+    "zh": "目标选择",
+    "keep": false
+  },
+  "79eb909fd7cb": {
+    "en": "Student-facing goals replace service jargon.",
+    "zh": "用学生熟悉的目标替代校方术语。",
+    "keep": false
+  },
+  "ae977d868bcd": {
+    "en": "Students paused or reread similar options",
+    "zh": "学生在相似选项间停顿或重读",
+    "keep": false
+  },
+  "d202c709cd93": {
+    "en": "Carry their goal into the next decision",
+    "zh": "让已选目标影响下一步",
+    "keep": false
+  },
+  "3703dbe3804a": {
+    "en": "Advisor & Time Selection",
+    "zh": "顾问与时段选择",
+    "keep": false
+  },
+  "85c14426bf3b": {
+    "en": "The advisor list is filtered by goal.",
+    "zh": "按目标筛选顾问，再选可预约时段。",
+    "keep": false
+  },
+  "632f3d5552ed": {
+    "en": "Students verified an already completed booking",
+    "zh": "预约成功后，学生仍要再次核对",
+    "keep": false
+  },
+  "d1ba727773dc": {
+    "en": "Make success and next steps explicit",
+    "zh": "明确告知预约结果与下一步",
+    "keep": false
+  },
+  "d743070540a1": {
+    "en": "Confirmation",
+    "zh": "预约确认",
+    "keep": false
+  },
+  "37487f89550b": {
+    "en": "A clear status, a summary and an optional calendar action.",
+    "zh": "清楚的预约状态、摘要和可选的日历操作。",
+    "keep": false
+  },
+  "5299f011f27b": {
+    "en": "Original User Environment Design diagram linking Home Dashboard, Goal Selection, Advisor and Time, and Confirmation",
+    "zh": "原始 UED 图连接首页、目标选择、顾问与时段和预约确认四个任务节点",
+    "keep": false
+  },
+  "35193fa5aea3": {
+    "en": "Original team UED · Confirmation is the end focus place",
+    "zh": "团队原始 UED · 预约确认是流程最后一个任务节点",
+    "keep": false
+  },
+  "9b50ae0932bb": {
+    "en": "I led the Success Finalization storyboard and designed the Confirmation focus place. I wanted students to know their booking had gone through, check the details in one place and leave knowing what to expect.",
+    "zh": "我负责 Success Finalization（预约收尾）故事板和 Confirmation（预约确认）任务节点的设计。我希望学生能确认预约成功，在一处核对详情，并在离开前知道接下来会发生什么。",
     "keep": false
   },
   "be40f6678fda": {
@@ -5429,19 +6214,14 @@
     "zh": "Yixiao Peng 的预约收尾故事板，画出学生核对预约摘要并添加到日历的过程",
     "keep": false
   },
-  "d9cb62a4638f": {
-    "en": "Yixiao Peng’s original hand-drawn booking confirmation sketch",
-    "zh": "Yixiao Peng 的预约确认页原始手绘草图",
+  "2e747f2d0ec2": {
+    "en": "Success Finalization storyboard · Yixiao Peng",
+    "zh": "预约收尾故事板 · Yixiao Peng",
     "keep": false
   },
-  "925a821dec85": {
-    "en": "participant asked about an email or calendar invitation",
-    "zh": "位参与者询问是否会收到邮件或日历邀请",
-    "keep": false
-  },
-  "7edc52e4cfc2": {
-    "en": "participants hesitated between similar goals",
-    "zh": "位参与者在相似目标之间犹豫",
+  "345b4b1d1d49": {
+    "en": "Before · Existing flow",
+    "zh": "改版前 · 原预约流程",
     "keep": false
   },
   "a67b0edf4e2b": {
@@ -5449,9 +6229,229 @@
     "zh": "「这样就结束了吗？我约好了吗？」",
     "keep": false
   },
-  "3640a0dc681d": {
-    "en": "← All work",
-    "zh": "← 返回作品列表",
+  "5ff68c8fdadf": {
+    "en": "One participant asked this while rereading the confirmation details.",
+    "zh": "有位参与者重读确认信息时，问了这句话。",
+    "keep": false
+  },
+  "65c77d1f267b": {
+    "en": "Original confirmation screenshot pending · Observation source: team report",
+    "zh": "原系统确认页截图待补 · 观察记录来自团队报告",
+    "keep": false
+  },
+  "a09ff67896d1": {
+    "en": "After · Figma prototype detail",
+    "zh": "改版后 · Figma 原型局部",
+    "keep": false
+  },
+  "24173a475481": {
+    "en": "Confirmation detail with a success heading, Done status, appointment summary, next steps and Add to Calendar",
+    "zh": "确认页局部包含成功提示、完成状态、预约摘要、后续步骤和添加到日历",
+    "keep": false
+  },
+  "dfce3f2d7d66": {
+    "en": "Later Figma confirmation screen · Select image to enlarge",
+    "zh": "后续 Figma 确认页 · 点击图片放大",
+    "keep": false
+  },
+  "84031919ffee": {
+    "en": "Success feedback",
+    "zh": "成功反馈",
+    "keep": false
+  },
+  "5e9ca6b5cef0": {
+    "en": "A checkmark and “Appointment confirmed” give the result first.",
+    "zh": "用勾选图标和「预约成功」先给出结果。",
+    "keep": false
+  },
+  "25b128ae6598": {
+    "en": "System status",
+    "zh": "系统状态",
+    "keep": false
+  },
+  "f5d66da944d3": {
+    "en": "The “Done” indicator shows where the flow ends.",
+    "zh": "用「已完成」标明流程已经走完。",
+    "keep": false
+  },
+  "f89c0e38d540": {
+    "en": "Appointment summary",
+    "zh": "预约摘要",
+    "keep": false
+  },
+  "a5db861ea531": {
+    "en": "Purpose, advisor, time and meeting format are together.",
+    "zh": "把目的、顾问、时间和会面形式放在一起。",
+    "keep": false
+  },
+  "c27fe5726f47": {
+    "en": "What Happens Next",
+    "zh": "接下来会怎样",
+    "keep": false
+  },
+  "eb81a808fbbd": {
+    "en": "Explain what to expect and where to change the booking.",
+    "zh": "说明后续安排，以及在哪里改期或取消。",
+    "keep": false
+  },
+  "f5d6ae77d849": {
+    "en": "Add to Calendar",
+    "zh": "添加到日历",
+    "keep": false
+  },
+  "2ed86a0dfd22": {
+    "en": "Keep saving the appointment an optional action.",
+    "zh": "把保存日程作为可选操作。",
+    "keep": false
+  },
+  "d1e758408c79": {
+    "en": "Home Dashboard",
+    "zh": "预约首页",
+    "keep": false
+  },
+  "a79843b2e40d": {
+    "en": "Everyone finished. Most felt sure they were done.",
+    "zh": "五人都完成了预约，四人确信已经约好。",
+    "keep": false
+  },
+  "92acc3c630d4": {
+    "en": "Five Rutgers MBS students booked a course-registration advising appointment in a moderated think-aloud test. Three also took part in the earlier research.",
+    "zh": "五名罗格斯大学 MBS 学生在主持式出声思考测试中完成同一项选课咨询预约，其中三人也参加过前期研究。",
+    "keep": false
+  },
+  "61abea57fe36": {
+    "en": "Fully confident at confirmation",
+    "zh": "在确认页明确表示有信心",
+    "keep": false
+  },
+  "d9e88b4fcd14": {
+    "en": "Results are from one five-person course prototype study. The Figma screens above include later explorations.",
+    "zh": "结果来自一次五人课程原型测试。上方的 Figma 画面还包括后续设计探索。",
+    "keep": false
+  },
+  "a0c88470f28b": {
+    "en": "Iteration & reflection",
+    "zh": "迭代与反思",
+    "keep": false
+  },
+  "119f518a30cb": {
+    "en": "What I would test next.",
+    "zh": "下一轮我会验证什么？",
+    "keep": false
+  },
+  "7edc52e4cfc2": {
+    "en": "participants hesitated between similar goals",
+    "zh": "位参与者在相似目标之间犹豫",
+    "keep": false
+  },
+  "4c802faecbd5": {
+    "en": "Try a short explanation or contextual tooltip beside overlapping options, then see whether students can distinguish them on the first try.",
+    "zh": "在容易混淆的选项旁加一行说明或情境提示，再看学生能否第一次就分清它们。",
+    "keep": false
+  },
+  "925a821dec85": {
+    "en": "participant asked about an email or calendar invitation",
+    "zh": "位参与者询问是否会收到邮件或日历邀请",
+    "keep": false
+  },
+  "2300e78d45d4": {
+    "en": "Test wording that spells out which notification to expect and when. The later Figma version shows an email message we can bring into that test.",
+    "zh": "测试更明确的通知文案，说明会收到什么、什么时候收到。后续 Figma 画面中的邮件提示可以作为复测起点。",
+    "keep": false
+  },
+  "91c5556be5e4": {
+    "en": "My takeaway",
+    "zh": "我的收获",
+    "keep": false
+  },
+  "d3a513c99d0b": {
+    "en": "A task can be technically complete while still feeling incomplete to the user.",
+    "zh": "系统可以已经完成任务，用户却仍然觉得事情没有办妥。",
+    "keep": false
+  },
+  "74f2a3a552de": {
+    "en": "I now design the last screen around what people need to know before they can confidently move on.",
+    "zh": "现在设计最后一屏时，我会先问：用户还需要知道什么，才能放心地继续做下一件事？",
+    "keep": false
+  },
+  "b7c6c6f73382": {
+    "en": "All six participants in the original study also completed the task. In the prototype test, students hesitated less, and all five moved through advisor and time selection without backtracking.",
+    "zh": "前期观察中的六人也都完成了预约。原型测试中，学生的犹豫更少，五人都在顾问与时段选择阶段顺利继续，没有回退。",
+    "keep": false
+  },
+  "d3c735535b12": {
+    "en": "View selected work",
+    "zh": "浏览精选作品",
+    "keep": false
+  },
+  "a9383eed4ccb": {
+    "en": "Prototype test participants felt fully confident at confirmation.",
+    "zh": "名原型测试参与者在确认页明确表示有信心。",
+    "keep": false
+  },
+  "f3bdd5555865": {
+    "en": "Physical evidence cards",
+    "zh": "实体证据卡牌",
+    "keep": false
+  },
+  "90dcd38c0243": {
+    "en": "How the Workbench balances two jobs",
+    "zh": "工作台如何兼顾两类任务",
+    "keep": false
+  },
+  "35902cbd6292": {
+    "en": "One exploration gave urgent work its own spotlight. The r6 handoff kept a task overview above the business shortcuts so both kinds of work have a clear entry.",
+    "zh": "一版探索单独突出紧急任务。r6 交付稿在常用业务快捷入口上方放置任务概览，让这两类工作各有清晰入口。",
+    "keep": false
+  },
+  "b69111953e55": {
+    "en": "Workbench exploration with a highlighted urgent task and separate business entries",
+    "zh": "工作台探索稿单独突出紧急任务，并另设业务入口",
+    "keep": false
+  },
+  "6856cd5b92c6": {
+    "en": "Workbench exploration",
+    "zh": "工作台探索稿",
+    "keep": false
+  },
+  "02ac214e57c7": {
+    "en": "r6 Workbench with a task overview above business shortcuts",
+    "zh": "r6 工作台在业务快捷入口上方展示任务概览",
+    "keep": false
+  },
+  "8319a8e38d0d": {
+    "en": "r6 handoff · Task overview",
+    "zh": "r6 交付稿 · 任务概览",
+    "keep": false
+  },
+  "115e410f01dc": {
+    "en": "Get in touch",
+    "zh": "联系我",
+    "keep": false
+  },
+  "761d137a2a92": {
+    "en": "View all work",
+    "zh": "查看全部项目",
+    "keep": false
+  },
+  "f0b691a9f50b": {
+    "en": "Case study index",
+    "zh": "案例索引",
+    "keep": false
+  },
+  "955193ef1844": {
+    "en": "Redesigning how Rutgers students book and confirm advising appointments.",
+    "zh": "重新设计罗格斯大学学生预约学业咨询与确认预约的流程。",
+    "keep": false
+  },
+  "9c5960b11aed": {
+    "en": "More case studies",
+    "zh": "更多案例",
+    "keep": false
+  },
+  "47d1074714b2": {
+    "en": "Enlarge image",
+    "zh": "放大图像",
     "keep": false
   }
 }

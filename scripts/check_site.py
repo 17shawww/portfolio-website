@@ -40,6 +40,7 @@ for name,page in pages.items():
         checked+=1
 expected={'robots.txt','sitemap.xml','styles.css','site.js',
           'wmmp-case.css','wmmp-case.js','assets/portfolio/yp-monogram.png','signature-motion.css','signature-motion.js','project-transitions.css','project-transitions.js','immersive-case.css','immersive-case.js'}
+expected.update({'assets/portfolio/yp-monogram-display.webp', 'assets/portfolio/yp-favicon.png'})
 case_images={'workbench.png','messages.png','statistics.png','management.png','all-business.png',
              'safety-form.png','exploration-01.png','exploration-04.png','foundations.png','components.png',
              'original-workbench.jpg','original-safety.jpg','original-messages.jpg',
@@ -62,13 +63,17 @@ expected.update('assets/about/'+name for name in (
     'climb.webp', 'detail.webp', 'guitar.webp', 'sim.webp', 'snow.webp', 'cat.webp', 'steam-cs2.webp', 'steam-apex.webp', 'steam-wukong.webp', 'steam-elden-ring.webp',
 ))
 expected.update(name for page in PAGES for name in (page, 'zh/'+page))
-expected.update({'navigate360.css', 'navigate360.js'})
+expected.update({'navigate360.css', 'navigate360.js', 'portfolio-polish.css'})
 expected.update('assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail'))
 expected.update({'lexflow.css','lexflow-case.css','lexflow-editorial.css','lexflow-case.js'})
 expected.update('assets/lexflow/web/'+name+'.png' for name in ('home', 'intake', 'recommendation', 'clue', 'evidence'))
 expected.update({'localization.css','i18n.js','i18n-data.js','coming-soon.js'})
 expected.update({'ink-character.css','ink-character.js'})
 expected.update('assets/portfolio/ink/'+pose+'.webp' for pose in ('idle','look','walk','jump','sit','climb','surprise','sleep','climb-cycle','walk-cycle'))
+expected.update('assets/portfolio/covers/'+name+'.webp' for name in (
+    'wmmp-workbench', 'wmmp-task', 'wmmp-statistics',
+    'lexflow-clue', 'lexflow-recommendation', 'lexflow-evidence', 'navigate360-confirmation',
+))
 actual={p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if p.is_file()}
 if actual!=expected:errors.append(f'Deployment allowlist mismatch: extra={sorted(actual-expected)}, missing={sorted(expected-actual)}')
 for name in ['index.html','work.html','about.html']:

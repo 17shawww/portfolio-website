@@ -1,12 +1,10 @@
 """Publish portfolio pages and branding from an explicit allowlist."""
-from pathlib import Path
 import hashlib
 import shutil
 import json
-from localize_site import render, CATALOG, PAGES, route, ORIGIN
+from localize_site import render, CATALOG, PAGES, route, ORIGIN, ROOT, SOURCE
 
-root = Path(__file__).resolve().parents[1]
-out = root / "dist"
+out = ROOT / "dist"
 pages = PAGES
 case_images = ["workbench.png", "messages.png", "statistics.png", "management.png",
                "all-business.png", "safety-form.png", "exploration-01.png",
@@ -17,9 +15,14 @@ case_demo = ["index.html", "assets/index-ipdpVm6X.js", "assets/index-DQ4IFDZL.cs
              "assets/login-industrial-C9ytOitd.png", "assets/workbench-harbor-Bp7slw5B.png"]
 assets = ["robots.txt", "sitemap.xml", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "assets/portfolio/yp-monogram.png", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js"]
 assets += ["localization.css", "i18n.js", "coming-soon.js"]
+assets += ["assets/portfolio/yp-monogram-display.webp", "assets/portfolio/yp-favicon.png"]
 assets += ["ink-character.css", "ink-character.js", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js"]
 assets += ["assets/lexflow/web/" + name + ".png" for name in ("home", "intake", "recommendation", "clue", "evidence")]
 assets += ["assets/portfolio/ink/" + pose + ".webp" for pose in ("idle", "look", "walk", "jump", "sit", "climb", "surprise", "sleep", "climb-cycle", "walk-cycle")]
+assets += ["assets/portfolio/covers/" + name + ".webp" for name in (
+    "wmmp-workbench", "wmmp-task", "wmmp-statistics",
+    "lexflow-clue", "lexflow-recommendation", "lexflow-evidence", "navigate360-confirmation",
+)]
 assets += ["assets/wmmp/" + name for name in case_images]
 assets += ["assets/wmmp/r6-" + screen + ".png" for screen in (
     "workbench", "messages", "statistics", "management",
@@ -31,14 +34,19 @@ assets += ["assets/wmmp/" + name for name in (
 )]
 assets += ["assets/wmmp/demo/" + name for name in case_demo]
 assets += ["assets/about/" + name for name in ("about.css", "portrait.webp", "portrait-small.webp", "model.webp", "footwear-sketch.webp", "sensory-garden-sketch.webp", "climb.webp", "detail.webp", "guitar.webp", "sim.webp", "snow.webp", "cat.webp", "steam-cs2.webp", "steam-apex.webp", "steam-wukong.webp", "steam-elden-ring.webp")]
-assets += ['navigate360.css', 'navigate360.js']
+assets += ['navigate360.css', 'navigate360.js', 'portfolio-polish.css']
 assets += ['assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail')]
 
+
+def source_path(name):
+    return (ROOT if name.startswith("assets/") else SOURCE) / name
+
+
 for name in pages + assets:
-    if not (root / name).is_file():
+    if not source_path(name).is_file():
         raise FileNotFoundError(name)
-versions = {name: hashlib.sha256((root / name).read_bytes()).hexdigest()[:12]
-            for name in ["styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js", "localization.css", "i18n.js", "coming-soon.js", "ink-character.css", "ink-character.js", "assets/wmmp/editorial.css", "assets/about/about.css", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js", "navigate360.css", "navigate360.js"]}
+versions = {name: hashlib.sha256(source_path(name).read_bytes()).hexdigest()[:12]
+            for name in ["styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js", "localization.css", "i18n.js", "coming-soon.js", "ink-character.css", "ink-character.js", "assets/wmmp/editorial.css", "assets/about/about.css", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js", "navigate360.css", "navigate360.js", "portfolio-polish.css"]}
 # Rebuild generated output so an older case study/image cannot survive locally
 # or in a restored build cache. Source files outside dist are never removed.
 if out.is_symlink():
@@ -53,11 +61,11 @@ for name in pages:
     for language in ['en', 'zh']:
         destination=out / ('zh' if language=='zh' else '') / name
         destination.parent.mkdir(parents=True, exist_ok=True)
-        destination.write_text(render((root/name).read_text(), name, language, versions), encoding='utf-8')
+        destination.write_text(render(source_path(name).read_text(), name, language, versions), encoding='utf-8')
 for name in assets:
     destination = out / name
     destination.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(root / name, destination)
+    shutil.copy2(source_path(name), destination)
 print("Portfolio static website ready in", out)
 
 # Generated from the same route definition; historic source sitemap remains preserved.

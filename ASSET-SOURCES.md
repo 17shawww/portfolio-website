@@ -114,3 +114,25 @@ The website layout adapts the [web asset boards](https://www.figma.com/design/Vm
 ## Navigate360
 
 The case covers the Rutgers MBS Contextual Design team’s advising booking prototype. The four desktop and two mobile interface images were exported from Figma. The research affinity notes, User Environment Design diagram and confirmation sketch are excerpts from the team’s Week 13 submission. The confirmation detail is a crop of the desktop export. All source documents stay in the local records.
+
+## Portfolio · presentation covers
+
+The WebP files in `assets/portfolio/covers/` are resized derivatives of existing
+project artwork. They appear on Home, Work and the related case study links.
+The evidence sections and image viewers use their original exports.
+
+| Cover file stem | Original | Width |
+| --- | --- | ---: |
+| `wmmp-workbench` | `assets/wmmp/r6-workbench.png` | 520 px |
+| `wmmp-task` | `assets/wmmp/r6-message-task.png` | 520 px |
+| `wmmp-statistics` | `assets/wmmp/r6-statistics.png` | 520 px |
+| `lexflow-clue` | `assets/lexflow/web/clue.png` | 460 px |
+| `lexflow-recommendation` | `assets/lexflow/web/recommendation.png` | 390 px |
+| `lexflow-evidence` | `assets/lexflow/web/evidence.png` | 460 px |
+| `navigate360-confirmation` | `assets/navigate360/confirm.jpg` | 1440 px |
+
+## YP monogram · display and favicon
+
+`assets/portfolio/yp-monogram-display.webp` and `assets/portfolio/yp-favicon.png`
+are resized derivatives of `assets/portfolio/yp-monogram.png`, at 960 × 640 and
+96 × 96 respectively. The original remains the site’s social preview image.

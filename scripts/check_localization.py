@@ -2,7 +2,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import hashlib,json,re
-from localize_site import ROOT, PAGES, CATALOG, TRANSLATIONS, normalize
+from localize_site import ROOT, SOURCE, PAGES, CATALOG, TRANSLATIONS, normalize
 class Inventory(HTMLParser):
     def __init__(self):super().__init__();self.strings=set();self.skip=0
     def add(self,value):
@@ -24,7 +24,7 @@ for key,value in CATALOG.items():
 for name in ['Yixiao Peng','YIXIAO PENG','LinkedIn','MindAware','Chakra Solutions','Figma · Notion','ChatGPT · Codex','WMMP']:
     if TRANSLATIONS.get(name)!=name:report['errors'].append('Changed preserved brand/tool name: '+name)
 for page in PAGES:
-    p=Inventory();p.feed((ROOT/page).read_text())
+    p=Inventory();p.feed((SOURCE/page).read_text())
     missing=sorted(p.strings-TRANSLATIONS.keys())
     preserved=sorted(s for s in p.strings if TRANSLATIONS.get(s)==s)
     report['pages'][page]={'unique_source_strings':len(p.strings),'translated_strings':sum(TRANSLATIONS.get(s)!=s and s in TRANSLATIONS for s in p.strings),'preserved_names_tokens':preserved,'missing':missing}

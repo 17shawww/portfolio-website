@@ -1,4 +1,4 @@
-document.documentElement.classList.add('js');
+document.documentElement.classList.add('js', 'menu-enabled');
 const menuButton=document.querySelector('.menu-toggle');
 const nav=document.querySelector('#primary-navigation');
 function closeMenu(){nav.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='Menu';}

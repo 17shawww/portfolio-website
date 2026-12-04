@@ -4,9 +4,10 @@ from html import escape
 from pathlib import Path
 import json, re
 ROOT=Path(__file__).resolve().parents[1]
+SOURCE=ROOT
 ORIGIN='https://yixiao-peng-portfolio.vercel.app'
 PAGES=['index.html','work.html','about.html','wuhan-marine-machinery.html','lexflow.html','navigate360.html']
-CATALOG=json.loads((ROOT/'locales/catalog.json').read_text())
+CATALOG=json.loads((SOURCE/'locales/catalog.json').read_text())
 TRANSLATIONS={v['en']:v['zh'] for v in CATALOG.values()}
 def normalize(s):return re.sub(r'\s+',' ',s).strip()
 def translated(s,lang):
@@ -45,6 +46,9 @@ class LocalizedPage(HTMLParser):
         if t=='head':
             self.parts.append('<head>');return
         if t=='script' and a.get('src','').startswith('/site.js'):
+            # Collapse the mobile menu before first paint, with links as the load-failure fallback.
+            self.parts.append('<script>document.documentElement.classList.add("menu-enabled");</script>')
+            a['onerror']="document.documentElement.classList.remove('menu-enabled')"
             self.parts.append('<script src="/i18n-data.js?v='+self.versions['i18n-data.js']+'" defer></script><script src="/i18n.js?v='+self.versions['i18n.js']+'" defer></script>')
         self.parts.append('<'+t+''.join(' '+k+('="'+escape(v,quote=True)+'"' if v is not None else '') for k,v in a.items())+'>')
     def handle_endtag(self,t):
@@ -52,12 +56,15 @@ class LocalizedPage(HTMLParser):
         if t=='body' and self.page in ('index.html', 'about.html', 'wuhan-marine-machinery.html'):
             self.parts.append(companion_markup())
         if t=='head':
+            self.parts.append(f'<link rel="stylesheet" href="/portfolio-polish.css?v={self.versions["portfolio-polish.css"]}">')
             if self.page in ('index.html', 'about.html', 'wuhan-marine-machinery.html'):
                 self.parts.append(f'<link rel="stylesheet" href="/ink-character.css?v={self.versions["ink-character.css"]}">')
                 self.parts.append(f'<script src="/ink-character.js?v={self.versions["ink-character.js"]}" defer></script>')
             for lang in ('en','zh'):
                 self.parts.append('<link rel="alternate" hreflang="'+('zh-Hans' if lang=='zh' else 'en')+'" href="'+ORIGIN+route(self.page,lang)+'">')
-            self.parts.append('<link rel="alternate" hreflang="x-default" href="'+ORIGIN+route(self.page,'en')+'"><meta property="og:locale" content="'+('zh_CN' if self.lang=='zh' else 'en_US')+'"><link rel="stylesheet" href="/localization.css?v='+self.versions['localization.css']+'"><script src="/coming-soon.js?v='+self.versions['coming-soon.js']+'" defer></script>')
+            self.parts.append('<link rel="alternate" hreflang="x-default" href="'+ORIGIN+route(self.page,'en')+'"><meta property="og:locale" content="'+('zh_CN' if self.lang=='zh' else 'en_US')+'"><link rel="stylesheet" href="/localization.css?v='+self.versions['localization.css']+'">')
+            if self.page == 'work.html':
+                self.parts.append(f'<script src="/coming-soon.js?v={self.versions["coming-soon.js"]}" defer></script>')
         if t=='nav' and self.navs.pop():
             self.parts.append('<span class="language-switch" role="group" aria-label="'+('语言' if self.lang=='zh' else 'Language')+'">'+''.join('<a data-language="'+l+'" href="'+route(self.page,l)+'" lang="'+('zh-Hans' if l=='zh' else 'en')+'"'+(' aria-current="true"' if l==self.lang else '')+'>'+label+'</a>' for l,label in [('en','EN'),('zh','中文')])+'</span>')
         self.parts.append('</'+t+'>')
