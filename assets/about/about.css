@@ -57,6 +57,14 @@
   font-size: clamp(15px, 1.55vw, 21px);
   line-height: 1.5;
 }
+.about-editorial .about-resume {
+  margin-top: 8px;
+  min-height: 44px;
+  align-content: center;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
 .about-editorial .about-portrait {
   position: relative;
   width: min(100%, 490px);
