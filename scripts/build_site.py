@@ -22,6 +22,7 @@ assets += ["assets/portfolio/ink/" + pose + ".webp" for pose in ("idle", "look",
 assets += ["assets/portfolio/covers/" + name + ".webp" for name in (
     "wmmp-workbench", "wmmp-task", "wmmp-statistics",
     "lexflow-clue", "lexflow-recommendation", "lexflow-evidence", "navigate360-confirmation",
+    "wmmp-exploration", "navigate360-storyboard",
 )]
 assets += ["assets/wmmp/" + name for name in case_images]
 assets += ["assets/wmmp/r6-" + screen + ".png" for screen in (
@@ -35,7 +36,7 @@ assets += ["assets/wmmp/" + name for name in (
 assets += ["assets/wmmp/demo/" + name for name in case_demo]
 assets += ["assets/about/" + name for name in ("about.css", "portrait.webp", "portrait-small.webp", "model.webp", "footwear-sketch.webp", "sensory-garden-sketch.webp", "climb.webp", "detail.webp", "guitar.webp", "sim.webp", "snow.webp", "cat.webp", "steam-cs2.webp", "steam-apex.webp", "steam-wukong.webp", "steam-elden-ring.webp")]
 assets += ['navigate360.css', 'navigate360.js', 'portfolio-polish.css']
-assets += ['assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail')]
+assets += ['assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard')]
 
 
 def source_path(name):

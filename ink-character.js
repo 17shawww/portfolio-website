@@ -1,5 +1,7 @@
 /* One ink contour both depicts and controls native document scrolling. */
 (() => {
+  const hero = document.querySelector('.editorial-ink');
+  if (hero) greetInHero(hero);
   const actor = document.querySelector('.ink-companion');
   if (!actor) return;
   const chapterNav = document.querySelector('.wm-nav, .chapter-nav');
@@ -9,7 +11,6 @@
   }
 
   const root = document.documentElement;
-  const card = document.querySelector('a.home-case');
   const footer = document.querySelector('footer');
   const viewport = window.visualViewport;
   const wide = matchMedia('(min-width: 1100px) and (min-height: 540px)');
@@ -31,7 +32,7 @@
     [1, 11, .25],
   ];
   const clamp = value => Math.max(0, Math.min(1, value));
-  let frame = 0, restTimer, reading, resting = false, pointer, departure;
+  let frame = 0, restTimer, reading, resting = false, pointer;
 
   function sample(progress) {
     const i = profile.findIndex(([at]) => at >= progress);
@@ -101,7 +102,6 @@
   route.append(actor);
 
   const climb = actor.firstElementChild;
-  climb.src = '/assets/portfolio/ink/climb.webp';
   climb.className = 'ink-climbing-pose';
   climb.width = 515;
   climb.height = 760;
@@ -121,7 +121,6 @@
   actor.append(cycle);
 
   const sit = new Image(546, 760);
-  sit.src = '/assets/portfolio/ink/sit.webp';
   sit.alt = '';
   sit.className = 'ink-resting-pose';
   sit.draggable = false;
@@ -129,7 +128,6 @@
 
   function update() {
     frame = 0;
-    if (departure) return;
     const eligible = wide.matches && !reduced.matches && (viewport?.scale ?? 1) <= 1.05;
     root.classList.toggle('has-ink-scrollbar', eligible);
     const range = root.scrollHeight - innerHeight;
@@ -143,7 +141,8 @@
       return;
     }
 
-    if (!jump.hasAttribute('src')) jump.src = '/assets/portfolio/ink/jump.webp';
+    if (!climb.src.endsWith('/climb.webp')) climb.src = '/assets/portfolio/ink/climb.webp';
+    if (!sit.hasAttribute('src')) sit.src = '/assets/portfolio/ink/sit.webp';
     if (!cels.hasAttribute('src')) cels.src = '/assets/portfolio/ink/climb-cycle.webp';
     const progress = clamp(scrollY / range);
     const rail = route.getBoundingClientRect();
@@ -184,7 +183,7 @@
   }
 
   route.addEventListener('pointerdown', event => {
-    if (departure || event.button !== 0 || !event.isPrimary) return;
+    if (event.button !== 0 || !event.isPrimary) return;
     event.preventDefault();
     pointer = event.pointerId;
     route.focus({preventScroll: true});
@@ -192,11 +191,10 @@
     seek(event.clientY);
   });
   route.addEventListener('pointermove', event => {
-    if (!departure && event.pointerId === pointer) seek(event.clientY);
+    if (event.pointerId === pointer) seek(event.clientY);
   });
   route.addEventListener('lostpointercapture', () => { pointer = undefined; });
   route.addEventListener('keydown', event => {
-    if (departure) return;
     const steps = {ArrowDown: 40, ArrowUp: -40, PageDown: innerHeight * .9, PageUp: -innerHeight * .9};
     let top;
     if (event.key === 'Home') top = 0;
@@ -207,125 +205,62 @@
     scrollTo({top, behavior: 'instant'});
   });
 
-  const jump = new Image();
-  jump.alt = '';
-  jump.className = 'ink-portal-jump';
-
-  function navigate(run, reveal) {
-    if (departure !== run || run.navigating) return;
-    run.navigating = true;
-    clearTimeout(run.timer);
-    if (reveal && !reduced.matches) {
-      try {
-        sessionStorage.setItem('portfolio-ink-portal', JSON.stringify({
-          destination: run.destination.href, timestamp: Date.now(),
-        }));
-      } catch {}
-    }
-    location.assign(run.destination.href);
-  }
-
-  function restore() {
-    const run = departure;
-    if (!run) return;
-    departure = undefined;
-    clearTimeout(run.timer);
-    run.layer.getAnimations?.({subtree: true}).forEach(animation => animation.cancel());
-    route.append(actor);
-    jump.remove();
-    run.layer.remove();
-    route.removeAttribute('inert');
-    schedule();
-  }
-
-  async function launch(run, origin, door) {
-    const middle = {x: (origin.x + door.x) / 2 - 5,
-      y: Math.max(30, Math.min(origin.y, door.y) - 53)};
-    const entrance = {x: door.x + 9, y: door.y - 15};
-    const keyframes = Array.from({length: 11}, (_, index) => {
-      const t = index / 10, remaining = 1 - t;
-      const x = remaining ** 2 * origin.x + 2 * remaining * t * middle.x + t ** 2 * entrance.x;
-      const y = remaining ** 2 * origin.y + 2 * remaining * t * middle.y + t ** 2 * entrance.y;
-      return {transform: `translate(${x}px,${y}px) rotate(${-8 * Math.sin(t * Math.PI)}deg)`};
-    });
-    const flight = actor.animate(keyframes, {duration: 520, easing: 'cubic-bezier(.26,.56,.39,1)', fill: 'forwards'});
-    run.door.animate([{transform: 'scale(.25,.05)', opacity: 0},
-      {transform: 'scale(1)', opacity: 1}], {
-      duration: 205, delay: 280, easing: 'cubic-bezier(.2,.7,.3,1)', fill: 'both',
-    });
-    await flight.finished;
-
-    await actor.animate([
-      {transform: keyframes.at(-1).transform, opacity: 1},
-      {transform: `translate(${door.x + 14}px,${door.y - 5}px) scale(.45)`, opacity: .3, offset: .8},
-      {transform: `translate(${door.x + 14}px,${door.y - 5}px) scale(.30)`, opacity: 0},
-    ], {duration: 190, easing: 'ease-in', fill: 'forwards'}).finished;
-
-    await run.veil.animate([
-      {clipPath: `ellipse(15px 22px at ${door.x}px ${door.y}px)`},
-      {clipPath: `ellipse(145vmax 145vmax at ${door.x}px ${door.y}px)`},
-    ], {duration: 290, easing: 'cubic-bezier(.52,.06,.32,1)', fill: 'forwards'}).finished;
-    navigate(run, true);
-  }
-
-  card?.addEventListener('click', event => {
-    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
-        event.shiftKey || event.altKey || card.hasAttribute('download') ||
-        (card.target && card.target !== '_self')) return;
-    if (departure) { event.preventDefault(); return; }
-
-    const destination = new URL(card.href);
-    if (destination.origin !== location.origin ||
-        !/^\/(?:zh\/)?wuhan-marine-machinery\.html$/.test(destination.pathname) ||
-        route.hidden || reduced.matches || !actor.animate || !jump.complete || !jump.naturalWidth) return;
-
-    const origin = actor.getBoundingClientRect();
-    const bounds = card.getBoundingClientRect();
-    const cta = card.querySelector('.home-case-cta')?.getBoundingClientRect();
-    if (bounds.top >= innerHeight || bounds.bottom <= 0 || origin.top < 0 || origin.top >= innerHeight) return;
-
-    event.preventDefault();
-    const door = {x: Math.min(bounds.right + 20, innerWidth - 20),
-      y: Math.min(innerHeight - 42, Math.max(48, cta ? cta.top + cta.height / 2 : bounds.top + bounds.height / 2))};
-    const layer = document.createElement('div');
-    layer.className = 'ink-portal-layer';
-    layer.setAttribute('aria-hidden', 'true');
-    layer.innerHTML = '<div class="ink-portal-door"></div><div class="ink-portal-veil"></div>';
-    layer.style.setProperty('--door-x', door.x + 'px');
-    layer.style.setProperty('--door-y', door.y + 'px');
-    const run = {layer, door: layer.firstElementChild, veil: layer.lastElementChild, destination};
-    departure = run;
-    run.timer = setTimeout(() => navigate(run, false), 1230);
-    try {
-      document.body.append(layer);
-      route.inert = true;
-      layer.append(actor);
-      actor.append(jump);
-      clearTimeout(restTimer);
-      launch(run, {x: origin.left, y: origin.top}, door).catch(() => navigate(run, false));
-    } catch {
-      navigate(run, false);
-    }
-  });
-
   actor.hidden = false;
   climb.addEventListener('load', schedule);
   sit.addEventListener('load', schedule);
   addEventListener('scroll', schedule, {passive: true});
   addEventListener('resize', schedule, {passive: true});
-  addEventListener('pageshow', () => { restore(); schedule(); });
-  addEventListener('pagehide', () => { if (departure) clearTimeout(departure.timer); });
+  addEventListener('pageshow', schedule);
   addEventListener('load', schedule, {once: true});
   viewport?.addEventListener('resize', schedule, {passive: true});
   wide.addEventListener('change', schedule);
-  reduced.addEventListener('change', () => {
-    if (departure && reduced.matches) navigate(departure, false);
-    schedule();
-  });
+  reduced.addEventListener('change', schedule);
   document.addEventListener('visibilitychange', schedule);
   document.addEventListener('portfolio:languagechange', schedule);
   if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(document.body);
   schedule();
+
+  function greetInHero(stage) {
+    const button = stage.querySelector('.editorial-ink-greet');
+    const reply = stage.querySelector('.editorial-ink-response');
+    const greeting = stage.querySelector('.editorial-ink-greeting');
+    const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    let frame = 0;
+    let returnTimer;
+
+    function settle() {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      stage.style.removeProperty('--ink-x');
+      stage.style.removeProperty('--ink-y');
+    }
+    stage.addEventListener('pointermove', event => {
+      if (event.pointerType !== 'mouse' || !finePointer.matches || reducedMotion.matches) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const bounds = stage.getBoundingClientRect();
+        const x = (event.clientX - bounds.left) / bounds.width - .5;
+        const y = (event.clientY - bounds.top) / bounds.height - .5;
+        stage.style.setProperty('--ink-x', (x * 14).toFixed(1) + 'px');
+        stage.style.setProperty('--ink-y', (y * 8).toFixed(1) + 'px');
+      });
+    }, {passive: true});
+    stage.addEventListener('pointerleave', settle);
+    finePointer.addEventListener('change', settle);
+    reducedMotion.addEventListener('change', settle);
+    button.addEventListener('click', () => {
+      clearTimeout(returnTimer);
+      reply.textContent = greeting.textContent;
+      stage.dataset.greeting = '';
+      returnTimer = setTimeout(() => {
+        reply.textContent = '';
+        delete stage.dataset.greeting;
+      }, 1800);
+    });
+    button.hidden = false;
+  }
 
   function followChapters(nav, character) {
     const html = document.documentElement;

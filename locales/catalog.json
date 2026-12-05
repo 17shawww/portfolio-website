@@ -6453,5 +6453,35 @@
     "en": "Enlarge image",
     "zh": "放大图像",
     "keep": false
+  },
+  "6d995dba1af0": {
+    "en": "Say hello",
+    "zh": "打个招呼",
+    "keep": false
+  },
+  "334d016f755c": {
+    "en": "Hello!",
+    "zh": "你好！",
+    "keep": false
+  },
+  "b65deae329e6": {
+    "en": "Platform modules",
+    "zh": "平台四个模块",
+    "keep": false
+  },
+  "e90227e25264": {
+    "en": "The storyboard sets out the last moments of booking: see that it worked, review the details, and decide whether to add the appointment to a calendar. The sketch and later Figma screen below turn those moments into elements on the confirmation page.",
+    "zh": "故事板梳理了预约收尾的三个动作：确认成功、核对详情，再决定是否加入日历。手绘草图与下方的后续 Figma 界面把这三个动作落实为确认页上的具体设计。",
+    "keep": false
+  },
+  "0ec136272dfd": {
+    "en": "Prototype test participants expressed confidence their appointment was booked.",
+    "zh": "原型测试参与者在确认页表示有信心预约已完成。",
+    "keep": false
+  },
+  "98f6c65cc355": {
+    "en": "Confident the appointment was booked",
+    "zh": "有信心预约已完成",
+    "keep": false
   }
 }

@@ -2,7 +2,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
-from localize_site import PAGES
+from localize_site import PAGES, ORIGIN
 ROOT=Path(__file__).resolve().parents[1]/'dist'
 class Page(HTMLParser):
     def __init__(self,text):
@@ -64,7 +64,7 @@ expected.update('assets/about/'+name for name in (
 ))
 expected.update(name for page in PAGES for name in (page, 'zh/'+page))
 expected.update({'navigate360.css', 'navigate360.js', 'portfolio-polish.css'})
-expected.update('assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail'))
+expected.update('assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard'))
 expected.update({'lexflow.css','lexflow-case.css','lexflow-editorial.css','lexflow-case.js'})
 expected.update('assets/lexflow/web/'+name+'.png' for name in ('home', 'intake', 'recommendation', 'clue', 'evidence'))
 expected.update({'localization.css','i18n.js','i18n-data.js','coming-soon.js'})
@@ -73,6 +73,7 @@ expected.update('assets/portfolio/ink/'+pose+'.webp' for pose in ('idle','look',
 expected.update('assets/portfolio/covers/'+name+'.webp' for name in (
     'wmmp-workbench', 'wmmp-task', 'wmmp-statistics',
     'lexflow-clue', 'lexflow-recommendation', 'lexflow-evidence', 'navigate360-confirmation',
+    'wmmp-exploration', 'navigate360-storyboard',
 ))
 actual={p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if p.is_file()}
 if actual!=expected:errors.append(f'Deployment allowlist mismatch: extra={sorted(actual-expected)}, missing={sorted(expected-actual)}')
@@ -83,7 +84,7 @@ if 'Coming soon.' in (ROOT/'index.html').read_text():
     errors.append('Home: stale Selected Work placeholder')
 # Production metadata and sitemap must resolve to the approved public origin.
 import xml.etree.ElementTree as ET
-origin='https://yixiao-peng-portfolio.vercel.app/'
+origin=ORIGIN+'/'
 for name in site_pages:
     html=(ROOT/name).read_text()
     canonical=origin+('' if name=='index.html' else name)

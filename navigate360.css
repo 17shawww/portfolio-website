@@ -160,6 +160,18 @@
 .nv-ued a { background: #fff; }
 .nv-ued img { width: 100%; max-width: 58rem; margin-inline: auto; }
 .nv-vision img { width: 100%; }
+.nv-vision-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.35rem, 3vw, 2.75rem);
+  margin-block: 1.8rem 1.1rem;
+}
+.nv-page .nv-vision-gallery .nv-vision { margin: 0; min-width: 0; }
+.nv-vision-gallery img { height: auto; }
+.nv-vision-connection { max-width: 66ch; }
+@media (max-width: 680px) {
+  .nv-vision-gallery { grid-template-columns: 1fr; }
+}
 .nv-compare { display: grid; grid-template-columns: .7fr 1.65fr; align-items: start; gap: clamp(1.2rem,4vw,3.5rem); margin-top: 3.25rem; }
 .nv-before { padding-top: 1rem; border-top: 1px solid var(--nv-rule); }
 .nv-page .nv-before h3 { margin-block: .7rem .5rem; color: var(--nv-dark); font: 500 clamp(1.6rem,3vw,2.8rem)/1.12 Georgia,serif; text-wrap: balance; }

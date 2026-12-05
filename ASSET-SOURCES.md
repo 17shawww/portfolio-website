@@ -113,13 +113,13 @@ The website layout adapts the [web asset boards](https://www.figma.com/design/Vm
 
 ## Navigate360
 
-The case covers the Rutgers MBS Contextual Design team’s advising booking prototype. The four desktop and two mobile interface images were exported from Figma. The research affinity notes, User Environment Design diagram and confirmation sketch are excerpts from the team’s Week 13 submission. The confirmation detail is a crop of the desktop export. All source documents stay in the local records.
+The case covers the Rutgers MBS Contextual Design team's advising booking prototype. The local handoff at `portfolio-records/Reviews/2026-11-21-Navigate360-Case-Study/` records the source pages, individual screen credits, and the distinction between the tested prototype and the later Figma screens. The case uses selected interface and research exports. The team-report Success Finalization panel identifies Yixiao Peng as its author. The original confirmation sketch and the later Figma screen are shown separately from that storyboard.
 
 ## Portfolio · presentation covers
 
 The WebP files in `assets/portfolio/covers/` are resized derivatives of existing
 project artwork. They appear on Home, Work and the related case study links.
-The evidence sections and image viewers use their original exports.
+The Wuhan and Navigate360 case pages also use presentation copies for the heroes and selected research images. Where an image opens in the viewer, the link points to the original export.
 
 | Cover file stem | Original | Width |
 | --- | --- | ---: |
@@ -130,6 +130,8 @@ The evidence sections and image viewers use their original exports.
 | `lexflow-recommendation` | `assets/lexflow/web/recommendation.png` | 390 px |
 | `lexflow-evidence` | `assets/lexflow/web/evidence.png` | 460 px |
 | `navigate360-confirmation` | `assets/navigate360/confirm.jpg` | 1440 px |
+| `wmmp-exploration` | `assets/wmmp/exploration-04.png` | 420 px |
+| `navigate360-storyboard` | `assets/navigate360/success-storyboard.jpg` | 1140 px |
 
 ## YP monogram · display and favicon
 

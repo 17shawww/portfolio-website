@@ -5,7 +5,7 @@ from pathlib import Path
 import json, re
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT
-ORIGIN='https://yixiao-peng-portfolio.vercel.app'
+ORIGIN='https://yixiaopeng.com'
 PAGES=['index.html','work.html','about.html','wuhan-marine-machinery.html','lexflow.html','navigate360.html']
 CATALOG=json.loads((SOURCE/'locales/catalog.json').read_text())
 TRANSLATIONS={v['en']:v['zh'] for v in CATALOG.values()}
@@ -16,6 +16,16 @@ def translated(s,lang):
     if key not in TRANSLATIONS:raise ValueError('Missing reviewed translation: '+key)
     return s if lang=='en' else s[:len(s)-len(s.lstrip())]+TRANSLATIONS[key]+s[len(s.rstrip()):]
 def route(page,lang):return ('/zh/' if lang=='zh' else '/')+('' if page=='index.html' and lang=='en' else page)
+def contact_emails_markup(language):
+    addresses = [('gmail', 'pengyixiaoshaw@gmail.com'), ('qq', '1277113023@qq.com')]
+    if language == 'zh':
+        addresses.reverse()
+    return ''.join(
+        f'<div class="contact-email" data-email="{provider}"><a class="email" href="mailto:{address}">'
+        f'{address} <span aria-hidden="true">↗</span></a></div>'
+        for provider, address in addresses
+    )
+
 def companion_markup():
     return ('<div class="ink-companion" aria-hidden="true" hidden>'
             '<img src="/assets/portfolio/ink/idle.webp" width="296" height="760" alt="" aria-hidden="true" '
@@ -24,7 +34,11 @@ class LocalizedPage(HTMLParser):
     def __init__(self,source,page,lang,versions):
         super().__init__(convert_charrefs=True);self.parts=[];self.skip=0;self.navs=[];self.page=page;self.lang=lang;self.versions=versions;self.feed(source)
     def handle_decl(self,d):self.parts.append('<!'+d+'>')
-    def handle_comment(self,d):self.parts.append('<!--'+d+'-->')
+    def handle_comment(self,d):
+        if d.strip() == 'portfolio-contact-emails':
+            self.parts.append(contact_emails_markup(self.lang))
+        else:
+            self.parts.append('<!--'+d+'-->')
     def handle_startendtag(self,t,a):self.handle_starttag(t,a)
     def handle_starttag(self,t,attrs):
         a=dict(attrs)

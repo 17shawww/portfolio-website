@@ -63,44 +63,61 @@ html:lang(zh) .editorial-home .hero-intro { text-wrap: balance; }
 .editorial-home-actions .editorial-primary { padding: .6em 1em; background: var(--portfolio-pine); color: #faf9f6; font-weight: 600; text-decoration: none; font-size: .93rem; }
 .editorial-home-actions .editorial-primary:hover { background: #28533f; }
 .editorial-ink {
-  position: relative; isolation: isolate; overflow: hidden;
+  position: relative; isolation: isolate;
   aspect-ratio: 1.5;
-  background: #e3e9dd;
-  border: 1px solid #cbd5c6;
+  background: var(--paper);
 }
 .editorial-ink::before {
   content: "";
   position: absolute;
-  inset: 7%;
-  border: 1px solid #b9c8b6;
-}
-.editorial-ink::after {
-  content: "";
-  position: absolute;
   z-index: -1;
-  inset: 15% 25%;
-  border-radius: 50%;
-  background: #f5f5e9;
+  inset: 2% 2% 8%;
+  background: radial-gradient(ellipse at 62% 50%, #e0e8da 0%, transparent 69%);
 }
 .editorial-ink-mark {
-  position: absolute; width: 69%; height: auto; top: 9%; left: 0;
-  mix-blend-mode: multiply; opacity: .58; transform: rotate(-8deg);
+  position: absolute; pointer-events: none;
+  width: 69%; height: auto; top: 9%; left: 1%;
+  mix-blend-mode: multiply; opacity: .63; transform: rotate(-8deg);
+  mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent),
+    linear-gradient(transparent, #000 12% 88%, transparent);
+  mask-composite: intersect;
 }
 .editorial-ink-figure {
-  position: absolute; right: 16%; bottom: 8%;
-  width: auto; height: 82%; transform: rotate(2deg);
+  position: absolute; pointer-events: none; right: 16%; bottom: 12%;
+  width: auto; height: 80%; transform-origin: 50% 96%;
+}
+.editorial-ink-greet {
+  position: absolute; bottom: 0; right: 16%;
+  padding-inline: .55rem; min-height: 44px;
+  background: transparent; border: 0; color: var(--portfolio-pine);
+  font-size: .875rem; text-decoration: underline; text-underline-offset: .22em;
+  cursor: pointer;
+}
+.editorial-ink-response {
+  position: absolute; top: 12%; right: 1%;
+  color: var(--portfolio-pine); font-size: .875rem; font-weight: 600;
+  pointer-events: none;
+}
+.editorial-ink-response:not(:empty) {
+  background: var(--paper); padding: .22em .5em;
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .editorial-ink-figure, .editorial-ink-mark { transition: transform 320ms cubic-bezier(.2,.6,.25,1); }
-  .editorial-ink:hover .editorial-ink-figure { transform: translate(4px,-5px) rotate(0); }
-  .editorial-ink:hover .editorial-ink-mark { transform: translate(-3px,3px) rotate(-9deg); }
+  .editorial-ink-figure { transform: translate(var(--ink-x, 0px), var(--ink-y, 0px)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .editorial-ink[data-greeting] .editorial-ink-figure { animation: ink-hello 420ms ease-out; }
+  @keyframes ink-hello {
+    45% { rotate: -5deg; translate: 0 -4px; }
+  }
 }
 @media (max-width: 800px) {
   .hero.editorial-home { grid-template-columns: 1fr; gap: 1.55rem; }
   .editorial-home #home-title { font-size: clamp(3rem, 12.3vw, 5.55rem); }
   .editorial-ink { aspect-ratio: 2; }
   .editorial-ink-mark { width: 58%; top: 0; left: 11%; }
-  .editorial-ink-figure { right: 19%; height: 84%; }
+  .editorial-ink-figure { right: 21%; bottom: 20%; height: 76%; }
+  .editorial-ink-greet { right: 18%; bottom: -4px; }
 }
 @media (max-width: 370px) {
   .editorial-home #home-title { font-size: clamp(2.55rem, 12.3vw, 3rem); }
@@ -241,8 +258,12 @@ html:lang(zh) .editorial-home .hero-intro { text-wrap: balance; }
 .work-page .wm-work-open { right: 1rem; top: .75rem; }
 .work-system-labels {
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .45rem;
-  list-style: none; padding: .75rem 0 0; margin: 1.5rem .3rem 0; border-top: 1px solid #b2c4bb;
+  list-style: none; padding: .4rem 0 0; margin: 0 .3rem;
   color: #314e41; font-size: .8125rem; font-weight: 600;
+}
+.work-system-heading {
+  margin: 1.5rem .3rem 0; padding-top: .65rem; border-top: 1px solid #b2c4bb;
+  color: #314e41; font-size: .8125rem; font-weight: 700;
 }
 .work-page .lf-work {
   grid-template-columns: minmax(0, .75fr) minmax(0, 1.5fr);

@@ -109,8 +109,13 @@
     busy=true;observer.disconnect();language=next;
     document.documentElement.lang=next==='zh'?'zh-Hans':'en';
     scan(document.documentElement);
+    const preferredEmail = document.querySelector(`[data-email="${next === 'zh' ? 'qq' : 'gmail'}"]`);
+    if (preferredEmail && preferredEmail !== preferredEmail.parentElement.firstElementChild) {
+      preferredEmail.parentElement.prepend(preferredEmail);
+    }
     document.querySelectorAll('[data-language]').forEach(a=>{a.href=route(a.dataset.language)+location.hash;a.toggleAttribute('aria-current',a.dataset.language===next);if(a.dataset.language===next)a.setAttribute('aria-current','true');});
-    const canonicalURL='https://yixiao-peng-portfolio.vercel.app'+route(next);
+    const canonicalLink = document.querySelector('link[rel=canonical]');
+    const canonicalURL = new URL(route(next), canonicalLink?.href || location.href).href;
     document.querySelector('link[rel="canonical"]')?.setAttribute('href',canonicalURL);
     document.querySelector('meta[property="og:url"]')?.setAttribute('content',canonicalURL);
     document.querySelector('meta[property="og:locale"]')?.setAttribute('content',next==='zh'?'zh_CN':'en_US');
