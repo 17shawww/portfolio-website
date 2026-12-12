@@ -628,3 +628,13 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
   .wm-editorial .case-hero .hero-copy { padding-block: 20px 8px }
   .wm-editorial .case-hero #project { margin-block: 12px }
 }
+
+dialog[data-image-viewer] [hidden] { display:none }
+dialog[data-image-viewer] [data-retry] {
+  min-height:44px;
+  padding:6px 14px;
+  color:inherit;
+  background:white;
+  border:1px solid currentColor;
+}
+.viewer-stage:has([data-retry]:not([hidden])) { align-content:center; padding:1rem }

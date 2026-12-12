@@ -214,9 +214,9 @@
   </section>
 </main>
 <footer class="footer"><div class="shell"><div><p class="label">Selected work</p><p>LexFlow <span>· Yixiao Peng</span></p></div><a href="#top">Back to top ↑</a></div></footer>
-<dialog id="viewer" aria-labelledby="viewer-title">
+<dialog data-image-viewer id="viewer" aria-labelledby="viewer-title">
  <div class="viewer-head"><h2 id="viewer-title">Design detail</h2><button id="close" type="button" autofocus>Close</button></div>
- <div class="viewer-stage" tabindex="0" aria-label="Image preview"><img id="large" alt="Design detail"></div>
+ <div class="viewer-stage" tabindex="0" aria-label="Image preview"><p role="status" hidden>Could not load this image.</p><button type="button" data-retry hidden>Retry</button><img id="large" alt="Design detail"></div>
  <div class="viewer-tools"><button id="zoom" type="button" aria-pressed="false" data-in="Actual pixels" data-out="Fit to window">Actual pixels</button><a id="original" href="assets/lexflow/web/home.png" target="_blank" rel="noopener">Open image file</a></div>
 </dialog>
 </body>

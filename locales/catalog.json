@@ -6508,5 +6508,7 @@
   "80483fc17c0a": {"en": "I led the design of the confirmation step in our team’s advising appointment prototype.", "zh": "在团队为罗格斯大学学生设计的咨询预约原型中，我主导了预约确认环节的设计。", "keep": false},
   "3c64fa7544a6": {"en": "Jump to the Wuhan Marine Machinery summary", "zh": "跳至武汉船机项目简介", "keep": false},
   "3d6da236b846": {"en": "Jump to the LexFlow summary", "zh": "跳至LexFlow项目简介", "keep": false},
-  "7a363f31c8e2": {"en": "Jump to the Navigate360 summary", "zh": "跳至Navigate360项目简介", "keep": false}
+  "7a363f31c8e2": {"en": "Jump to the Navigate360 summary", "zh": "跳至Navigate360项目简介", "keep": false},
+  "c26577e7e751": {"en": "Could not load this image.", "zh": "图片加载失败。", "keep": false},
+  "942087cc2d41": {"en": "Retry", "zh": "重试", "keep": false}
 }
