@@ -1,17 +1,27 @@
-// Each step is also readable without scripting. No microphone, services or storage.
+// This local simulation never sends a message or uses a microphone.
 (() => {
   const desk = document.querySelector('.rosa-desk');
   const steps = new Map([...desk.querySelectorAll('[data-step]')].map(el => [el.dataset.step, el]));
-  const show = (key, focus) => {
-    const active = steps.get(key);
-    if (!active) return;
+  const original = desk.querySelector('.rosa-meta');
+  const changed = desk.querySelector('#other-target');
+  let active = steps.get('draft');
+
+  function render() {
     steps.forEach(step => { step.hidden = step !== active; });
-    if (focus) active.querySelector('h3').focus();
-  };
+    original.hidden = active === steps.get('mismatch');
+    changed.hidden = !original.hidden;
+  }
+
   desk.addEventListener('click', event => {
     const button = event.target.closest('button[data-next]');
-    if (button) show(button.dataset.next, true);
+    // Ignore a queued click on a previous version or recipient.
+    if (!button || !active.contains(button)) return;
+    const next = steps.get(button.dataset.next);
+    if (!next) return;
+    active = next;
+    render();
+    active.querySelector('h3').focus();
   });
-  show('draft', false);
+  render();
   desk.querySelectorAll('.rosa-actions').forEach(row => { row.hidden = false; });
 })();
