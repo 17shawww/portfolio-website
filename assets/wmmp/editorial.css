@@ -286,9 +286,13 @@ html:lang(zh) .wm-editorial .narrative-head h2 { line-height: 1.14; letter-spaci
 .wm-editorial .architecture-branches strong { display: block; font-size: clamp(17px, 2vw, 24px); line-height: 1.18; margin-block-end: 7px; }
 .wm-editorial .architecture-branches span { color: var(--case-muted); font-size: 14px; }
 .wm-editorial .branch-paths { list-style: none; padding: 0; margin: 9px 0 0 4px; border-inline-start: 1px solid #aab8a9; }
-.wm-editorial .branch-paths li { position: relative; padding-inline-start: 14px; padding-block: 6px; }
+.wm-editorial .branch-paths li { position: relative; padding-inline-start: 14px; }
 .wm-editorial .branch-paths li::before { content: ""; position: absolute; inset-inline-start: 0; top: 1.08em; width: 8px; border-top: 1px solid #aab8a9; }
-.wm-editorial .branch-paths a { display: block; color: var(--green); font-size: 14px; }
+.wm-editorial .branch-paths a { display: block; padding-block: 6px; color: var(--green); font-size: 14px; }
+@media (pointer: coarse) {
+  .wm-editorial .branch-paths a { min-height: 44px; align-content: center; }
+  .wm-editorial .branch-paths li::before { top: 22px; }
+}
 .wm-editorial figure [data-enlarge] { cursor: zoom-in; }
 @media (max-width: 760px) {
   .wm-editorial .wm-nav a { padding-inline: 10px; }
