@@ -449,7 +449,7 @@ html:lang(zh) .editorial-home .hero-intro { text-wrap: balance; }
   line-height: 1.45;
   color: #41574b;
 }
-.case-related-card:is(:hover, :focus-visible) h3 {
+.case-related-card:is(:hover, :focus-visible, [data-pressed]) h3 {
   text-decoration: underline;
   text-underline-offset: .18em;
 }

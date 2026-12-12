@@ -78,7 +78,7 @@ expected.update('assets/portfolio/ink/'+pose+'.webp' for pose in ('idle','look',
 expected.update('assets/portfolio/covers/'+name+'.webp' for name in (
     'wmmp-workbench', 'wmmp-task', 'wmmp-statistics',
     'lexflow-clue', 'lexflow-recommendation', 'lexflow-evidence', 'navigate360-confirmation',
-    'wmmp-exploration', 'navigate360-storyboard',
+    'wmmp-exploration', 'navigate360-storyboard', 'navigate360-mobile',
 ))
 actual={p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if p.is_file()}
 if actual!=expected:errors.append(f'Deployment allowlist mismatch: extra={sorted(actual-expected)}, missing={sorted(expected-actual)}')

@@ -22,7 +22,7 @@ assets += ["assets/portfolio/ink/" + pose + ".webp" for pose in ("idle", "look",
 assets += ["assets/portfolio/covers/" + name + ".webp" for name in (
     "wmmp-workbench", "wmmp-task", "wmmp-statistics",
     "lexflow-clue", "lexflow-recommendation", "lexflow-evidence", "navigate360-confirmation",
-    "wmmp-exploration", "navigate360-storyboard",
+    "wmmp-exploration", "navigate360-storyboard", "navigate360-mobile",
 )]
 assets += ["assets/wmmp/" + name for name in case_images]
 assets += ["assets/wmmp/r6-" + screen + ".png" for screen in (

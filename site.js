@@ -121,7 +121,7 @@ const portfolioMotion = (() => {
 portfolioMotion.reveal();
 
 // Show the same title cue on touch without intercepting taps or vertical swipes.
-document.querySelectorAll('a.plate').forEach(card => {
+document.querySelectorAll('a.plate, a.case-related-card').forEach(card => {
   const release = () => card.removeAttribute('data-pressed');
   card.addEventListener('pointerdown', event => {
     if (event.isPrimary && event.pointerType === 'touch') card.setAttribute('data-pressed', '');
