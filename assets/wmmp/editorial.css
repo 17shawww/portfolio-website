@@ -53,8 +53,12 @@ html:lang(zh) .wm-editorial .case-hero h1 { font-size: clamp(60px, 7.4vw, 108px)
 .wm-editorial .overview dl { display: grid; gap: 18px; align-content: start; padding-top: 4px; }
 .wm-editorial .overview dl > div { border-top: 1px solid var(--case-line); padding-top: 10px; }
 .wm-editorial .overview dt { font-size: 13px; font-weight: 700; margin-bottom: 3px; }
-.wm-editorial #redesign { scroll-margin-block-start: 20px; }
-.wm-editorial .section-title { padding-block: clamp(35px, 5.2vw, 76px) clamp(35px, 6vw, 86px); border-top: 1px solid var(--case-line); }
+.wm-editorial #redesign {
+  --title-inset: clamp(35px, 5.2vw, 76px);
+  /* Keep the chapter label below the sticky track without doubling its padding. */
+  scroll-margin-block-start: max(20px, calc(var(--ink-chapter-nav-height, 88px) - var(--title-inset)));
+}
+.wm-editorial .section-title { padding-block: var(--title-inset, clamp(35px, 5.2vw, 76px)) clamp(35px, 6vw, 86px); border-top: 1px solid var(--case-line); }
 .wm-editorial .section-title h2 { font-size: clamp(44px, 6.2vw, 96px); line-height: 1; font-weight: 500; letter-spacing: -.07em; margin-top: 14px; text-wrap: pretty; }
 html:lang(zh) .wm-editorial .section-title h2 { letter-spacing: -.045em; line-height: 1.13; }
 .wm-editorial .exhibit { padding-bottom: clamp(55px, 8vw, 110px); }
