@@ -9,6 +9,14 @@ ORIGIN='https://yixiaopeng.com'
 PAGES=['index.html','work.html','about.html','wuhan-marine-machinery.html','lexflow.html','navigate360.html']
 CATALOG=json.loads((SOURCE/'locales/catalog.json').read_text())
 TRANSLATIONS={v['en']:v['zh'] for v in CATALOG.values()}
+# A Chinese label can correspond to several English originals. Preserve the
+# reviewed wording only where the runtime reverse lookup would lose it.
+SOURCE_INDEX={entry['en']:str(i) for i,entry in enumerate(CATALOG.values())}
+REVERSE={zh:en for en,zh in TRANSLATIONS.items() if en!=zh}
+def needs_source(value):
+    key=normalize(value)
+    return key in TRANSLATIONS and REVERSE.get(TRANSLATIONS[key],key)!=key
+
 def normalize(s):return re.sub(r'\s+',' ',s).strip()
 def translated(s,lang):
     key=normalize(s)
@@ -82,5 +90,9 @@ class LocalizedPage(HTMLParser):
         if t=='nav' and self.navs.pop():
             self.parts.append('<span class="language-switch" role="group" aria-label="'+('语言' if self.lang=='zh' else 'Language')+'">'+''.join('<a data-language="'+l+'" href="'+route(self.page,l)+'" lang="'+('zh-Hans' if l=='zh' else 'en')+'"'+(' aria-current="true"' if l==self.lang else '')+'>'+label+'</a>' for l,label in [('en','EN'),('zh','中文')])+'</span>')
         self.parts.append('</'+t+'>')
-    def handle_data(self,d):self.parts.append(d if self.skip else escape(translated(d,self.lang),quote=False))
+    def handle_data(self,d):
+        if not self.skip and self.lang=='zh' and needs_source(d):
+            # An adjacent comment survives nested inline markup without adding a layout box.
+            self.parts.append('<!--source:'+SOURCE_INDEX[normalize(d)]+'-->')
+        self.parts.append(d if self.skip else escape(translated(d,self.lang),quote=False))
 def render(source,page,lang,versions):return ''.join(LocalizedPage(source,page,lang,versions).parts)

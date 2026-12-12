@@ -55,12 +55,22 @@
     if (/[A-Za-z]{3}/.test(value) && !/^(?:https?:|#[A-Fa-f\d]{6})/.test(value)) missing.add(value);
     return value;
   }
+  // Direct visits to /zh/ have no English DOM to restore. Only ambiguous
+  // translations carry an original from the same versioned catalog.
+  function sourceFor(node, value) {
+    const marker = node.previousSibling;
+    if (marker?.nodeType === Node.COMMENT_NODE && marker.data.startsWith('source:')) {
+      const entry = entries[marker.data.slice(7)];
+      if (entry?.zh === value) return entry.en;
+    }
+    return canonical(value);
+  }
   function text(node) {
     if (node.parentElement?.closest('script,style,noscript,[data-signature-glyph],.signature-char')) return;
     const raw=node.nodeValue, normalized=normalize(raw);
-    if (!normalized) return;
+    if (!normalized || node.parentElement?.getAttribute('href') === 'mailto:'+normalized) return;
     let record=originals.get(node);
-    if (!record || record.rendered !== raw) record={source:canonical(normalized),prefix:raw.match(/^\s*/)[0],suffix:raw.match(/\s*$/)[0]};
+    if (!record || record.rendered !== raw) record={source:sourceFor(node,normalized),prefix:raw.match(/^\s*/)[0],suffix:raw.match(/\s*$/)[0]};
     const output=language==='zh'?translate(record.source):record.source;
     record.rendered=record.prefix+output+record.suffix;
     if (raw!==record.rendered) node.nodeValue=record.rendered;
@@ -69,7 +79,7 @@
   function element(el) {
     if (!(el instanceof Element)) return;
     let records=attributes.get(el);if(!records){records={};attributes.set(el,records);}
-    const keys=['aria-label','alt','title'];
+    const keys=['aria-label','alt','title','data-in','data-out'];
     if(el.matches('meta[name="description"],meta[property="og:title"],meta[property="og:description"],meta[property="og:image:alt"]')) keys.push('content');
     for(const name of keys){
       if(!el.hasAttribute(name))continue;
