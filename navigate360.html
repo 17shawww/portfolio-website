@@ -249,8 +249,14 @@
 
 <footer class="nv-footer"><div class="wrap"><a href="#top">Back to top ↑</a></div></footer>
 <dialog data-image-viewer class="nv-dialog" aria-label="Expanded design image">
-  <div><a data-nv-full href="assets/navigate360/confirm.jpg" target="_blank" rel="noopener">Open full image ↗</a><form method="dialog"><button type="submit">Close image</button></form></div>
-  <p role="status" hidden>Could not load this image.</p><button type="button" data-retry hidden>Retry</button><img src="assets/navigate360/confirm.jpg" alt="" aria-hidden="true" loading="lazy">
+  <div class="nv-image-tools">
+    <button type="button" data-nv-zoom data-in="Zoom in" data-out="Fit to window" aria-controls="nv-image-stage" disabled>Zoom in</button>
+    <form method="dialog"><button type="submit" autofocus>Close image</button></form>
+  </div>
+  <p role="status" hidden>Could not load this image.</p>
+  <button type="button" data-retry hidden>Retry</button>
+  <div class="nv-image-stage" id="nv-image-stage" tabindex="0" role="region" aria-label="Image preview"><img src="assets/navigate360/confirm.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+  <a data-nv-full href="assets/navigate360/confirm.jpg" target="_blank" rel="noopener">Open full image ↗</a>
 </dialog>
 </body>
 </html>

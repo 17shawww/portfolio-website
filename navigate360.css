@@ -95,9 +95,14 @@
 .nv-footer .wrap { min-height: 5.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .nv-dialog { width: min(92vw, 1100px); max-height: 90dvh; padding: .65rem; border: 0; background: #faf9f6; color: var(--nv-dark); }
 .nv-dialog::backdrop { background: #08221ddc; }
-.nv-dialog > div { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0 .4rem .5rem; }
+.nv-image-tools { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .35rem; padding-bottom: .5rem; }
 .nv-dialog button { min-height: 44px; padding-inline: .9rem; border: 1px solid var(--nv-rule); background: #fff; color: inherit; cursor: pointer; }
-.nv-dialog img { width: auto; max-height: calc(90dvh - 64px); object-fit: contain; margin: auto; }
+.nv-image-stage { overflow: auto; max-height: 68dvh; overscroll-behavior: contain; }
+.nv-image-stage img { width: auto; max-height: 68dvh; object-fit: contain; margin: auto; }
+.nv-image-stage.is-zoomed img { max-width: 205%; max-height: none; }
+.nv-dialog .nv-image-tools button { padding-inline: .5rem; font-size: .9375rem; }
+.nv-dialog [data-nv-full] { display: inline-flex; align-items: center; min-height: 44px; }
+.nv-dialog button:disabled { opacity: .55; cursor: default; }
 .nv-work {
   display: grid; grid-template-columns: 1.18fr 1fr; gap: clamp(1.25rem, 5vw, 4rem);
   align-items: center; padding: clamp(2rem, 5vw, 4rem) 0; border-bottom: 1px solid var(--nv-rule);
