@@ -4,6 +4,15 @@
   const sections = [...document.querySelectorAll('.wm-section')];
   if (!navigation || !sections.length) return;
   const links = [...navigation.querySelectorAll('a')];
+  // A sliver of a chapter link can count as visible to native Tab scrolling.
+  // Reveal the entire focused label without moving the article vertically.
+  navigation.addEventListener('focusin', ({ target }) => {
+    if (!target.matches('a:focus-visible')) return;
+    const strip = navigation.getBoundingClientRect();
+    const link = target.getBoundingClientRect();
+    if (link.left < strip.left) navigation.scrollLeft += link.left - strip.left;
+    else if (link.right > strip.right) navigation.scrollLeft += link.right - strip.right;
+  });
   let frame = 0;
   function update() {
     frame = 0;
@@ -13,7 +22,7 @@
     const index = atEnd ? sections.length - 1 : Math.max(0, sections.findLastIndex(section => section.getBoundingClientRect().top <= line));
     const changed = links[index].getAttribute('aria-current') !== 'location';
     if (!changed) return;
-    if (changed && menu.top <= 1 && navigation.scrollWidth > navigation.clientWidth) {
+    if (menu.top <= 1 && navigation.scrollWidth > navigation.clientWidth && !navigation.querySelector('a:focus-visible')) {
       const target = links[index];
       navigation.scrollTo({ left: target.offsetLeft - navigation.clientWidth / 2 + target.offsetWidth / 2, behavior: 'instant' });
     }
