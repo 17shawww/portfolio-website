@@ -51,20 +51,17 @@
     const kind = direction(from, to);
     if (!kind || preference.matches) { transition.skipTransition();delete root.dataset.projectTransition;return; }
     const isWork = route(location.href) === 'work.html';
-    const scene = document.querySelector(isWork ? '.wm-work-visual' : '.v-opening-screens');
-    const title = document.querySelector(isWork ? '#wuhan-project' : '.v-title h1');
+    const scene = document.querySelector(isWork ? '.plate.wuhan .wuhan-shots' : '.v-opening-screens');
     const images = scene ? [...scene.querySelectorAll('img')].slice(0, 2) : [];
     const bounds = scene?.getBoundingClientRect();
     // Deep return links keep their real scroll/history behavior rather than flying
     // an offscreen hero through the reading position.
-    if (!bounds || bounds.top >= innerHeight || bounds.bottom <= 0 || images.some(image => !image.complete || !image.naturalWidth)) {
+    if (location.hash || !bounds || bounds.top >= innerHeight || bounds.bottom <= 0 || images.some(image => !image.complete || !image.naturalWidth)) {
       transition.skipTransition();delete root.dataset.projectTransition;return;
     }
     root.dataset.projectTransition = kind;active = transition;
-    const named = [[scene, 'project-scene'], [title, 'project-title'], [document.querySelector('.site-header'), 'project-navigation'], ...images.map((image, index) => [image, `project-screen-${index}`])];
-    named.forEach(([element, name]) => { if (element) element.style.viewTransitionName = name; });
+    // Keep text, captions and screenshots together across different card layouts.
     transition.finished.finally(() => {
-      named.forEach(([element]) => { if (element) element.style.removeProperty('view-transition-name'); });
       delete root.dataset.projectTransition;
       if (active === transition) active = null;
     });
