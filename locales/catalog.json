@@ -6503,5 +6503,10 @@
   "93ed1184bb14": {"en": "From sketch to prototype", "zh": "从草图到原型", "keep": false},
   "246b3755b751": {"en": "I map the task, sketch a few options and test the flow in a prototype.", "zh": "我先梳理任务流程，画出几种方案，再用原型检验操作流程。", "keep": false},
   "02e80cd53f29": {"en": "Workbench with shortcuts for crane reporting, inspections and safety", "zh": "工作台上的起重报工、报检报工与安全生产入口", "keep": false},
-  "1072af1e82bb": {"en": "I prototyped a Workbench panel that shows shipyard staff how many tasks are pending.", "zh": "我为船厂 App 的工作台设计了任务面板原型，员工展开面板就能看到待办数量。", "keep": false}
+  "1072af1e82bb": {"en": "I prototyped a Workbench panel that shows shipyard staff how many tasks are pending.", "zh": "我为船厂 App 的工作台设计了任务面板原型，员工展开面板就能看到待办数量。", "keep": false},
+  "54f97efeaec9": {"en": "I designed a legal consultation prototype and evidence cards for mock trials.", "zh": "我设计了法律咨询原型和一套用于模拟庭审的实体证据卡。", "keep": false},
+  "80483fc17c0a": {"en": "I led the design of the confirmation step in our team’s advising appointment prototype.", "zh": "在团队为罗格斯大学学生设计的咨询预约原型中，我主导了预约确认环节的设计。", "keep": false},
+  "3c64fa7544a6": {"en": "Jump to the Wuhan Marine Machinery summary", "zh": "跳至武汉船机项目简介", "keep": false},
+  "3d6da236b846": {"en": "Jump to the LexFlow summary", "zh": "跳至LexFlow项目简介", "keep": false},
+  "7a363f31c8e2": {"en": "Jump to the Navigate360 summary", "zh": "跳至Navigate360项目简介", "keep": false}
 }
