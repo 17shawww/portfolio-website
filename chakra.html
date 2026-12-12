@@ -3,22 +3,22 @@
     <div><p class="eyebrow">Rutgers MBS Externship Exchange · Fall 2026</p>
       <h1>Chakra Solutions</h1>
       <h2>Who gets the final say?</h2>
-      <p>I designed the Adaptive Interaction Framework for ROSA® and built a 3D browser demo of how people review AI actions.</p>
+      <p>I designed the Adaptive Interaction Framework for ROSA®. Reviewers decide whether to send, revise or hold an AI draft.</p>
       <nav aria-label="Case sections"><a href="#review">Review a reply <span aria-hidden="true">↓</span></a><a href="#rules">Design rules</a></nav>
     </div>
     <figure><img src="assets/portfolio/rosa-station.svg" width="720" height="500" alt="Illustration of draft 08 paused at v1 on a shared display, with a keyboard, controller and voice input.">
-      <figcaption>One draft, multiple inputs · Workstation concept redrawn for this case</figcaption></figure>
+      <figcaption>One possible workstation, redrawn from my 3D browser demo.</figcaption></figure>
   </section>
   <section id="rules" class="rosa-split">
-    <div><p class="eyebrow"><span>01 / </span>Design decision</p><h2>A pause button was only part of the answer.</h2></div>
-    <div><p>I started with a physical pad for reviewing AI replies. If I paused with a button and resumed by voice, which draft would I get back?</p>
-      <p>I mapped the decision first. The screen, keyboard, controller and simulated voice all had to return me to the same evidence and choices.</p>
+    <div><p class="eyebrow"><span>01 / </span>Design decision</p><h2>From a controller to shared rules</h2></div>
+    <div><p>I started with a physical controller. Then I asked what should stay the same if I paused with a button and resumed by voice.</p>
+      <p>I proposed voice as an optional input for accessibility. Across voice, keyboard and screen, resuming never grants approval. The reviewer still checks the evidence and confirms the recipient and version.</p>
     </div>
     <figure class="rosa-map">
       <div><b>Controller</b><span>Put on hold</span></div>
       <div><b>Reply 08 · Sam · v1</b><span>Review paused</span></div>
       <div><b>Simulated voice</b><span>Resume review</span></div>
-      <figcaption>Switching inputs keeps the task, recipient, draft version and review stage intact. The workstation is a hypothetical example of these rules.</figcaption>
+      <figcaption>The reviewer returns to the same task, recipient, draft version and review stage.</figcaption>
     </figure>
     <div class="rosa-decisions">
       <h3>Research into practice</h3>
@@ -43,22 +43,22 @@
         </ol>
       </div>
       <div class="rosa-live" hidden>
-      <p class="rosa-meta">Reply 08 · To Sam</p>
+      <p class="rosa-meta" id="reply-context">Reply 08 · To Sam</p>
       <p class="rosa-meta" id="other-target" hidden>Reply 08 · v2</p>
-      <p class="rosa-record"><b>Order R17</b> Replacement approved. No delivery date yet.</p>
+      <p class="rosa-record" id="order-evidence"><b>Order R17</b> Replacement approved. No delivery date yet.</p>
       <p class="rosa-meta" id="send-context" hidden>Order R17 · Sam · v2</p>
-      <div data-step="draft"><h3 tabindex="-1" aria-describedby="copy-draft">v1 · Review</h3><p id="copy-draft">“Your replacement will arrive Friday.”</p><div class="rosa-actions" hidden><button type="button" data-next="hold">Hold with controller</button><button type="button" data-next="edit">Request revision</button><button type="button" data-next="check">Check v1 for sending</button></div></div>
-      <div data-step="hold"><h3 tabindex="-1" aria-describedby="copy-hold">v1 · On hold</h3><p id="copy-hold">Sam’s draft is paused at review. Nothing has been approved.</p><div class="rosa-actions" hidden><button type="button" data-next="draft">Resume by voice</button><button type="button" data-next="draft">Resume on screen</button></div></div>
+      <div data-step="draft"><h3 tabindex="-1" aria-describedby="reply-context order-evidence copy-draft">v1 · Review</h3><p id="copy-draft">“Your replacement will arrive Friday.”</p><div class="rosa-actions" hidden><button type="button" data-next="hold">Hold with controller</button><button type="button" data-next="edit">Request revision</button><button type="button" data-next="check">Check v1 for sending</button></div></div>
+      <div data-step="hold"><h3 tabindex="-1" aria-describedby="copy-hold">v1 · On hold</h3><p id="copy-hold">Sam’s draft is paused at review. Nothing has been approved.</p><div class="rosa-actions" hidden><button type="button" data-next="draft">Resume with simulated voice</button><button type="button" data-next="draft">Resume on screen</button></div></div>
       <div data-step="check"><h3 tabindex="-1" aria-describedby="copy-check">v1 · Date unsupported</h3><p id="copy-check">The draft promises Friday, but the record only confirms approval. Ask for a revision before sending.</p><div class="rosa-actions" hidden><button type="button" data-next="edit">Request revision</button><button type="button" data-next="draft">Back to draft</button></div></div>
-      <div data-step="edit"><h3 tabindex="-1" aria-describedby="copy-edit changed">v2 · Revised draft</h3><p id="copy-edit">“Your replacement is approved. We don’t have a delivery date yet.”</p><p id="changed">Removed from v1 <del>“will arrive Friday”</del></p><div class="rosa-actions" hidden><button type="button" data-next="confirm">Review recipient and version</button><button type="button" data-next="hold2">Hold v2</button></div></div>
-      <div data-step="hold2"><h3 tabindex="-1" aria-describedby="copy-hold2">v2 · On hold</h3><p id="copy-hold2">Sam’s revised reply is waiting for review.</p><div class="rosa-actions" hidden><button type="button" data-next="edit">Resume by voice</button><button type="button" data-next="edit">Resume on screen</button></div></div>
+      <div data-step="edit"><h3 tabindex="-1" aria-describedby="reply-context copy-edit changed">v2 · Revised draft</h3><p id="copy-edit">“Your replacement is approved. We don’t have a delivery date yet.”</p><p id="changed">Removed from v1 <del>“will arrive Friday”</del></p><div class="rosa-actions" hidden><button type="button" data-next="confirm">Review recipient and version</button><button type="button" data-next="hold2">Hold v2</button></div></div>
+      <div data-step="hold2"><h3 tabindex="-1" aria-describedby="copy-hold2">v2 · On hold</h3><p id="copy-hold2">Sam’s revised reply is waiting for review.</p><div class="rosa-actions" hidden><button type="button" data-next="edit">Resume with simulated voice</button><button type="button" data-next="edit">Resume on screen</button></div></div>
       <div data-step="confirm"><h3 tabindex="-1" aria-describedby="copy-confirm">Confirm v2 for Sam</h3><p id="copy-confirm">“Your replacement is approved. We don’t have a delivery date yet.”</p><div class="rosa-actions" hidden><button type="button" data-next="pending">Confirm send · Sam · v2</button><button type="button" data-next="edit">Back to v2</button><button type="button" data-next="mismatch">Simulate a recipient change</button></div></div>
-      <div data-step="mismatch"><h3 tabindex="-1" aria-describedby="target-pair copy-mismatch">Send blocked · Recipient changed</h3>
+      <div data-step="mismatch"><h3 tabindex="-1" aria-describedby="other-target target-pair copy-mismatch">Send blocked · Recipient changed</h3>
         <dl id="target-pair">
           <div><dt>Reviewed</dt><dd>Sam</dd></div>
           <div><dt>Current</dt><dd>Alex</dd></div>
         </dl>
-        <p id="copy-mismatch">Your review of v2 for Sam doesn’t apply to Alex. Nothing was sent.</p><div class="rosa-actions" hidden><button type="button" data-next="edit">Restore Sam and recheck</button></div></div>
+        <p id="copy-mismatch">The previous review no longer applies. Nothing was sent.</p><div class="rosa-actions" hidden><button type="button" data-next="edit">Restore Sam and recheck</button></div></div>
       <div data-step="pending" class="rosa-result">
         <h3 tabindex="-1" aria-describedby="send-context receipt">Send not yet confirmed</h3>
         <dl id="receipt">
@@ -73,7 +73,7 @@
           <div><dt>Request 08</dt><dd>Received</dd></div>
           <div><dt>Reply delivery</dt><dd>Unverified</dd></div>
         </dl>
-        <p id="result-note">The simulated service reports that v2 was sent. Looking up request 08 avoided sending a second copy.</p>
+        <p id="result-note">The status check used the original request, so no second copy was sent.</p>
         <div class="rosa-actions" hidden><button type="button" data-next="draft">Restart example</button></div>
       </div>
       </div>
@@ -81,9 +81,9 @@
   </section>
   <section id="limits" class="rosa-split">
     <div><p class="eyebrow"><span>03 / </span>Prototype scope</p><h2>What I could verify</h2></div>
-    <div><p><strong>What I tested in the 3D demo</strong> I paused with the controller, resumed by simulated voice and checked that the same draft came back. I also checked the original request after an uncertain result.</p>
-    <p><strong>Still untested</strong> I haven’t tested with intended users or connected hardware or live services. If a reply stalls, will reviewers check its status or try to send it again?</p>
-    <p class="rosa-note">I also contributed to research, concept mapping and the team’s visual agenda.</p>
+    <div><p><strong>What I tested in the 3D demo</strong> In the task-note demo, I paused with the controller, resumed by simulated voice and checked that the same proposal returned. I also looked up a request whose outcome was unclear.</p>
+    <p><strong>Still untested</strong> I haven’t tested the framework or voice accessibility with intended users, or connected real hardware or services. Would reviewers check the result before trying again?</p>
+    <p class="rosa-note">I contributed to the team’s research, concept mapping and visual agenda.</p>
     <nav><a href="work.html#chakra-overview">Back to Work</a><a href="about.html">About</a></nav></div>
   </section>
 </main><footer class="footer" id="contact"><div class="wrap"><div class="contact-layout"><div><p class="eyebrow">Contact</p><h2>Let’s talk.</h2><p>For design opportunities, collaborations,<br>or a conversation about my work.</p></div><div class="contact-links"><div class="contact-emails"><!-- portfolio-contact-emails --></div><a class="linkedin" href="https://www.linkedin.com/in/yixiao-peng/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></div></div><div class="footer-meta"><span>© 2026 Yixiao Peng</span><span>UX & Product Designer · New Brunswick, NJ</span><a href="#top">Back to top ↑</a></div></div></footer></body></html>
