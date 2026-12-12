@@ -42,7 +42,10 @@
       if (select) select(active);
     }
     controls.hidden = false;
-    buttons.forEach((button,index) => button.addEventListener('click',() => apply(reset && active === index ? -1 : index)));
+    buttons.forEach((button,index) => {
+      button.setAttribute('aria-controls', panels[index].id);
+      button.addEventListener('click',() => apply(reset && active === index ? -1 : index));
+    });
     apply(initial);
   }
 
