@@ -3979,9 +3979,9 @@
     "zh": "我下一步想验证什么",
     "keep": false
   },
-  "401f4533ac24": {
-    "en": "Reviewing the original forms taught me where a shared pattern could simplify the UI and where business rules had to stay explicit. The AI-assisted build let me check navigation and validation in a working demo. I would next observe employees finding a pending task and preparing a hazard correction, focusing on where roles or next steps are still unclear.",
-    "zh": "逐项对照原表单，让我看清哪些界面模式可以复用，哪些业务规则必须写清。AI 辅助构建的原型让我能实际检查跳转与校验。下一步，我希望观察员工查找待办和填写隐患整改，了解角色分工或下一步操作在哪些地方仍不清楚。",
+  "479cf7792a46": {
+    "en": "I reused the same input pattern but kept the reporting and responsible departments separate. In the AI-assisted demo, I checked navigation and form validation. Next, I’d watch employees find a pending hazard and see whether they can tell which department should fix it.",
+    "zh": "我复用了输入控件，同时保留“上报部门”和“责任部门”两个独立字段。我在 AI 辅助搭建的原型中检查了导航和表单校验。下一步，我想观察员工查找待办隐患时，能否判断该由哪个部门整改。",
     "keep": false
   },
   "91961e174390": {
@@ -4814,9 +4814,9 @@
     "zh": "原型反馈指出了哪里需要更多指引。",
     "keep": false
   },
-  "59c9383ac85f": {
-    "en": "I tested physical mock-court materials and low-fidelity app screens qualitatively. The retained notes give me two concrete problems to investigate next.",
-    "zh": "我对实体模拟法庭材料和 App 低保真界面做了定性原型测试。留存记录给出了下一轮可继续验证的两个问题。",
+  "bc2d87f61b10": {
+    "en": "I tested the mock trial materials and early app screens. Two parts of the experience stood out in the feedback.",
+    "zh": "我测试了模拟庭审材料和低保真应用原型。反馈主要集中在两个环节。",
     "keep": false
   },
   "235dc6b073da": {
@@ -4824,9 +4824,9 @@
     "zh": "实体模拟法庭",
     "keep": false
   },
-  "427e3a406570": {
-    "en": "The scenario drew interest. The notes also record reading load and unfamiliar terms as barriers for beginners.",
-    "zh": "情境故事引起了兴趣。记录也指出，阅读量和陌生术语给新手带来负担。",
+  "7186d4969874": {
+    "en": "The case caught people’s interest, but beginners struggled with the amount of reading and unfamiliar legal terms.",
+    "zh": "大家对案情感兴趣，但阅读量大、法律术语陌生，让初学者很难上手。",
     "keep": false
   },
   "d9b875d24ced": {
@@ -4834,9 +4834,9 @@
     "zh": "App 低保真原型",
     "keep": false
   },
-  "baf677ce0c9c": {
-    "en": "Progress and document grouping were described positively. Feedback asked for clearer first-use guidance and easier evidence previews.",
-    "zh": "反馈肯定了进度展示和材料分类，也提出首次使用时应有更清楚的指引，并让证据更容易预览。",
+  "42b51ba061b3": {
+    "en": "People liked seeing their progress and how documents were grouped. They asked for help getting started and an easier way to preview evidence.",
+    "zh": "大家认可进度提示和文档分组，希望首次使用时有更清楚的引导，也希望能更方便地预览证据。",
     "keep": false
   },
   "b5249122c6b5": {
@@ -4859,9 +4859,9 @@
     "zh": "请第一次参加模拟的新手挑选支撑一个论点的证据，并解释理由。对比有无术语解释时，他们是否能理解材料并继续。",
     "keep": false
   },
-  "a5f3e83009b8": {
-    "en": "The evidence documents prototype sessions and feedback. Sample size and task outcomes are undocumented. LexFlow remained a concept.",
-    "zh": "现有证据记录了原型试用及定性反馈。样本数与任务结果暂无记录。LexFlow 停留在概念阶段。",
+  "7ac819431e4f": {
+    "en": "LexFlow remained a concept. My notes capture feedback, but do not record participant counts or task outcomes.",
+    "zh": "LexFlow 停留在概念阶段。我的笔记保留了反馈，未记录参与人数或任务结果。",
     "keep": false
   },
   "8d17f34c581f": {
@@ -6209,9 +6209,9 @@
     "zh": "团队原始 UED · 预约确认是流程最后一个任务节点",
     "keep": false
   },
-  "9b50ae0932bb": {
-    "en": "I led the Success Finalization storyboard and designed the Confirmation focus place. I wanted students to know their booking had gone through, check the details in one place and leave knowing what to expect.",
-    "zh": "我负责 Success Finalization（预约收尾）故事板和 Confirmation（预约确认）任务节点的设计。我希望学生能确认预约成功，在一处核对详情，并在离开前知道接下来会发生什么。",
+  "7822a3c63af6": {
+    "en": "I led the Success Finalization storyboard and designed the confirmation screen. I put the booking result first, followed by the appointment details and next steps.",
+    "zh": "我主导了预约成功（Success Finalization）故事板的设计，并负责确认页。我把预约结果放在最前面，接着展示预约详情和后续操作。",
     "keep": false
   },
   "be40f6678fda": {
@@ -6239,9 +6239,9 @@
     "zh": "有位参与者重读确认信息时，问了这句话。",
     "keep": false
   },
-  "65c77d1f267b": {
-    "en": "Original confirmation screenshot pending · Observation source: team report",
-    "zh": "原系统确认页截图待补 · 观察记录来自团队报告",
+  "af0c71c85915": {
+    "en": "Source: team report on the original booking flow",
+    "zh": "来源：团队报告中对原预约流程的观察记录",
     "keep": false
   },
   "a09ff67896d1": {
@@ -6369,19 +6369,19 @@
     "zh": "我的收获",
     "keep": false
   },
-  "d3a513c99d0b": {
-    "en": "A task can be technically complete while still feeling incomplete to the user.",
-    "zh": "系统可以已经完成任务，用户却仍然觉得事情没有办妥。",
+  "b33b91f9f4b1": {
+    "en": "I learned to separate two questions: Did the booking go through? What happens next?",
+    "zh": "我发现确认页需要分别回答两个问题：预约成功了吗？接下来会发生什么？",
     "keep": false
   },
-  "74f2a3a552de": {
-    "en": "I now design the last screen around what people need to know before they can confidently move on.",
-    "zh": "现在设计最后一屏时，我会先问：用户还需要知道什么，才能放心地继续做下一件事？",
+  "5cfb96849b34": {
+    "en": "The success message answers the first. I still need to test whether students know which notification to expect.",
+    "zh": "成功提示回答了第一个问题。学生是否清楚接下来会收到什么通知，还需要验证。",
     "keep": false
   },
-  "b7c6c6f73382": {
-    "en": "All six participants in the original study also completed the task. In the prototype test, students hesitated less, and all five moved through advisor and time selection without backtracking.",
-    "zh": "前期观察中的六人也都完成了预约。原型测试中，学生的犹豫更少，五人都在顾问与时段选择阶段顺利继续，没有回退。",
+  "c7220bcd7a62": {
+    "en": "Everyone finished the task in both studies. In the prototype test, all five students selected an advisor and a time without backtracking.",
+    "zh": "两轮研究中的学生都完成了预约任务。在原型测试中，五名学生选择顾问和时间时都没有回退。",
     "keep": false
   },
   "d3c735535b12": {
