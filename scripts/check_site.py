@@ -100,7 +100,7 @@ expected.update({'localization.css','i18n.js','i18n-data.js','coming-soon.js'})
 expected.update({'ink-character.css','ink-character.js'})
 expected.update('assets/portfolio/ink/'+pose+'.webp' for pose in ('idle','look','walk','jump','sit','climb','surprise','sleep','climb-cycle','walk-cycle'))
 expected.update('assets/portfolio/covers/'+name+'.webp' for name in (
-    'wmmp-workbench', 'wmmp-task', 'wmmp-statistics',
+    'wmmp-workbench', 'wmmp-panel', 'wmmp-inbox', 'wmmp-task', 'wmmp-statistics',
     'lexflow-clue', 'lexflow-recommendation', 'lexflow-evidence', 'navigate360-confirmation',
     'wmmp-exploration', 'navigate360-storyboard', 'navigate360-mobile',
 ))

@@ -124,6 +124,8 @@ The Wuhan and Navigate360 case pages also use presentation copies for the heroes
 | Cover file stem | Original | Width |
 | --- | --- | ---: |
 | `wmmp-workbench` | `assets/wmmp/r6-workbench.png` | 520 px |
+| `wmmp-panel` | `assets/wmmp/r6-workbench-task-overview.png` | 585 px |
+| `wmmp-inbox` | `assets/wmmp/r6-message-inbox.png` | 520 px |
 | `wmmp-task` | `assets/wmmp/r6-message-task.png` | 520 px |
 | `wmmp-statistics` | `assets/wmmp/r6-statistics.png` | 520 px |
 | `lexflow-clue` | `assets/lexflow/web/clue.png` | 460 px |
