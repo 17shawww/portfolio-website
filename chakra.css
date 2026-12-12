@@ -54,3 +54,18 @@
   .rosa nav {gap:6px 13px}
   .rosa nav a {font-size:.93rem}
 }
+.rosa-intro nav a {gap:6px}
+.rosa-intro h2 {text-wrap:balance}
+.rosa-split h2 {text-wrap:pretty}
+.rosa-split h2+p {margin-top:14px}
+.rosa-desk h3 {scroll-margin-block:24vh}
+.rosa-desk [data-step="edit"] h3,.rosa-desk [data-step="done"] h3 {color:#ceffbc}
+.rosa-desk [data-step="pending"] h3,.rosa-desk [data-step="check"] h3 {color:#ffd086}
+@media(max-width:480px) {
+  .rosa h1 {font-size:clamp(2rem,9.8vw,2.8rem)}
+  .rosa-intro {padding-top:24px}
+  .rosa-intro :is(.eyebrow,figcaption) {line-height:1.42}
+  .rosa-intro .eyebrow {font-size:.73rem;letter-spacing:.035em}
+  .rosa-intro nav a:first-child {padding-inline:14px}
+  .rosa-actions button {width:100%;justify-content:center}
+}

@@ -6635,5 +6635,16 @@
   "4a5726a05754": {"en": "Prototype scope", "zh": "原型范围", "keep": false},
   "dc92c79e39cc": {"en": "What I could verify", "zh": "我能确认的部分", "keep": false},
   "bfbaa8aaaa13": {"en": "In my browser prototype I could pause with the controller, resume through simulated voice and look up the original request. I also contributed to research, concept mapping and the team’s visual agenda.", "zh": "在浏览器原型中，我能用控制器暂停，通过模拟语音继续，并查询原请求。我还参与了研究、概念图和团队汇报议程的视觉设计。", "keep": false},
-  "85c59aca9f83": {"en": "I haven’t tested this with intended users or connected real hardware or services. Next I’d check whether reviewers catch the unsupported date and know what to do when a send is still unverified.", "zh": "我尚未与目标用户测试，也没有接入真实硬件或服务。下一步我想观察审核者能否发现日期缺乏依据，以及当发送结果未知时，他们会如何处理。", "keep": false}
+  "85c59aca9f83": {"en": "I haven’t tested this with intended users or connected real hardware or services. Next I’d check whether reviewers catch the unsupported date and know what to do when a send is still unverified.", "zh": "我尚未与目标用户测试，也没有接入真实硬件或服务。下一步我想观察审核者能否发现日期缺乏依据，以及当发送结果未知时，他们会如何处理。", "keep": false},
+  "db07bf481efc": {"en": "Illustration of draft 08 paused at v1 on a shared display, with a keyboard, controller and voice input.", "zh": "示意图中，草稿 08 的 v1 版本暂停在共享屏幕上，前方是键盘、控制器和语音输入设备。", "keep": false},
+  "41d81f1f63bc": {"en": "One draft, multiple inputs · Workstation concept redrawn for this case", "zh": "同一份草稿，多种输入方式 · 为本案例重绘的工作站概念示意图", "keep": false},
+  "471bc53ce493": {"en": "I designed the Adaptive Interaction Framework for ROSA® and demonstrated its rules in a 3D browser prototype.", "zh": "我为 ROSA® 设计了自适应交互框架，并用浏览器端 3D 原型演示这套规则。", "keep": false},
+  "d05c9a3f1adc": {"en": "Try a reply", "zh": "模拟审核", "keep": false},
+  "711ce72454e1": {"en": "Design rules", "zh": "设计规则", "keep": false},
+  "5634f9a672f0": {"en": "Who gets the final say?", "zh": "谁来做最后的决定？", "keep": false},
+  "e461194886f2": {"en": "Switching inputs keeps the task, recipient, draft version and review stage intact. The workstation is a hypothetical example of these rules.", "zh": "切换输入方式后，任务、收件人、草稿版本和审核阶段保持不变。工作站是用来演示这些规则的一种假设场景。", "keep": false},
+  "d25d55318a92": {"en": "Sam wants a delivery date. Check the draft against the order record.", "zh": "Sam 想知道何时送达。请对照订单记录检查草稿。", "keep": false},
+  "0e2c6ec48fb0": {"en": "The draft promises Friday, but the record only confirms approval. Ask for a revision before sending.", "zh": "草稿承诺周五送达，但订单只确认了换货已获批准。发送前需要修订。", "keep": false},
+  "532f04cfdb29": {"en": "The simulated service confirms v2 was sent to Sam. This tells us it was sent, not that Sam read it.", "zh": "模拟服务确认 v2 已发给 Sam。此结果只能说明已发送，无法确认 Sam 是否已读。", "keep": false},
+  "f190a38b748a": {"en": "Explore the framework", "zh": "查看交互框架", "keep": false}
 }

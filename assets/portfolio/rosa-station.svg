@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500">
+ <defs>
+  <linearGradient id="wall" x2=".9" y2="1"><stop stop-color="#456e60"/><stop offset="1" stop-color="#112c29"/></linearGradient>
+  <linearGradient id="table" x2=".9" y2=".5"><stop stop-color="#b5865e"/><stop offset=".55" stop-color="#865739"/><stop offset="1" stop-color="#503722"/></linearGradient>
+  <linearGradient id="case"><stop stop-color="#f8f4de"/><stop offset="1" stop-color="#aca995"/></linearGradient>
+  <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#183e39"/><stop offset="1" stop-color="#0e2423"/></linearGradient>
+  <filter id="soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="10"/></filter>
+  <pattern id="vent" width="6" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#071716"/></pattern>
+  <pattern id="keys" width="27" height="28" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="25" height="26" rx="4" fill="#706f60"/><rect x="1" y="1" width="25" height="22" rx="4" fill="#f5f1dc"/></pattern>
+ </defs>
+ <path fill="url(#wall)" d="M0 0h720v500H0z"/>
+ <path fill="#91c8a5" opacity=".12" d="M0 0h140L0 250zm174 0h180L170 312H0z"/>
+ <path fill="url(#table)" d="M0 290 720 245v255H0z"/>
+ <path d="m0 340 720-50M0 425l720-69M248 500l472-54" stroke="#322419" opacity=".25" stroke-width="2"/>
+ <ellipse cx="391" cy="365" rx="322" ry="35" fill="#22170d" opacity=".75" filter="url(#soft)"/>
+ <path d="M357 295h55l46 47-194 12 61-49" fill="#222b25" stroke="#252722" stroke-width="10" stroke-linejoin="round"/>
+ <path d="m331 301 67-4 58 41-193 12z" fill="url(#case)"/>
+ <path d="M332 270v55l58-4v-55" fill="#817e70"/>
+ <g transform="translate(89 56) skewY(-3)">
+  <rect x="-6" width="525" height="270" rx="20" fill="#101e1c"/>
+  <rect width="525" height="266" rx="20" fill="url(#case)"/>
+  <rect x="11" y="11" width="503" height="244" rx="13" fill="url(#screen)"/>
+  <text x="39" y="58" fill="#e4ffcf" font-family="monospace" font-size="30">08 / Sam / v1</text>
+  <path fill="#ffbc60" d="M451 35h9v25h-9zm15 0h9v25h-9z"/>
+  <rect x="36" y="83" width="219" height="145" rx="10" fill="#f3f3e7"/>
+  <rect x="271" y="83" width="217" height="145" rx="10" fill="#2e554d"/>
+  <g stroke-linecap="round" stroke-width="8" fill="none">
+   <path d="M61 114h42m-42 28h163M61 163h106" stroke="#507067"/>
+   <path d="M61 194h89" stroke="#c47222"/>
+   <path d="M296 114h56m-56 28h161m-161 21h98" stroke="#c3daca"/>
+   <path d="M296 194h52" stroke="#ffbd66"/>
+   <path d="M170 193h18" stroke="#ad5d13" stroke-dasharray="1 13"/>
+  </g>
+  <path d="M403 184v21m10-28v35m10-22v10m10-17v23m10-15v8" stroke="#c4ef9c" stroke-width="5"/>
+ </g>
+ <g transform="translate(74 388) skewX(-24) skewY(-4) scale(1 .72)">
+  <rect y="8" width="380" height="130" rx="15" fill="#423728"/>
+  <rect width="380" height="130" rx="15" fill="url(#case)"/>
+  <rect x="13" y="10" width="354" height="110" rx="6" fill="#444b44"/>
+  <rect x="14" y="12" width="352" height="107" rx="6" fill="url(#keys)"/>
+  <rect x="105" y="91" width="153" height="25" rx="6" fill="#d6d2bd" stroke="#737361" stroke-width="2"/>
+ </g>
+ <g transform="translate(490 365) skewX(11) skewY(-5)">
+  <rect y="8" width="184" height="90" rx="14" fill="#77634b"/>
+  <rect width="184" height="90" rx="14" fill="url(#case)"/>
+  <rect x="12" y="10" width="160" height="21" rx="5" fill="#193834"/>
+  <path d="M24 21h35m73 0h28" stroke="#c7efb5" stroke-width="5"/>
+  <rect x="12" y="39" width="160" height="40" rx="6" fill="#222e2c"/>
+  <rect x="67" y="36" width="50" height="42" rx="6" fill="#ffb64e"/>
+  <path d="M87 48v18m10-18v18" stroke="#4d3519" stroke-width="6"/>
+  <path d="m39 49-10 9 10 9m99-9 7 7 12-15" stroke="#f0f1e1" fill="none" stroke-width="4"/>
+ </g>
+ <g transform="translate(607 236) rotate(-4)">
+  <rect width="86" height="96" rx="19" fill="#1f3331"/>
+  <rect width="86" height="96" rx="19" fill="url(#vent)"/>
+  <ellipse cx="43" cy="9" rx="40" ry="11" fill="#243936" stroke="#b9f3a3" stroke-width="4"/>
+  <path d="M31 77h25" stroke="#cef7ad" stroke-linecap="round" stroke-width="5"/>
+ </g>
+</svg>
