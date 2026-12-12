@@ -739,3 +739,46 @@ footer a[href="#top"],
   .home-page .lexflow:is(:hover,:focus-visible,[data-pressed]) .print img:last-child { rotate:20deg }
   .home-page .wuhan:is(:hover,:focus-visible,[data-pressed]) .wuhan-shots figure:nth-child(2) img { translate:0 -3% }
 }
+
+.home-section-heading .guide-toggle {
+  display:inline-flex; gap:8px; align-items:center; min-height:44px; border:0;
+  padding:0; background:transparent; color:var(--portfolio-pine); cursor:pointer;
+  font:600 .94rem/1.35 Arial,sans-serif;
+}
+.home-section-heading .guide-toggle[hidden], #case-guide[hidden] { display:none }
+.guide-toggle span { width:12px; height:12px; display:grid; place-items:center }
+.guide-toggle span::before,.guide-toggle span::after {
+  content:""; grid-area:1/1; width:100%; height:1.5px; background:currentColor;
+}
+.guide-toggle span::after { rotate:90deg }
+.guide-toggle[aria-expanded=true] span::after { rotate:0deg }
+#case-guide {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4%;
+  padding:clamp(16px,2vw,28px); margin:0 0 18px; background:#ecf0e8;
+  border-block:1px solid #b8caba; color:#183c30;
+}
+#case-guide h3 {
+  display:flex; align-items:baseline; gap:.6rem;
+  margin:0 0 .65rem; font-size:clamp(1.05rem,1.65vw,1.45rem);
+  line-height:1.2; letter-spacing:-.03em;
+}
+#case-guide h3 span { font:italic 1.1em/1 Georgia,serif; color:#44604b }
+#case-guide a {
+  display:flex; justify-content:space-between; align-items:center; gap:.5rem;
+  min-height:44px; padding-block:.45rem; border-top:1px solid #cbd7cc;
+  text-decoration:none; font-size:.95rem; line-height:1.35;
+}
+#case-guide a:is(:hover,:focus-visible,:active), .guide-toggle:hover {
+  text-decoration:underline; text-underline-offset:4px;
+}
+@media (max-width:760px) {
+  #case-guide { grid-template-columns:minmax(0,1fr); gap:18px }
+  .home-page .home-section-heading { column-gap:12px }
+  .home-section-heading :is(.guide-toggle,a) { font-size:.82rem }
+}
+@media(max-width:360px) {
+  .home-page .home-section-heading::before { display:none }
+  .home-page #selected-work { font-size:1.22rem; margin-right:auto }
+  .home-page .home-section-heading { column-gap:9px }
+  .home-section-heading .guide-toggle { gap:5px }
+}

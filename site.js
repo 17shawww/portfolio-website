@@ -342,3 +342,26 @@ document.querySelectorAll('dialog[data-image-viewer]').forEach(dialog => {
   });
   dialog.addEventListener('close', () => showFailure(false));
 });
+
+// Store the guide on this history entry only, so Back returns to the same shortcuts.
+const guide = document.getElementById('case-guide');
+if (guide) {
+  const toggle = document.querySelector('.guide-toggle');
+  const setExpanded = expanded => {
+    guide.hidden = !expanded;
+    toggle.setAttribute('aria-expanded', String(expanded));
+  };
+  toggle.hidden = false;
+  if (performance.getEntriesByType('navigation')[0]?.type === 'back_forward') {
+    setExpanded(Boolean(history.state?.caseGuide));
+  }
+  toggle.addEventListener('click', () => {
+    setExpanded(guide.hidden);
+    try { history.replaceState({ ...history.state, caseGuide: !guide.hidden }, ''); } catch {}
+  });
+  guide.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    toggle.click();
+    toggle.focus();
+  });
+}
