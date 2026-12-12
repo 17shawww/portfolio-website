@@ -1,8 +1,28 @@
 document.documentElement.classList.add('js', 'menu-enabled');
 const menuButton=document.querySelector('.menu-toggle');
 const nav=document.querySelector('#primary-navigation');
-function closeMenu(){nav.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='Menu';}
-menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';nav.classList.toggle('is-open',open);menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'Close':'Menu';});
+function setMenuOpen(open) {
+  nav.classList.toggle('is-open', open);
+  menuButton.setAttribute('aria-expanded', String(open));
+  const chinese = document.documentElement.lang.startsWith('zh');
+  menuButton.textContent = chinese ? (open ? '关闭' : '菜单') : (open ? 'Close' : 'Menu');
+}
+function closeMenu() { setMenuOpen(false); }
+menuButton.addEventListener('click', () => setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true'));
+
+// Native links still carry the chapter when opened in a new tab or without translations.
+const languageLinks = nav.querySelectorAll('[data-language]');
+function syncLanguageAnchors() {
+  languageLinks.forEach(link => { link.hash = location.hash; });
+}
+syncLanguageAnchors();
+window.addEventListener('hashchange', syncLanguageAnchors);
+if (!window.portfolioI18n) {
+  languageLinks.forEach(link => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    try { localStorage.setItem('portfolio-language', link.dataset.language); } catch {}
+  }));
+}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menuButton.getAttribute('aria-expanded')==='true'){closeMenu();menuButton.focus();}});
 nav.addEventListener('click',e=>{if(e.target.closest('a:not([data-language])'))closeMenu();});
 // A breakpoint change must not leave focus in newly hidden navigation.
