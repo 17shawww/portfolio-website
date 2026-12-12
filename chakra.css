@@ -69,3 +69,12 @@
   .rosa-intro nav a:first-child {padding-inline:14px}
   .rosa-actions button {width:100%;justify-content:center}
 }
+.rosa-desk #changed {font-size:1rem;color:#ffda9e}
+.rosa-desk #changed del {display:inline-block}
+.rosa .rosa-split {scroll-margin-top:0}
+@media(max-width:760px) {
+  .rosa #review {padding-top:18px;row-gap:12px}
+  .rosa #review h2+p {margin:8px 0}
+  .rosa #review .rosa-note {margin-top:4px}
+  .rosa #review .eyebrow {margin-bottom:6px}
+}
