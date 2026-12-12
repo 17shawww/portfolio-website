@@ -96,10 +96,10 @@
 
 /* One case link spans the Work entry. The review link remains independent. */
 .rosa-entry {position:relative}
-.rosa-links {display:flex;align-items:center;flex-wrap:wrap;gap:6px 20px}
+.rosa-links {display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
 .rosa-links a {display:inline-flex;align-items:center;gap:6px;min-height:46px;color:#204e3f;font-weight:600}
 .rosa-links .rosa-card::after {content:"";position:absolute;inset:0}
-.rosa-links .rosa-card:focus-visible::after,.rosa-links .rosa-shortcut:focus-visible {outline:3px solid #347250;outline-offset:4px}
+.rosa-links a:focus-visible {outline:3px solid #347250;outline-offset:4px}
 .rosa-links .rosa-shortcut {position:relative;padding:10px 16px;border-radius:25px;background:#e0eddf;text-decoration:none}
 .rosa-links .rosa-shortcut:is(:hover,:active,:focus-visible) {background:#193e34;color:white}
 .rosa-links .rosa-card:hover {text-decoration-thickness:3px}
@@ -114,7 +114,7 @@
 #target-pair div+div dd {color:#ffce86}
 .rosa-desk [data-step="mismatch"] h3 {color:#ffda9e}
 @media(max-width:480px){
-  .rosa-links {gap:6px 12px}
+  .rosa-links {gap:12px}
   .rosa-links a {font-size:.94rem}
   .rosa-links .rosa-shortcut {padding-inline:11px}
 }
