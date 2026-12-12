@@ -54,6 +54,10 @@ expected.update('assets/wmmp/r6-'+screen+'.png' for screen in (
 expected.update('assets/wmmp/'+name for name in (
     'editorial.css', 'r6-workbench-task-overview.png', 'figma-library-overview.png',
 ))
+expected.update("assets/wmmp/inline/" + name + ".webp" for name in (
+    "original-messages", "original-workbench", "r6-message-inbox", "r6-message-task",
+    "r6-messages", "r6-safety-rectification", "r6-workbench-task-overview",
+))
 expected.update('assets/wmmp/demo/'+name for name in (
     'index.html', 'assets/index-ipdpVm6X.js', 'assets/index-DQ4IFDZL.css',
     'assets/login-industrial-C9ytOitd.png', 'assets/workbench-harbor-Bp7slw5B.png',

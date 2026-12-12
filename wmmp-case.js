@@ -75,13 +75,31 @@
     request.then(ok => { if (!ok) imageCache.delete(src); });
     return request;
   }
+  // Move by one complete step instead of the browser's small pixel increment.
+  const flow = document.querySelector('.message-steps');
+  flow?.addEventListener('keydown', event => {
+    if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    const delta = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+    if (!delta || flow.scrollWidth <= flow.clientWidth) return;
+    const steps = [...flow.querySelectorAll('a[data-enlarge]')];
+    const origin = flow.getBoundingClientRect().left + parseFloat(getComputedStyle(flow).paddingLeft);
+    const closest = steps.reduce((a, b) =>
+      Math.abs(a.getBoundingClientRect().left - origin) < Math.abs(b.getBoundingClientRect().left - origin) ? a : b);
+    const current = steps.includes(event.target) ? event.target : closest;
+    const target = steps[steps.indexOf(current) + delta];
+    event.preventDefault();
+    if (!target) return;
+    target.focus({ preventScroll: true });
+    target.closest('li').scrollIntoView({ block: 'nearest', inline: 'start', behavior: 'instant' });
+  });
+
   function imageInfo(link) {
     const figure = link.closest('figure');
     const caption = figure.querySelector('figcaption');
     const image = link.querySelector('img');
     const heading = caption?.querySelector('strong');
-    const title = heading?.textContent.trim() || image.alt;
-    const description = caption?.querySelector('strong + span')?.textContent.trim() || image.alt;
+    const title = heading?.textContent.trim() || caption?.textContent.replace(/↗$/, '').trim() || image.alt;
+    const description = caption?.querySelector('strong + span')?.textContent.trim() || '';
     return { src: link.href, alt: image.alt, title, description };
   }
 
@@ -113,6 +131,13 @@
     window.scrollTo({ left: scrollState.x, top: scrollState.y, behavior: 'instant' });
     scrollState = null;
   }
+  function setCaption(info) {
+    title.textContent = info.title;
+    caption.textContent = info.description;
+    caption.hidden = !info.description;
+    if (info.description) dialog.setAttribute('aria-describedby', caption.id);
+    else dialog.removeAttribute('aria-describedby');
+  }
   async function showImage(target) {
     if (closing || !dialog.open) return;
     requested = (target + group.length) % group.length;
@@ -122,12 +147,13 @@
     const ok = await prepareImage(info.src);
     if (id !== request || closing || !dialog.open) return;
     index = chosen;
-    detail.src = info.src;detail.alt = info.alt;detail.hidden = !ok;
-    title.textContent = info.title;caption.textContent = info.description;
+    if (ok) detail.src = info.src;
+    detail.alt = info.alt;detail.hidden = !ok;
+    setCaption(info);
     original.href = info.src;
     const groupHeading = document.getElementById(groupRoot?.getAttribute('aria-labelledby'));
     dialog.querySelector('[data-gallery-name]').textContent = groupHeading?.textContent.trim() || 'Design detail';
-    position.textContent = `${index + 1} / ${group.length} — ${info.title}`;
+    position.textContent = group.length > 1 ? `${index + 1} / ${group.length} — ${info.title}` : '';
     previous.disabled = next.disabled = group.length < 2;
     status.textContent = ok ? '' : 'This image could not load. Try another image or open its full-size file.';
     body.removeAttribute('aria-busy');body.scrollTop = 0;
@@ -144,7 +170,8 @@
     index = requested = Math.max(0, group.indexOf(link));
     // No old image or caption should flash when opening a different group.
     detail.hidden = true;detail.removeAttribute('src');caption.textContent = '';position.textContent = '';
-    const info = imageInfo(link); title.textContent = info.title;original.href = info.src;
+    const info = imageInfo(link); setCaption(info);original.href = info.src;
+    status.textContent = '';
     const groupHeading = document.getElementById(groupRoot?.getAttribute('aria-labelledby'));
     dialog.querySelector('[data-gallery-name]').textContent = groupHeading?.textContent.trim() || 'Design detail';
     previous.disabled = next.disabled = group.length < 2;
