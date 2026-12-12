@@ -513,7 +513,7 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
 .plate .caption :is(h2,h3) { margin:8px 0; font:500 clamp(2rem,3.4vw,3.3rem)/1.08 Arial,sans-serif; letter-spacing:-.055em; text-wrap:balance }
 .plate .caption p:last-of-type { margin:0; max-width:43ch; line-height:1.5; font-size:clamp(1rem,1.32vw,1.18rem) }
 .plate .turn { position:absolute; right:0; top:0; margin-top:67.57%; padding-top:17px; font:32px/1 Arial }
-.plate:is(:hover,:focus-visible) :is(h2,h3) { text-decoration:underline; text-underline-offset:.14em; text-decoration-thickness:2px }
+.plate:is(:hover,:focus-visible,[data-pressed]) :is(h2,h3) { text-decoration:underline; text-underline-offset:.14em; text-decoration-thickness:2px }
 .plate.wuhan {
   grid-column:1/-1; display:grid; grid-template-columns:38% 62%; align-items:center;
   background:radial-gradient(ellipse at 82% 110%,#41695c,transparent 62%),#122f28; color:#f8f8ef
