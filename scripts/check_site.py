@@ -6,12 +6,14 @@ from localize_site import PAGES, ORIGIN
 ROOT=Path(__file__).resolve().parents[1]/'dist'
 class Page(HTMLParser):
     def __init__(self,text):
-        super().__init__();self.social={};self.ids=[];self.refs=[];self.h1=0;self.image_alt_errors=[];self.feed(text)
+        super().__init__();self.social={};self.named_links=[];self.ids=[];self.refs=[];self.h1=0;self.image_alt_errors=[];self.feed(text)
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag == 'meta' and a.get('property', '').startswith('og:'):
             self.social[a['property']] = a.get('content')
         if 'id' in a:self.ids.append(a['id'])
+        if tag == 'a' and a.get('name'):
+            self.named_links.append((a['name'], a.get('id'), a.get('href')))
         if tag=='h1':self.h1+=1
         if tag=='img' and not a.get('alt') and not ('alt' in a and a.get('aria-hidden')=='true'):self.image_alt_errors.append(a.get('src'))
         for key in ['href','src']:
@@ -31,6 +33,12 @@ for target in ('/work.html', '/about.html', '/zh/work.html', '/assets/about/yixi
 if any(not ref.startswith('/') or ref.startswith('//') for ref in pages['404.html'].refs):
     raise ValueError('404 links must work from arbitrary nested paths')
 errors=[];checked=0
+# The archived Module 10 home page linked directly to work.html#lexflow.
+for prefix in ('', 'zh/'):
+    work = pages[prefix + 'work.html']
+    legacy = [link for link in work.named_links if link[0] == 'lexflow']
+    if 'lexflow' in work.ids or legacy != [('lexflow', 'lexflow-overview', '/' + prefix + 'lexflow.html')]:
+        errors.append(f'{prefix}work.html: broken legacy LexFlow bookmark')
 for name,page in pages.items():
     if name != demo_entry and page.h1!=1:errors.append(f'{name}: expected one h1')
     if len(page.ids)!=len(set(page.ids)):errors.append(f'{name}: duplicate IDs')
