@@ -1197,3 +1197,11 @@
   .wm-system-map .p3-artifact { max-width: 180px; }
   .wm-delivery-check { grid-template-columns: 1fr; }
 }
+
+/* Fit mode pages between screenshots. At full size, gestures pan the document. */
+.wm-lightbox .p2-viewer-controls { flex-wrap:wrap; column-gap:8px }
+.wm-lightbox .p2-viewer-controls [data-detail-zoom] { min-height:44px; font-weight:700 }
+.wm-lightbox-body.is-zoomed { touch-action:pan-x pan-y pinch-zoom }
+.wm-lightbox-body.is-zoomed img { max-width:none; max-height:none; width:auto; height:auto }
+/* Phone exports have different pixel densities. Keep their type at a comparable scale. */
+.wm-lightbox-body.is-zoomed.phone-detail img { width:clamp(390px,100%,480px) }

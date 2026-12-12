@@ -123,6 +123,18 @@
   const previous = dialog.querySelector('[data-previous]');
   const next = dialog.querySelector('[data-next]');
   const position = dialog.querySelector('[data-position]');
+  const zoom = dialog.querySelector('[data-detail-zoom]');
+  function setZoom(active) {
+    body.classList.toggle('is-zoomed', active);
+    body.classList.toggle('phone-detail', active && detail.naturalHeight > detail.naturalWidth);
+    zoom.textContent = active ? zoom.dataset.out : zoom.dataset.in;
+    body.scrollTo({ left: 0, top: 0, behavior: 'instant' });
+  }
+  zoom.addEventListener('click', () => {
+    const active = !body.classList.contains('is-zoomed');
+    setZoom(active);
+    if (active) body.focus({ preventScroll: true });
+  });
   const status = dialog.querySelector('.p2-viewer-status');
   let opener, group = [], groupRoot, index = 0, requested = 0, request = 0, closing = false;
   let scrollState;
@@ -151,6 +163,8 @@
     if (closing || !dialog.open) return;
     requested = (target + group.length) % group.length;
     const chosen = requested, id = ++request, info = imageInfo(group[chosen]);
+    setZoom(false);
+    zoom.disabled = true;
     body.setAttribute('aria-busy', 'true');
     status.textContent = 'Loading image…';
     const ok = await prepareImage(info.src);
@@ -166,6 +180,7 @@
     previous.disabled = next.disabled = group.length < 2;
     status.textContent = ok ? '' : 'This image could not load. Try another image or open its full-size file.';
     body.removeAttribute('aria-busy');body.scrollTop = 0;
+    zoom.disabled = !ok;
     if (ok) enter(detail);
   }
   document.addEventListener('click', event => {
@@ -212,12 +227,13 @@
   dialog.addEventListener('click', event => { if (event.target === dialog) close(); });
   dialog.addEventListener('keydown', event => {
     if (closing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || /^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName)) return;
+    if (body.classList.contains('is-zoomed') && event.target === body) return;
     if (!['ArrowLeft', 'ArrowRight'].includes(event.key) || group.length < 2) return;
     event.preventDefault();showImage(requested + (event.key === 'ArrowRight' ? 1 : -1));
   });
   let start;
   body.addEventListener('pointerdown', event => {
-    start = event.pointerType === 'touch' && event.isPrimary && (!window.visualViewport || visualViewport.scale <= 1) ? { x: event.clientX, y: event.clientY } : null;
+    start = !body.classList.contains('is-zoomed') && event.pointerType === 'touch' && event.isPrimary && (!window.visualViewport || visualViewport.scale <= 1) ? { x: event.clientX, y: event.clientY } : null;
   }, { passive: true });
   body.addEventListener('pointerup', event => {
     if (!start) return;

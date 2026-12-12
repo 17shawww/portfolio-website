@@ -6510,5 +6510,6 @@
   "c26577e7e751": {"en": "Could not load this image.", "zh": "图片加载失败。", "keep": false},
   "942087cc2d41": {"en": "Retry", "zh": "重试", "keep": false},
   "fd4abe61a299": {"en": "UX design intern · Summer 2026", "zh": "用户体验设计实习生 · 2026 年夏", "keep": false},
-  "a8a5bfe4aee5": {"en": "I mapped the app and delivered a task panel prototype.", "zh": "我梳理了应用的页面结构，并交付了查看待办任务的工作台原型。", "keep": false}
+  "a8a5bfe4aee5": {"en": "I mapped the app and delivered a task panel prototype.", "zh": "我梳理了应用的页面结构，并交付了查看待办任务的工作台原型。", "keep": false},
+  "0e47f09a748f": {"en": "Zoom in", "zh": "放大", "keep": false}
 }
