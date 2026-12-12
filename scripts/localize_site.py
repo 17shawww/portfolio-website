@@ -6,7 +6,7 @@ import json, re
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT
 ORIGIN='https://yixiaopeng.com'
-PAGES=['index.html','work.html','about.html','wuhan-marine-machinery.html','lexflow.html','navigate360.html']
+PAGES=['index.html','work.html','about.html','wuhan-marine-machinery.html','lexflow.html','navigate360.html','chakra.html']
 CATALOG=json.loads((SOURCE/'locales/catalog.json').read_text())
 TRANSLATIONS={v['en']:v['zh'] for v in CATALOG.values()}
 # A Chinese label can correspond to several English originals. Preserve the

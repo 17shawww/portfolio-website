@@ -99,3 +99,7 @@
 !/assets/navigate360/
 /assets/navigate360/*
 !/assets/navigate360/*.jpg
+
+!/chakra.html
+!/chakra.js
+!/chakra.css

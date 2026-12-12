@@ -16,6 +16,7 @@ case_demo = ["index.html", "assets/index-ipdpVm6X.js", "assets/index-DQ4IFDZL.cs
 assets = ["404.html", "robots.txt", "sitemap.xml", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "assets/portfolio/yp-monogram.png", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js"]
 share_images = ("home", "work", "wuhan", "lexflow", "navigate360")
 assets += [f"assets/portfolio/share/{name}-01.jpg" for name in share_images]
+assets += ["chakra.css", "chakra.js", "assets/portfolio/chakra.svg"]
 assets += ["localization.css", "i18n.js", "coming-soon.js"]
 assets += ["assets/portfolio/yp-monogram-display.webp", "assets/portfolio/yp-favicon.png"]
 assets += ["ink-character.css", "ink-character.js", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js"]
@@ -54,7 +55,7 @@ for name in pages + assets:
     if not source_path(name).is_file():
         raise FileNotFoundError(name)
 versions = {name: hashlib.sha256(source_path(name).read_bytes()).hexdigest()[:12]
-            for name in ["styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js", "localization.css", "i18n.js", "coming-soon.js", "ink-character.css", "ink-character.js", "assets/wmmp/editorial.css", "assets/about/about.css", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js", "navigate360.css", "navigate360.js", "portfolio-polish.css"]}
+            for name in ["chakra.css", "chakra.js", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js", "localization.css", "i18n.js", "coming-soon.js", "ink-character.css", "ink-character.js", "assets/wmmp/editorial.css", "assets/about/about.css", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js", "navigate360.css", "navigate360.js", "portfolio-polish.css"]}
 # Rebuild generated output so an older case study/image cannot survive locally
 # or in a restored build cache. Source files outside dist are never removed.
 if out.is_symlink():
