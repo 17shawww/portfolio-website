@@ -6532,5 +6532,6 @@
   "4eb4a3ce1bd7": {"en": "Clue · Missing footage", "zh": "线索 · 录像缺失", "keep": false},
   "4ea3db661cba": {"en": "The parking lot footage is missing from 8:30 to 9:00 a.m. What could fill that gap?", "zh": "上午 8:30 到 9:00 的停车场录像缺失。还有什么记录能补上这段空白？", "keep": false},
   "5c4de2222a17": {"en": "Evidence · Disputed time", "zh": "证据 · 时间有争议", "keep": false},
-  "95b615d1c012": {"en": "The agreement says 7:30 p.m. The auction house says 8:15. Which record would you check next?", "zh": "协议上写着晚上 7:30，拍卖行说是 8:15。你会先核对哪份记录？", "keep": false}
+  "95b615d1c012": {"en": "The agreement says 7:30 p.m. The auction house says 8:15. Which record would you check next?", "zh": "协议上写着晚上 7:30，拍卖行说是 8:15。你会先核对哪份记录？", "keep": false},
+  "5658f13123e1": {"en": "Explore the confirmation screen", "zh": "查看确认界面标注", "keep": false}
 }

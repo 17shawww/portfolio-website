@@ -231,3 +231,27 @@
   .nv-next div { grid-template-columns: 1fr; gap: .35rem; }
   .nv-compare { margin-top: 2.15rem; }
 }
+
+.nv-markers {
+  display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px;
+  margin-top:1.2rem;
+}
+.nv-markers button {
+  padding:0; min-height:44px; font:600 1rem/1.3 Arial,sans-serif;
+  color:var(--nv-dark); border:1px solid #668477; border-radius:6px;
+  background:transparent; cursor:pointer;
+}
+.nv-markers button[aria-pressed=true] { color:white; background:var(--nv-dark); text-decoration:underline; text-underline-offset:3px }
+.nv-markers button:focus-visible { outline:2px solid currentColor; outline-offset:-5px }
+.nv-markers:not([hidden]) + .nv-callouts { grid-template-columns:1fr; margin-top:.9rem; min-height:8rem }
+.nv-markers:not([hidden]) + .nv-callouts li::before { display:none }
+.nv-page .nv-markers:not([hidden]) + .nv-callouts p { max-width:55ch }
+.nv-pin.nv-quiet { opacity:.25 }
+@media (prefers-reduced-motion:no-preference) {
+  .nv-pin { transition:opacity .16s }
+}
+@media print {
+  .nv-markers { display:none }
+  .nv-page .nv-callouts li[hidden] { display:list-item !important }
+  .nv-pin.nv-quiet { opacity:1 }
+}
