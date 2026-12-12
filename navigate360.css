@@ -22,6 +22,10 @@
 }
 .nv-lead-copy { padding-bottom: .2rem; max-width: 31rem; }
 .nv-lead-copy > p + p { margin-top: .65rem; color: var(--nv-muted); line-height: 1.62; }
+.nv-confirm-link {
+  display: inline-flex; align-items: center; gap: .4em; min-height: 44px;
+  color: var(--nv-dark); font-size: .9375rem; text-decoration: underline; text-underline-offset: .22em;
+}
 .nv-lead-copy .nv-deck { font-size: clamp(1.25rem, 2.3vw, 2.12rem); line-height: 1.17; letter-spacing: -.033em; }
 .nv-cover {
   position: relative; isolation: isolate; overflow: hidden; padding: clamp(1.3rem, 4vw, 4.5rem) 0;

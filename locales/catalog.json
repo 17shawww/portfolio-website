@@ -3504,9 +3504,9 @@
     "zh": "原产品与 r6 交付截图保留真实中文界面。",
     "keep": false
   },
-  "1afc3b2f89d5": {
-    "en": "A mobile redesign for finding and handling everyday shipyard tasks.",
-    "zh": "面向船厂日常工作，重新梳理移动端的任务入口与处理路径。",
+  "e176993ca9fd": {
+    "en": "I mapped the shipyard app’s pages and navigation within its existing structure. I handed off editable Figma designs, page and field specifications, and a prototype with mock data.",
+    "zh": "我保留了船厂 App 的主结构，梳理了页面和导航关系，交付了可编辑的 Figma 设计稿、页面与字段规范，以及使用模拟数据的原型。",
     "keep": false
   },
   "f4ce25a16262": {
@@ -6494,5 +6494,6 @@
   "8d52f4a24477": {"en": "Helping Rutgers students check when and where to meet their advisor.", "zh": "让罗格斯大学的学生在预约后看清会面时间和地点。", "keep": false},
   "59122b30383e": {"en": "Submitted prototype", "zh": "已交付原型", "keep": false},
   "8b2393f8e158": {"en": "I mapped the existing app and prototyped a clearer path from the workbench to a pending task.", "zh": "我梳理了现有 App 的页面与导航，并用原型重新设计了从工作台到待办详情的流程。", "keep": false},
-  "cf5cff3a1054": {"en": "Pending task", "zh": "待办任务", "keep": false}
+  "cf5cff3a1054": {"en": "Pending task", "zh": "待办任务", "keep": false},
+  "f5fae5508a36": {"en": "See the confirmation design", "zh": "查看确认页设计", "keep": false}
 }
