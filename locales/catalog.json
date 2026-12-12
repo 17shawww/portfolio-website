@@ -6539,5 +6539,12 @@
   "86ad23324efb": {"en": "LexFlow overview", "zh": "LexFlow项目概览", "keep": false},
   "3b2aa0092822": {"en": "LexFlow ↑", "zh": "LexFlow ↑", "keep": false},
   "4d65b8d7e501": {"en": "Navigate360 overview", "zh": "Navigate360项目概览", "keep": false},
-  "0cd759211b97": {"en": "Navigate360 ↑", "zh": "Navigate360 ↑", "keep": false}
+  "0cd759211b97": {"en": "Navigate360 ↑", "zh": "Navigate360 ↑", "keep": false},
+  "eaf5cb84e34f": {"en": "AI helps me organize notes and build prototypes. I check the output and make the design decisions.", "zh": "我用 AI 整理笔记和搭建原型，但会自己核对结果、做设计决定。", "keep": false},
+  "effe836bab59": {"en": "Map the task", "zh": "梳理任务", "keep": false},
+  "2f162887a222": {"en": "Trace what someone needs to do before changing the interface.", "zh": "改界面之前，先理清用户要完成什么、要经过哪些步骤。", "keep": false},
+  "1bd2a018ba40": {"en": "Sketch options", "zh": "画出不同方案", "keep": false},
+  "d23097f37ed8": {"en": "Explore several directions before committing to one.", "zh": "先画出几种方向，再选出值得深化的方案。", "keep": false},
+  "69052d634d0e": {"en": "Test the flow", "zh": "检验操作流程", "keep": false},
+  "ef4074af61c5": {"en": "Use a working prototype to check navigation and form rules.", "zh": "用可运行的原型检查页面跳转和表单规则。", "keep": false}
 }
