@@ -4,13 +4,18 @@
   const steps = new Map([...desk.querySelectorAll('[data-step]')].map(el => [el.dataset.step, el]));
   const original = desk.querySelector('.rosa-meta');
   const changed = desk.querySelector('#other-target');
+  const context = desk.querySelector('#send-context');
+  const record = desk.querySelector('.rosa-record');
   let active = steps.get('draft');
 
   function render() {
     steps.forEach(step => { step.hidden = step !== active; });
-    original.hidden = active === steps.get('mismatch');
-    changed.hidden = !original.hidden;
-    desk.querySelector('.rosa-record').hidden = original.hidden;
+    const mismatch = active === steps.get('mismatch');
+    const submitted = active === steps.get('pending') || active === steps.get('done');
+    original.hidden = mismatch || submitted;
+    changed.hidden = !mismatch;
+    context.hidden = !submitted;
+    record.hidden = original.hidden;
   }
 
   desk.addEventListener('click', event => {

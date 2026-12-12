@@ -25,7 +25,7 @@
       <dl>
         <div><dt>Familiar controls</dt><dd>The research I reviewed didn’t establish a benefit for custom hardware. I kept Hold and Resume on screen.</dd></div>
         <div><dt>A claim to check</dt><dd>I paired each claim with its source and asked reviewers to confirm the recipient and version.</dd></div>
-        <div><dt>An uncertain result</dt><dd>A receipt proves only that a request arrived. Check its status before retrying.</dd></div>
+        <div><dt>An uncertain result</dt><dd>A service can receive a request before it sends a reply. I gave those events separate labels.</dd></div>
       </dl>
     </div>
   </section>
@@ -35,17 +35,18 @@
     <p class="rosa-note">Fictional demo. Inputs are simulated. Nothing is sent.</p></div>
     <div class="rosa-desk">
       <div class="rosa-static">
-        <h3>Reply 08 · Sam’s replacement order</h3>
+        <h3>Order R17 · Sam’s replacement</h3>
         <ol>
           <li><b>Check the date</b> The AI promises Friday in v1. The order confirms a replacement but gives no date.</li>
           <li><b>Review v2 for Sam</b> Remove the date. If the recipient changes to Alex, stop. Restore Sam and review v2 again before confirming.</li>
-          <li><b>Check request 08</b> A receipt leaves the send unverified. A lookup confirms v2 was sent to Sam without a second request.</li>
+          <li><b>Check request 08</b> The receipt confirms only that the service received the request. A status check confirms v2 was sent to Sam. Delivery remains unknown.</li>
         </ol>
       </div>
       <div class="rosa-live" hidden>
       <p class="rosa-meta">Reply 08 · To Sam</p>
       <p class="rosa-meta" id="other-target" hidden>Reply 08 · v2</p>
-      <p class="rosa-record"><b>Order record</b> Replacement approved. No delivery date yet.</p>
+      <p class="rosa-record"><b>Order R17</b> Replacement approved. No delivery date yet.</p>
+      <p class="rosa-meta" id="send-context" hidden>Order R17 · Sam · v2</p>
       <div data-step="draft"><h3 tabindex="-1" aria-describedby="copy-draft">v1 · Review</h3><p id="copy-draft">“Your replacement will arrive Friday.”</p><div class="rosa-actions" hidden><button type="button" data-next="hold">Hold with controller</button><button type="button" data-next="edit">Request revision</button><button type="button" data-next="check">Check v1 for sending</button></div></div>
       <div data-step="hold"><h3 tabindex="-1" aria-describedby="copy-hold">v1 · On hold</h3><p id="copy-hold">Sam’s draft is paused at review. Nothing has been approved.</p><div class="rosa-actions" hidden><button type="button" data-next="draft">Resume by voice</button><button type="button" data-next="draft">Resume on screen</button></div></div>
       <div data-step="check"><h3 tabindex="-1" aria-describedby="copy-check">v1 · Date unsupported</h3><p id="copy-check">The draft promises Friday, but the record only confirms approval. Ask for a revision before sending.</p><div class="rosa-actions" hidden><button type="button" data-next="edit">Request revision</button><button type="button" data-next="draft">Back to draft</button></div></div>
@@ -58,8 +59,23 @@
           <div><dt>Current</dt><dd>Alex</dd></div>
         </dl>
         <p id="copy-mismatch">Your review of v2 for Sam doesn’t apply to Alex. Nothing was sent.</p><div class="rosa-actions" hidden><button type="button" data-next="edit">Restore Sam and recheck</button></div></div>
-      <div data-step="pending"><h3 tabindex="-1" aria-describedby="copy-pending">Request 08 · Received</h3><p id="copy-pending">Request received. We don’t know if the reply was sent. Check the original request to avoid sending twice.</p><div class="rosa-actions" hidden><button type="button" data-next="done">Check request 08</button></div></div>
-      <div data-step="done"><h3 tabindex="-1" aria-describedby="copy-done">Request 08 · Verified</h3><p id="copy-done">The simulated service confirms v2 was sent to Sam. This tells us it was sent, not that Sam read it.</p><div class="rosa-actions" hidden><button type="button" data-next="draft">Try again</button></div></div>
+      <div data-step="pending" class="rosa-result">
+        <h3 tabindex="-1" aria-describedby="send-context receipt">Send not yet confirmed</h3>
+        <dl id="receipt">
+          <div><dt>Request 08</dt><dd>Received</dd></div>
+          <div><dt>Reply delivery</dt><dd>Unverified</dd></div>
+        </dl>
+        <div class="rosa-actions" hidden><button type="button" data-next="done">View request status</button></div>
+      </div>
+      <div data-step="done" class="rosa-result">
+        <h3 tabindex="-1" aria-describedby="send-context result result-note">Send confirmed</h3>
+        <dl id="result">
+          <div><dt>Request 08</dt><dd>Received</dd></div>
+          <div><dt>Reply delivery</dt><dd>Unverified</dd></div>
+        </dl>
+        <p id="result-note">The simulated service reports that v2 was sent. Looking up request 08 avoided sending a second copy.</p>
+        <div class="rosa-actions" hidden><button type="button" data-next="draft">Restart example</button></div>
+      </div>
       </div>
     </div>
   </section>

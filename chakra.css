@@ -118,3 +118,8 @@
   .rosa-links a {font-size:.94rem}
   .rosa-links .rosa-shortcut {padding-inline:11px}
 }
+.rosa-result h3 {font-size:clamp(1.32rem,2vw,1.75rem);line-height:1.25;margin:.65em 0}
+.rosa-result dl {margin:18px 0;border-bottom:1px solid #839c93}
+.rosa-result dl div {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:10px 0;border-top:1px solid #839c93}
+.rosa-result dd {margin:0;font-weight:600}
+.rosa-result p {font-size:1rem}
