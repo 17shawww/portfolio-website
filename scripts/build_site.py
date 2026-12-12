@@ -17,7 +17,7 @@ assets = ["robots.txt", "sitemap.xml", "styles.css", "site.js", "wmmp-case.css",
 assets += ["localization.css", "i18n.js", "coming-soon.js"]
 assets += ["assets/portfolio/yp-monogram-display.webp", "assets/portfolio/yp-favicon.png"]
 assets += ["ink-character.css", "ink-character.js", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js"]
-assets += ["assets/lexflow/web/" + name + ".png" for name in ("home", "intake", "recommendation", "clue", "evidence")]
+assets += ["assets/lexflow/web/" + name + ext for name in ("home", "intake", "recommendation", "clue", "evidence") for ext in (".png", ".webp")]
 assets += ["assets/portfolio/ink/" + pose + ".webp" for pose in ("idle", "look", "walk", "jump", "sit", "climb", "surprise", "sleep", "climb-cycle", "walk-cycle")]
 assets += ["assets/portfolio/covers/" + name + ".webp" for name in (
     "wmmp-workbench", "wmmp-task", "wmmp-statistics",
