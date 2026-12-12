@@ -113,9 +113,10 @@ dialog{width:min(1240px,calc(100vw - 24px));max-height:calc(100dvh - 24px);borde
 dialog::backdrop{background:#0f2119df}
 .viewer-head,.viewer-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .viewer-head h2{font-size:clamp(17px,2.5vw,25px);margin:0;flex:1}
-.viewer-head button,.viewer-tools button{border:1px solid #94a79a;background:white;color:var(--ink);min-height:42px;padding:6px 13px}
-.viewer-stage{height:min(67vh,720px);overflow:auto;display:grid;place-items:center;background:var(--sage);margin-block:9px}
+.viewer-head button,.viewer-tools button{border:1px solid #94a79a;background:white;color:var(--ink);min-height:44px;padding:6px 13px}
+.viewer-stage{height:min(67vh,720px);overflow:auto;overscroll-behavior:contain;display:grid;place-items:center;background:var(--sage);margin-block:9px}
 .viewer-stage img{width:auto;height:auto;max-width:100%;max-height:min(67vh,720px);margin:auto}
+.viewer-stage.zoomed.card-detail img{width:clamp(365px,115%,640px)}
 .viewer-stage.zoomed{display:block}.viewer-stage.zoomed img{max-width:none;max-height:none;margin:0 auto}
 :lang(zh-Hans) .section-head h2,:lang(zh-Hans) .hero .deck,:lang(zh-Hans) .insight p:last-child,:lang(zh-Hans) .perspectives h3,:lang(zh-Hans) .annotations h3,:lang(zh-Hans) .sequence h3,:lang(zh-Hans) .wrap-up h3{letter-spacing:normal;line-height:1.19}
 :lang(zh-Hans) .section-head h2{font-size:clamp(34px,4.8vw,67px)}

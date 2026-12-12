@@ -7,9 +7,12 @@
 
   function setZoom(active) {
     stage.classList.toggle('zoomed',active);
-    zoom.setAttribute('aria-pressed',String(active));
+    const card = opener.matches('.cover-card, .card a');
+    stage.classList.toggle('card-detail', active && card);
     zoom.textContent = active ? zoom.dataset.out : zoom.dataset.in;
-    stage.scrollTo(0,0);
+    // Both printed cards put the case text below the illustration.
+    stage.scrollTo({ left: 0, top: active && card ? stage.scrollHeight : 0, behavior: 'instant' });
+    if (active) stage.focus({preventScroll:true});
   }
 
   document.querySelectorAll('[data-view]').forEach(link => {
