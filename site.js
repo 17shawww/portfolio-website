@@ -10,6 +10,20 @@ function setMenuOpen(open) {
 function closeMenu() { setMenuOpen(false); }
 menuButton.addEventListener('click', () => setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true'));
 
+// Let the browser land directly on a deep link before restoring in-page scrolling.
+if (location.hash) {
+  const root = document.documentElement;
+  root.style.scrollBehavior = 'auto';
+  addEventListener('pageshow', () => requestAnimationFrame(() => {
+    root.style.removeProperty('scroll-behavior');
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'navigate') return;
+    const heading = document.querySelector('main :target')?.querySelector('h2,h3');
+    if (heading) portfolioMotion.play(heading, [
+      { opacity: .78, translate: '0 5px' }, { opacity: 1, translate: '0 0' }
+    ], { duration: 240 });
+  }), { once: true });
+}
+
 // Native links still carry the chapter when opened in a new tab or without translations.
 const languageLinks = nav.querySelectorAll('[data-language]');
 function syncLanguageAnchors() {
@@ -355,9 +369,25 @@ if (guide) {
   if (performance.getEntriesByType('navigation')[0]?.type === 'back_forward') {
     setExpanded(Boolean(history.state?.caseGuide));
   }
+  guide.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    try { history.replaceState({ ...history.state, guideLink: link.href }, ''); } catch {}
+  });
+  addEventListener('pageshow', event => {
+    if (!event.persisted && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') return;
+    if (guide.hidden || document.activeElement !== document.body) return;
+    const previous = [...guide.querySelectorAll('a')].find(link => link.href === history.state?.guideLink);
+    previous?.focus({ preventScroll: true });
+  });
   toggle.addEventListener('click', () => {
     setExpanded(guide.hidden);
-    try { history.replaceState({ ...history.state, caseGuide: !guide.hidden }, ''); } catch {}
+    if (!guide.hidden) {
+      [...guide.children].forEach((group, index) => portfolioMotion.play(group, [
+        { opacity: .65, translate: '0 5px' }, { opacity: 1, translate: '0 0' }
+      ], { duration: 180, delay: index * 35, fill: 'backwards' }));
+    }
+    try { history.replaceState({ ...history.state, caseGuide: !guide.hidden, guideLink: null }, ''); } catch {}
   });
   guide.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;

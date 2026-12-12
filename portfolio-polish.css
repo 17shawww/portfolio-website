@@ -782,3 +782,8 @@ footer a[href="#top"],
   .home-page .home-section-heading { column-gap:9px }
   .home-section-heading .guide-toggle { gap:5px }
 }
+@media (prefers-reduced-motion:no-preference) {
+  .guide-toggle span::after { transition:rotate .18s ease-out }
+  #case-guide a span { transition:translate .16s ease-out }
+  #case-guide a:is(:hover,:focus-visible,:active) span { translate:2px -2px }
+}
