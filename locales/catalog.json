@@ -6562,5 +6562,15 @@
   "b8947396ec7e": {"en": "Business shortcuts in the original Workbench and the r6 design", "zh": "原工作台与 r6 设计稿中的业务快捷入口", "keep": false},
   "f9ab1e89ac2b": {"en": "Yixiao Peng’s independent legal service concept pairs a consultation prototype with physical cards for mock trials.", "zh": "Yixiao Peng 的个人法律服务概念项目，将咨询原型与模拟法庭的实体卡牌结合。", "keep": false},
   "653ad03c52ac": {"en": "Orange Clue and blue Evidence cards from the LexFlow mock trial", "zh": "LexFlow 模拟法庭的橙色线索卡与蓝色证据卡", "keep": false},
-  "7bd9abfdc238": {"en": "Appointment confirmed message in the Navigate360 team prototype", "zh": "Navigate360 团队原型中的预约成功提示", "keep": false}
+  "7bd9abfdc238": {"en": "Appointment confirmed message in the Navigate360 team prototype", "zh": "Navigate360 团队原型中的预约成功提示", "keep": false},
+  "ca29353956d8": {"en": "Workbench prototype with a pending task count above business shortcuts", "zh": "工作台原型在业务快捷入口上方显示待办数量", "keep": false},
+  "ea74b2d04b89": {"en": "Pending reports in the business inbox", "zh": "业务收件箱中的待办报工单", "keep": false},
+  "331551b0de41": {"en": "Pending", "zh": "待办", "keep": false},
+  "0677113f7759": {"en": "I mapped the app and prototyped a Workbench task panel with mock data.", "zh": "我梳理了应用的页面结构，用模拟数据制作了工作台任务面板原型。", "keep": false},
+  "88ce4b417594": {"en": "My prototype shows pending tasks on the Workbench and keeps navigation grouped by business area.", "zh": "我在原型中把待办任务放到工作台上，保留了按业务分类的导航。", "keep": false},
+  "0e9cb608e6af": {"en": "Original vs. redesign", "zh": "原方案与改版对照", "keep": false},
+  "d414df45733a": {"en": "Task panel · Mock data", "zh": "任务面板 · 模拟数据", "keep": false},
+  "9c9a3c23f692": {"en": "Enlarge Workbench prototype with mock data", "zh": "放大工作台原型（模拟数据）", "keep": false},
+  "a4c5c02b0c3b": {"en": "The prototype shows task counts above the shortcuts. All Businesses still opens the full list.", "zh": "原型在常用入口上方显示任务数量，点击「全部业务」仍能查看完整列表。", "keep": false},
+  "614af4d02d74": {"en": "Prototype · Mock data", "zh": "原型 · 模拟数据", "keep": false}
 }

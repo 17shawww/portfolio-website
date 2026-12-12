@@ -527,7 +527,7 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
 .wuhan .print { grid-area:1/2; aspect-ratio:1.48; gap:2.7%; align-self:stretch; width:100% }
 .wuhan-shots figure { width:25%; margin:0; flex:none; min-width:0 }
 .wuhan-shots figure img { display:block; width:100%; border-radius:9% / 4%; box-shadow:0 16px 30px #041d1e55 }
-.wuhan-shots figcaption { margin-top:.55rem; color:#e5eddf; text-align:center; font-size:clamp(.72rem,1.15vw,.95rem); line-height:1.25; text-wrap:balance }
+.wuhan-shots figcaption { margin-top:.55rem; color:#e5eddf; text-align:center; font-size:clamp(.8rem,1.15vw,.95rem); line-height:1.25; text-wrap:balance }
 .home-page .wuhan-shots { aspect-ratio:1.4 }
 .home-page .wuhan-shots figure:first-child { width:27%; translate:0 -3% }
 .home-page .wuhan-shots figure:last-child { translate:0 3% }
@@ -852,4 +852,11 @@ main p:has(> .case-origin) {
   .card-exhibit:has(.card-reading[open]) .card-spread .figure { justify-content:start }
   .card-exhibit:has(.card-reading[open]) .card-spread .figure strong { font-size:1.05rem }
   .card-reading > div p { font-size:.92rem }
+}
+
+/* The heading identifies the focused comparison even when the figures span screens. */
+.wm-editorial #workbench { scroll-margin-block-start:calc(var(--ink-chapter-nav-height, 60px) - 8px) }
+.wm-editorial #workbench:focus-visible { outline:none }
+.wm-editorial #workbench:focus-visible > header {
+  outline:2px solid #26583d; outline-offset:6px;
 }

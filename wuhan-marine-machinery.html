@@ -10,16 +10,16 @@
           <div class="hero-copy">
             <p class="folio"><span></span>UX design internship · Summer 2026</p>
             <h1 id="project">Wuhan Marine Machinery</h1>
-            <p class="hero-intro">I prototyped a Workbench panel that shows shipyard staff how many tasks are pending.</p>
+            <p class="hero-intro">My prototype shows pending tasks on the Workbench and keeps navigation grouped by business area.</p>
             <div class="wm-hero-links">
+              <a class="jump" href="#workbench">Original vs. redesign <span aria-hidden="true">↓</span></a>
               <a class="jump" href="#thinking">System map <span aria-hidden="true">↓</span></a>
-              <a class="jump" href="#redesign">Redesign <span aria-hidden="true">↓</span></a>
             </div>
           </div>
           <div class="hero-art v-opening-screens" role="group" data-gallery aria-labelledby="project">
             <figure class="hero-main">
-              <a data-enlarge href="assets/wmmp/r6-workbench.png" aria-label="Open full r6 Workbench screenshot"><img src="assets/portfolio/covers/wmmp-workbench.webp" width="520" height="1125" alt="Workbench with shortcuts for crane reporting, inspections and safety" fetchpriority="high"></a>
-              <figcaption>Workbench shortcuts<span aria-hidden="true">↗</span></figcaption>
+              <a data-enlarge href="assets/wmmp/r6-workbench-task-overview.png" aria-label="Enlarge Workbench prototype with mock data"><img src="assets/wmmp/inline/r6-workbench-task-overview.webp" width="780" height="1688" alt="Workbench prototype with a pending task count above business shortcuts" fetchpriority="high"></a>
+              <figcaption>Task panel · Mock data<span aria-hidden="true">↗</span></figcaption>
             </figure>
             <figure class="hero-secondary">
               <a data-enlarge href="assets/wmmp/r6-message-task.png" aria-label="Open full task detail screenshot"><img src="assets/portfolio/covers/wmmp-task.webp" width="520" height="1125" alt="Pending crane reporting task with a deadline, workflow status and actions"></a>
@@ -134,15 +134,15 @@
         <h2 id="redesign-title">Workbench, messages and safety forms</h2>
         <p class="interface-note">Images from the original product and the r6 handoff retain the Chinese interface. English captions explain the key controls.</p>
       </header>
-      <article class="shell workbench exhibit" id="workbench">
+      <article class="shell workbench exhibit" id="workbench" tabindex="-1" aria-labelledby="workbench-heading">
         <header class="exhibit-intro workbench-intro">
           <div><p class="folio">Workbench</p><h3 id="workbench-heading">Task overview above business shortcuts</h3></div>
-          <p>r6 gives the task overview a place above frequent business shortcuts and puts the full catalog behind its own link.</p>
+          <p>The prototype shows task counts above the shortcuts. All Businesses still opens the full list.</p>
         </header>
         <div class="proof-switch" role="group" aria-label="Compare Workbench layouts">
           <label><input type="radio" name="workbench-view" value="both" checked><span>Both</span></label>
           <label><input type="radio" name="workbench-view" value="original" aria-describedby="wb-original"><span>Original UI</span></label>
-          <label><input type="radio" name="workbench-view" value="draft" aria-describedby="wb-draft"><span>r6 design</span></label>
+          <label><input type="radio" name="workbench-view" value="draft" aria-describedby="wb-draft"><span>Redesign</span></label>
         </div>
         <div class="case-comparison" role="group" aria-label="Original and r6 Workbench" data-gallery aria-labelledby="workbench-heading">
           <figure class="original">
@@ -152,8 +152,8 @@
             </a>
           </figure>
           <figure class="delivered">
-            <figcaption><strong>r6 Workbench · Overview expanded</strong><span id="wb-draft">Task counts sit above the shortcuts.</span></figcaption>
-            <a data-enlarge href="assets/wmmp/r6-workbench-task-overview.png" aria-label="Open full r6 Workbench screenshot">
+            <figcaption><strong>Prototype · Mock data</strong><span id="wb-draft">Task counts sit above the shortcuts.</span></figcaption>
+            <a data-enlarge href="assets/wmmp/r6-workbench-task-overview.png" aria-label="Enlarge Workbench prototype with mock data">
               <img src="assets/wmmp/inline/r6-workbench-task-overview.webp" width="780" height="1688" alt="Expanded r6 task overview showing pending tasks above business shortcuts" loading="lazy">
             </a>
           </figure>
@@ -169,7 +169,7 @@
           <ol class="message-steps" role="list" data-gallery aria-labelledby="message-heading" tabindex="0" aria-describedby="flow-help">
             <li><figure>
               <figcaption><strong>Workbench</strong><span>Expand the task overview and select Pending.</span></figcaption>
-              <a data-enlarge href="assets/wmmp/r6-workbench-task-overview.png" aria-label="Open full r6 Workbench screenshot">
+              <a data-enlarge href="assets/wmmp/r6-workbench-task-overview.png" aria-label="Enlarge Workbench prototype with mock data">
                 <img src="assets/wmmp/inline/r6-workbench-task-overview.webp" width="780" height="1688" alt="Expanded r6 task overview showing pending tasks above business shortcuts" loading="lazy">
               </a>
             </figure></li>
