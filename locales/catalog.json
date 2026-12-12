@@ -6497,5 +6497,11 @@
   "cf5cff3a1054": {"en": "Pending task", "zh": "待办任务", "keep": false},
   "f5fae5508a36": {"en": "See the confirmation design", "zh": "查看确认页设计", "keep": false},
   "d77b30f35e2b": {"en": "System map", "zh": "系统结构图", "keep": false},
-  "e38a79240548": {"en": "Redesign", "zh": "核心改版", "keep": false}
+  "e38a79240548": {"en": "Redesign", "zh": "核心改版", "keep": false},
+  "4a07a09bcee1": {"en": "Workbench · Business shortcuts", "zh": "工作台 · 常用业务入口", "keep": false},
+  "788a02a0070f": {"en": "Task · Deadline and status", "zh": "待办 · 截止时间与状态", "keep": false},
+  "93ed1184bb14": {"en": "From sketch to prototype", "zh": "从草图到原型", "keep": false},
+  "246b3755b751": {"en": "I map the task, sketch a few options and test the flow in a prototype.", "zh": "我先梳理任务流程，画出几种方案，再用原型检验操作流程。", "keep": false},
+  "02e80cd53f29": {"en": "Workbench with shortcuts for crane reporting, inspections and safety", "zh": "工作台上的起重报工、报检报工与安全生产入口", "keep": false},
+  "f18895837841": {"en": "I mapped the shipyard app’s pages and added a task overview within its existing navigation. I delivered editable Figma designs, page and field specs, and a prototype with mock data.", "zh": "我保留了船厂 App 的主导航，梳理页面并在工作台加入任务概览。我交付了可编辑的 Figma 设计稿、页面与字段规范，以及使用模拟数据的原型。", "keep": false}
 }

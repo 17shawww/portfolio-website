@@ -290,7 +290,7 @@ html:lang(zh) .editorial-home .hero-intro { text-wrap: balance; }
   width: min(100%, 48rem); margin-inline: auto; border: 1px solid #b8c4b9;
 }
 .work-page .coming-soon { border-top: 0; }
-.work-page .coming-art > span { position: relative; z-index: 1; }
+.work-page .coming-exhibit.is-revealed .coming-art { visibility:hidden }
 .work-page .coming-frost { background: #faf9f652; }
 @media (max-width: 760px) {
   .work-page .lf-work { grid-template-columns: 1fr; }
@@ -597,4 +597,29 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
 @media (max-width:680px) {
   .home-page .wuhan .turn { bottom:30px; right:18px }
   .v2 #main .hero h1 { font-size:clamp(3.15rem,15vw,5rem) }
+}
+
+/* Keep the project name and the two original screens together. */
+.wm-editorial .hero-art a[data-enlarge] { box-shadow:0 18px 42px #05181073; cursor:zoom-in }
+.wm-editorial .hero-art figcaption { align-items:baseline }
+.work-page .coming-soon { padding-block:24px 44px; gap:20px }
+.work-page .coming-heading h2 { font-size:clamp(1.35rem,2.2vw,2rem); margin:0 }
+.work-page :is(.coming-message,.coming-exhibit) { min-height:156px }
+.work-page :is(.coming-message,.coming-art,.coming-trigger) { padding:18px 22px }
+.work-page .coming-art { align-items:flex-start }
+.work-page .coming-art > span { font-size:clamp(22px,2vw,28px); line-height:1.05; letter-spacing:-.035em }
+.work-page .coming-art img { height:85%; width:auto; max-width:45%; object-fit:contain }
+.work-page .coming-message h3 { font-size:1.2rem; margin:0 0 6px }
+.work-page .coming-message button { margin-top:4px; min-height:44px }
+
+/* Keep enlarged text within the cards, even at narrow mobile widths. */
+@media (max-width:900px) {
+  #main :is(h1,h2,h3,p,figcaption,dt,dd,a,button) { overflow-wrap:anywhere }
+  .plate.wuhan { grid-template-columns:minmax(0,1fr) }
+  .case-related-copy,.nv-lead > *, .wuhan .caption { min-width:0 }
+}
+.nv-findings { container-type:inline-size }
+@container (max-width:17.75rem) {
+  .nv-findings article { grid-template-columns:1fr; gap:.5rem }
+  .nv-sample { max-width:100% }
 }
