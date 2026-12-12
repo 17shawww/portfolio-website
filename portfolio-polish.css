@@ -523,10 +523,12 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
 .wuhan strong { border-bottom:1px solid currentColor; padding-bottom:4px }
 .wuhan .turn { margin:0; top:auto; bottom:24px; right:24px }
 .wuhan .print { grid-area:1/2; aspect-ratio:1.48; gap:2.7%; align-self:stretch; width:100% }
-.wuhan .print img { width:25%; border-radius:9% / 4%; box-shadow:0 16px 30px #041d1e55 }
-.wuhan .print img:nth-child(2) { width:27%; margin-bottom:4% }
-.wuhan .print img:first-child { margin-top:9% }
-.wuhan .print img:last-child { margin-top:4% }
+.wuhan-shots figure { width:25%; margin:0; flex:none; min-width:0 }
+.wuhan-shots figure img { display:block; width:100%; border-radius:9% / 4%; box-shadow:0 16px 30px #041d1e55 }
+.wuhan-shots figcaption { margin-top:.55rem; color:#e5eddf; text-align:center; font-size:clamp(.72rem,1.15vw,.95rem); line-height:1.25; text-wrap:balance }
+.home-page .wuhan-shots { aspect-ratio:1.4 }
+.home-page .wuhan-shots figure:first-child { width:27%; translate:0 -3% }
+.home-page .wuhan-shots figure:last-child { translate:0 3% }
 .lexflow .print { background:#dcd4bf }
 .lexflow .print img { width:28%; border-radius:5%; rotate:-12deg }
 .lexflow .print img:nth-child(2) { width:26%; margin-inline:-4%; z-index:1; rotate:0deg; border-radius:9% / 4% }
@@ -535,7 +537,7 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
 .navigate360 .print img { width:82%; border-radius:4px }
 @media (prefers-reduced-motion:no-preference) {
   .plate img { transition:translate .32s ease }
-  .plate:is(:hover,:focus-visible) img:nth-child(2),.navigate360:is(:hover,:focus-visible) img { translate:0 -6px }
+  .plate:is(:hover,:focus-visible) .print > img:nth-child(2), .wuhan:is(:hover,:focus-visible) .wuhan-shots figure:first-child img, .navigate360:is(:hover,:focus-visible) img { translate:0 -6px }
 }
 @media (max-width:900px) {
   .plate.wuhan { grid-template-columns:1fr }
@@ -573,13 +575,14 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
   .wm-editorial #project { font-size:clamp(2.7rem,12vw,4.8rem) }
 }
 
-/* On Work, read the three screens in task order from left to right. */
+/* Work uses the same DOM and visual order as Home. */
 .work-page .plate.wuhan { background:#dce6e0; color:#152f25 }
 .work-page .wuhan :is(.byline,small) { color:#355744 }
 .work-page .wuhan small { display:block; margin-top:12px }
 .work-page .wuhan .turn { display:none }
-.work-page .wuhan .print img:first-child { order:1 }
-.work-page .wuhan .print img { margin:0; width:26%; box-shadow:0 12px 22px #1b3b3526 }
+.work-page .wuhan-shots figure { width:26% }
+.work-page .wuhan-shots figure img { box-shadow:0 12px 22px #1b3b3526 }
+.work-page .wuhan-shots figcaption { color:#234734 }
 .work-page .wuhan .caption { padding-bottom:32px }
 .home-page .wuhan .turn { right:15px; bottom:16px }
 .plate:focus-visible { outline:3px solid #26583d; outline-offset:5px }
