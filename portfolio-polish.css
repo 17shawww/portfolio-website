@@ -798,3 +798,33 @@ main a.case-origin:is(:hover,:focus-visible) { text-decoration-thickness:2px }
 main p:has(> .case-origin) {
   display:flex; flex-wrap:wrap; align-items:center; gap:0 1rem;
 }
+
+/* Native controls keep both full-size links available without JavaScript. */
+.proof-switch { display:none }
+@supports selector(:has(input:checked)) {
+  .proof-switch {
+    display:flex; flex-wrap:wrap; max-width:28rem; margin:clamp(20px,3vw,38px) auto 0;
+    border:1px solid #8c9f93; padding:4px; gap:4px; border-radius:8px;
+  }
+  .proof-switch label { position:relative; flex:1 0 auto; cursor:pointer }
+  .proof-switch input { position:absolute; inset:0; opacity:0; width:100%; height:100%; margin:0; cursor:pointer }
+  .proof-switch span {
+    display:flex; justify-content:center; align-items:center; min-height:44px;
+    padding:4px 8px; border-radius:5px; color:#193e30; font:600 .9rem/1.25 Arial,sans-serif;
+  }
+  .proof-switch label:hover span { background:#e3ebe1 }
+  .proof-switch input:checked + span { background:#184431; color:white }
+  .proof-switch input:focus-visible + span { outline:2px solid currentColor; outline-offset:-5px }
+  .wm-editorial .proof-switch + .case-comparison { margin-top:20px }
+  .wm-editorial .proof-switch:not(:has([value=both]:checked)) + .case-comparison {
+    grid-template-columns:minmax(0,1fr); max-width:430px;
+  }
+  .wm-editorial .proof-switch:not(:has([value=both]:checked)) + .case-comparison figure {
+    grid-column:1; grid-row:1/3;
+  }
+  .proof-switch:has([value=original]:checked) + .case-comparison .delivered,
+  .proof-switch:has([value=draft]:checked) + .case-comparison .original { visibility:hidden }
+  @media (forced-colors:active) {
+    .proof-switch input:checked + span { border:2px solid Highlight; text-decoration:underline }
+  }
+}

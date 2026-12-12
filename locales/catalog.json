@@ -6521,5 +6521,11 @@
   "703ef6ccba62": {"en": "Consultation screens", "zh": "咨询界面", "keep": false},
   "b76275e795ca": {"en": "Evidence cards", "zh": "实体证据卡", "keep": false},
   "1f6ea26ee8d5": {"en": "Booking research", "zh": "预约研究", "keep": false},
-  "78ae1614330e": {"en": "Prototype test results", "zh": "原型测试结果", "keep": false}
+  "78ae1614330e": {"en": "Prototype test results", "zh": "原型测试结果", "keep": false},
+  "0ca2b7e0c3f5": {"en": "Compare Workbench layouts", "zh": "对照工作台布局", "keep": false},
+  "b6c1d862f9f7": {"en": "Both", "zh": "并排对照", "keep": false},
+  "add6f13f0eef": {"en": "r6 design", "zh": "r6 设计稿", "keep": false},
+  "3538583e978e": {"en": "Six shortcuts share the same grid.", "zh": "六个业务入口平铺在同一网格中。", "keep": false},
+  "57040594547a": {"en": "Task counts sit above the shortcuts.", "zh": "展开后，任务数量显示在常用业务上方。", "keep": false},
+  "5ad4c8f53804": {"en": "Original UI", "zh": "原方案", "keep": false}
 }

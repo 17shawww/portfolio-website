@@ -139,15 +139,20 @@
           <div><p class="folio">Workbench</p><h3 id="workbench-heading">Task overview above business shortcuts</h3></div>
           <p>r6 gives the task overview a place above frequent business shortcuts and puts the full catalog behind its own link.</p>
         </header>
+        <div class="proof-switch" role="group" aria-label="Compare Workbench layouts">
+          <label><input type="radio" name="workbench-view" value="both" checked><span>Both</span></label>
+          <label><input type="radio" name="workbench-view" value="original" aria-describedby="wb-original"><span>Original UI</span></label>
+          <label><input type="radio" name="workbench-view" value="draft" aria-describedby="wb-draft"><span>r6 design</span></label>
+        </div>
         <div class="case-comparison" role="group" aria-label="Original and r6 Workbench" data-gallery aria-labelledby="workbench-heading">
           <figure class="original">
-            <figcaption><strong>Original Workbench</strong><span>The business shortcuts have similar visual weight.</span></figcaption>
+            <figcaption><strong>Original Workbench</strong><span id="wb-original">Six shortcuts share the same grid.</span></figcaption>
             <a data-enlarge href="assets/wmmp/original-workbench.jpg" aria-label="Open full original Workbench screenshot">
               <img src="assets/wmmp/inline/original-workbench.webp" width="1200" height="2608" alt="Original Workbench showing business shortcuts with similar visual weight" loading="lazy">
             </a>
           </figure>
           <figure class="delivered">
-            <figcaption><strong>r6 Workbench · Overview expanded</strong><span>The task overview and business shortcuts occupy distinct areas.</span></figcaption>
+            <figcaption><strong>r6 Workbench · Overview expanded</strong><span id="wb-draft">Task counts sit above the shortcuts.</span></figcaption>
             <a data-enlarge href="assets/wmmp/r6-workbench-task-overview.png" aria-label="Open full r6 Workbench screenshot">
               <img src="assets/wmmp/inline/r6-workbench-task-overview.webp" width="780" height="1688" alt="Expanded r6 task overview showing pending tasks above business shortcuts" loading="lazy">
             </a>
