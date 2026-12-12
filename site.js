@@ -14,6 +14,19 @@ menuButton.addEventListener('click', () => setMenuOpen(menuButton.getAttribute('
 if (location.hash) {
   const root = document.documentElement;
   root.style.scrollBehavior = 'auto';
+  // Keep the case identity visible when the first thing a reader sees is a detail.
+  const chapter = document.getElementById(location.hash.slice(1));
+  const label = chapter?.matches('main section, main article')
+    && chapter.querySelector('.narrative-head > .folio, .exhibit-intro > .folio, .section-head > .label, .nv-heading > .nv-kicker');
+  const title = document.querySelector('main h1')?.textContent.trim();
+  if (label && title) {
+    const overview = document.createElement('a');
+    overview.className = 'case-origin';
+    overview.href = '#main';
+    overview.textContent = title + ' ↑';
+    overview.setAttribute('aria-label', root.lang.startsWith('zh') ? title + '项目概览' : title + ' overview');
+    label.prepend(overview);
+  }
   addEventListener('pageshow', () => requestAnimationFrame(() => {
     root.style.removeProperty('scroll-behavior');
     if (performance.getEntriesByType('navigation')[0]?.type !== 'navigate') return;

@@ -787,3 +787,14 @@ footer a[href="#top"],
   #case-guide a span { transition:translate .16s ease-out }
   #case-guide a:is(:hover,:focus-visible,:active) span { translate:2px -2px }
 }
+
+/* A small running title for readers arriving partway through a case. */
+main a.case-origin {
+  display:inline-flex; align-items:center; min-height:40px;
+  color:inherit; font:600 .88rem/1.25 Arial,sans-serif; letter-spacing:normal;
+  text-transform:none; text-decoration:underline; text-underline-offset:4px;
+}
+main a.case-origin:is(:hover,:focus-visible) { text-decoration-thickness:2px }
+main p:has(> .case-origin) {
+  display:flex; flex-wrap:wrap; align-items:center; gap:0 1rem;
+}
