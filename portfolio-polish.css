@@ -520,8 +520,8 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
 }
 .wuhan .caption { grid-area:1/1; padding:36px 0 36px 11% }
 .wuhan .caption :is(h2,h3) { font-size:clamp(2.35rem,4.6vw,4.35rem); line-height:1; margin:22px 0; text-wrap:normal }
-.wuhan .byline,.wuhan small { color:#cae4bf }
-.wuhan :is(strong,small) { display:inline-block; margin-top:26px; font-size:.94rem }
+.wuhan .byline { color:#cae4bf }
+.wuhan strong { display:inline-block; margin-top:26px; font-size:.94rem }
 .wuhan strong { border-bottom:1px solid currentColor; padding-bottom:4px }
 .wuhan .turn { margin:0; top:auto; bottom:24px; right:24px }
 .wuhan .print { grid-area:1/2; aspect-ratio:1.48; gap:2.7%; align-self:stretch; width:100% }
@@ -546,7 +546,7 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
   .wuhan .print { grid-area:1/1; width:min(100%,610px); justify-self:center }
   .wuhan .caption { grid-area:2/1; padding:0 6% 32px }
   .wuhan .caption :is(h2,h3) { margin:10px 0; font-size:clamp(2rem,6.5vw,3.4rem) }
-  .wuhan :is(strong,small) { margin-top:16px }
+  .wuhan strong { margin-top:16px }
   .work-mast { flex-direction:column }
 }
 @media (max-width:680px) {
@@ -579,8 +579,7 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
 
 /* Work uses the same DOM and visual order as Home. */
 .work-page .plate.wuhan { background:#dce6e0; color:#152f25 }
-.work-page .wuhan :is(.byline,small) { color:#355744 }
-.work-page .wuhan small { display:block; margin-top:12px }
+.work-page .wuhan .byline { color:#355744 }
 .work-page .wuhan .turn { display:none }
 .work-page .wuhan-shots figure { width:26% }
 .work-page .wuhan-shots figure img { box-shadow:0 12px 22px #1b3b3526 }
