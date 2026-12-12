@@ -6546,5 +6546,13 @@
   "1bd2a018ba40": {"en": "Sketch options", "zh": "画出不同方案", "keep": false},
   "d23097f37ed8": {"en": "Explore several directions before committing to one.", "zh": "先画出几种方向，再选出值得深化的方案。", "keep": false},
   "69052d634d0e": {"en": "Test the flow", "zh": "检验操作流程", "keep": false},
-  "ef4074af61c5": {"en": "Use a working prototype to check navigation and form rules.", "zh": "用可运行的原型检查页面跳转和表单规则。", "keep": false}
+  "ef4074af61c5": {"en": "Use a working prototype to check navigation and form rules.", "zh": "用可运行的原型检查页面跳转和表单规则。", "keep": false},
+  "92452b095995": {"en": "Rutgers course · Team project", "zh": "罗格斯大学课程 · 团队项目", "keep": false},
+  "f881bbcd414a": {"en": "I led the design of the appointment confirmation screen.", "zh": "我负责预约确认页的设计。", "keep": false},
+  "246516ea3fe0": {"en": "Summer 2026 · UX/UI internship", "zh": "2026 年夏季 · UX/UI 实习", "keep": false},
+  "d913c0d4d98e": {"en": "I mapped the app and prototyped a task panel for the Workbench.", "zh": "我梳理了应用的页面结构，并为工作台制作了任务面板原型。", "keep": false},
+  "e8ab24851a2d": {"en": "Independent concept", "zh": "个人概念项目", "keep": false},
+  "1c7556249285": {"en": "I designed a consultation prototype and physical cards for mock trials.", "zh": "我设计了咨询原型和模拟法庭使用的实体卡牌。", "keep": false},
+  "bd208fed30e2": {"en": "From industrial design to digital products.", "zh": "从工业设计到数字产品。", "keep": false},
+  "5055c5d5738c": {"en": "I studied industrial design at Fuzhou University. At Rutgers University, I’m pursuing a Master of Business & Science in User Experience Design.", "zh": "我在福州大学学习工业设计，目前在罗格斯大学攻读用户体验设计方向的商业与科学硕士学位。", "keep": false}
 }
