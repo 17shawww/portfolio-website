@@ -828,3 +828,28 @@ main p:has(> .case-origin) {
     .proof-switch input:checked + span { border:2px solid Highlight; text-decoration:underline }
   }
 }
+
+.card-reading { margin:0 auto 24px; max-width:840px; color:#f7f5e9 }
+.card-reading summary {
+  width:fit-content; max-width:100%; margin:auto; padding:12px 18px;
+  border:1px solid #94ab98; border-radius:6px; cursor:pointer;
+  font:600 .95rem/1.4 Arial,sans-serif;
+}
+.card-reading summary:hover,.card-reading[open] summary { background:#314c3d }
+.card-reading summary:focus-visible { outline:3px solid #fff; outline-offset:4px }
+.card-reading > div,.card-exhibit:has(.card-reading[open]) .card-spread {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,3vw,44px);
+  max-width:840px; margin:20px auto 0;
+}
+.card-reading > div p {
+  padding-top:12px; margin:0; color:inherit; font:400 1rem/1.5 Arial,sans-serif;
+  border-top:2px solid #ffab70;
+}
+.card-reading > div p + p { border-color:#a7cee1 }
+.card-reading strong { display:block; margin-bottom:6px; color:#ffba82 }
+.card-reading p + p strong { color:#b6daec }
+@media(max-width:680px) {
+  .card-exhibit:has(.card-reading[open]) .card-spread .figure { justify-content:start }
+  .card-exhibit:has(.card-reading[open]) .card-spread .figure strong { font-size:1.05rem }
+  .card-reading > div p { font-size:.92rem }
+}
