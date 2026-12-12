@@ -623,3 +623,8 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
   .nv-findings article { grid-template-columns:1fr; gap:.5rem }
   .nv-sample { max-width:100% }
 }
+
+@media (max-width: 720px) {
+  .wm-editorial .case-hero .hero-copy { padding-block: 20px 8px }
+  .wm-editorial .case-hero #project { margin-block: 12px }
+}
