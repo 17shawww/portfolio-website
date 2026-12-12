@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
 from localize_site import PAGES, ORIGIN
+from check_chakra import check_review
 ROOT=Path(__file__).resolve().parents[1]/'dist'
 class Page(HTMLParser):
     def __init__(self,text):
@@ -33,8 +34,15 @@ for target in ('/work.html', '/about.html', '/zh/work.html', '/assets/about/yixi
 if any(not ref.startswith('/') or ref.startswith('//') for ref in pages['404.html'].refs):
     raise ValueError('404 links must work from arbitrary nested paths')
 errors=[];checked=0
-# The archived Module 10 home page linked directly to work.html#lexflow.
-for prefix in ('', 'zh/'):
+for prefix, lang in (('', 'en'), ('zh/', 'zh')):
+    case = prefix + 'chakra.html'
+    if case not in pages:
+        errors.append(f'{case}: missing review page')
+    else:
+        problems = check_review((ROOT / case).read_text(), lang)
+        errors.extend(f'{case}: {error}' for error in problems)
+
+    # The archived Module 10 home page linked directly to work.html#lexflow.
     work = pages[prefix + 'work.html']
     legacy = [link for link in work.named_links if link[0] == 'lexflow']
     if 'lexflow' in work.ids or legacy != [('lexflow', 'lexflow-overview', '/' + prefix + 'lexflow.html')]:

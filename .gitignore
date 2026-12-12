@@ -16,6 +16,7 @@
 /scripts/*
 !/scripts/build_site.py
 !/scripts/check_site.py
+!/scripts/check_chakra.py
 !/assets/
 /assets/*
 !/assets/portfolio/
