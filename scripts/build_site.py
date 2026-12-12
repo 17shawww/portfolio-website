@@ -13,7 +13,7 @@ case_images = ["workbench.png", "messages.png", "statistics.png", "management.pn
                "message-list.png", "message-detail.png", "validation-error.png", "discard-confirm.png", "process-record.png", "hazard-form.png", "notification-settings.png", "statistics-detail.png", "exploration-02.png", "exploration-03.png", "exploration-05.png", "exploration-06.png", "component-status-badge.png", "component-button.png", "component-text-field.png", "component-toggle.png", "prototype-workbench-2026-08-11.png"]
 case_demo = ["index.html", "assets/index-ipdpVm6X.js", "assets/index-DQ4IFDZL.css",
              "assets/login-industrial-C9ytOitd.png", "assets/workbench-harbor-Bp7slw5B.png"]
-assets = ["robots.txt", "sitemap.xml", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "assets/portfolio/yp-monogram.png", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js"]
+assets = ["404.html", "robots.txt", "sitemap.xml", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "assets/portfolio/yp-monogram.png", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js"]
 share_images = ("home", "work", "wuhan", "lexflow", "navigate360")
 assets += [f"assets/portfolio/share/{name}-01.jpg" for name in share_images]
 assets += ["localization.css", "i18n.js", "coming-soon.js"]

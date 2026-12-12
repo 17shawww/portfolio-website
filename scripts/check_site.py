@@ -20,7 +20,16 @@ pages={p.relative_to(ROOT).as_posix():Page(p.read_text()) for p in ROOT.rglob('*
 demo_entry = 'assets/wmmp/demo/index.html'
 if demo_entry in pages and '<meta name="robots" content="noindex, nofollow"' not in (ROOT/demo_entry).read_text():
     raise ValueError('The r6 demo must stay out of search indexing')
-site_pages = {name: page for name, page in pages.items() if name != demo_entry}
+site_pages = {name: page for name, page in pages.items() if name not in (demo_entry, '404.html')}
+# The standalone error document is checked for links but is never a sitemap entry.
+recovery = (ROOT/'404.html').read_text()
+if '<meta name="robots" content="noindex, follow">' not in recovery or '<script' in recovery:
+    raise ValueError('Keep recovery noindex and script-free')
+for target in ('/work.html', '/about.html', '/zh/work.html', '/assets/about/yixiao-peng-resume.pdf'):
+    if target not in pages['404.html'].refs:
+        raise ValueError(f'Missing recovery link: {target}')
+if any(not ref.startswith('/') or ref.startswith('//') for ref in pages['404.html'].refs):
+    raise ValueError('404 links must work from arbitrary nested paths')
 errors=[];checked=0
 for name,page in pages.items():
     if name != demo_entry and page.h1!=1:errors.append(f'{name}: expected one h1')
@@ -40,7 +49,7 @@ for name,page in pages.items():
         if url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
             errors.append(f'{name}: missing fragment {ref}')
         checked+=1
-expected={'robots.txt','sitemap.xml','styles.css','site.js',
+expected={'404.html','robots.txt','sitemap.xml','styles.css','site.js',
           'wmmp-case.css','wmmp-case.js','assets/portfolio/yp-monogram.png','signature-motion.css','signature-motion.js','project-transitions.css','project-transitions.js','immersive-case.css','immersive-case.js'}
 share_pages = {
     "index.html": "home", "work.html": "work", "wuhan-marine-machinery.html": "wuhan",
