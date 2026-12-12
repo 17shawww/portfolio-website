@@ -652,3 +652,90 @@ footer a[href="#top"],
   margin-block: -7px -13px;
   font-size: .8125rem;
 }
+
+/* Home: a numbered series of three studies. Keep the Work index independent. */
+.home-page .home-section-heading::before {
+  content:"";
+  height:1px;
+  flex:1;
+  background:#bdcbbf;
+}
+.home-page .home-section-heading h2 { order:-1 }
+.home-page #selected-work { font-size:clamp(1.38rem,2.65vw,2.25rem) }
+.home-page .plate .byline { display:flex; align-items:center; gap:.8rem }
+.home-page .folio-number {
+  display:inline-flex;
+  flex:none;
+  white-space:nowrap;
+  align-items:center;
+  gap:.7rem;
+  font:italic 1.6rem/1 Georgia,serif;
+  letter-spacing:-.05em;
+}
+.home-page .folio-number::after { content:""; width:1.6rem; height:1px; background:currentColor }
+.home-page .wuhan {
+  background:
+    radial-gradient(ellipse at 77% 16%,#476e5f 0%,transparent 57%),
+    linear-gradient(120deg,#102c23,#183e34);
+}
+.home-page .wuhan-shots {
+  position:relative;
+
+}
+.home-page .wuhan-shots::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:repeating-radial-gradient(ellipse at 52% 51%,transparent 0 32px,#e5f8e119 33px,transparent 34px 59px);
+  mask-image:radial-gradient(ellipse at center,#000 50%,transparent 75%);
+}
+.home-page .wuhan-shots figure { position:relative }
+.home-page .wuhan-shots figure:nth-child(2) { width:27%; z-index:1 }
+.home-page .wuhan-shots figure:first-child { width:24%; translate:0 -5% }
+.home-page .wuhan-shots figure:last-child { width:24%; translate:0 5% }
+.home-page .lexflow .print { background:radial-gradient(ellipse at 32% 24%,#fff2d7,#d4bda0); }
+.home-page .lexflow .print img:first-child { rotate:-15deg }
+.home-page .lexflow .print img:nth-child(2) { margin-inline:-6%; transform:translateY(-2%) }
+.home-page .lexflow .print img:last-child { rotate:15deg }
+.home-page .navigate360 .print {
+  position:relative;
+  background:linear-gradient(132deg,#cedee0,#eef0e4);
+}
+.home-page .navigate360 .print img:first-child { width:74%; margin-right:9%; transform:translateY(-3%) }
+.home-page .navigate360 .mobile-study {
+  position:absolute;
+  width:20%;
+  right:6%;
+  bottom:7%;
+  border-radius:8% / 4%;
+  box-shadow:0 10px 26px #152f2544;
+}
+@media (min-width:901px) {
+  .home-page .editorial-home #home-title { font-size:clamp(4rem,7.75vw,7.4rem) }
+  .home-page .editorial-home .hero-role { margin-inline-start:.1em }
+  .home-page .wuhan .folio-number { font-size:clamp(2.2rem,3.6vw,3.5rem) }
+  .home-page .editorial-ink-figure { height:73%; bottom:18% }
+  .home-page .editorial-ink-greet { right:14% }
+  .home-page .wuhan .caption { padding-block:20px }
+  .home-page .wuhan .caption h3 { margin-block:15px }
+  .home-page .wuhan strong { margin-top:18px }
+}
+@media (max-width:680px) {
+  .home-page .home-section-heading { column-gap:.7rem }
+  .home-page .folio-number { font-size:1.22rem; gap:.35rem }
+  .home-page .folio-number::after { width:.7rem }
+  .home-page .plate .byline { gap:.45rem }
+  .home-page .wuhan .folio-number { font-size:1.1rem }
+}
+
+@media (max-width:365px) {
+  .home-page #main .plate .byline { letter-spacing:.045em }
+  .home-page .folio-number::after { display:none }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .home-page .plate .print img { transition:translate .3s ease, rotate .3s ease }
+  .home-page .plate:is(:hover,:focus-visible,[data-pressed]) .mobile-study { translate:-6% -5% }
+  .home-page .lexflow:is(:hover,:focus-visible,[data-pressed]) .print img:first-child { rotate:-20deg }
+  .home-page .lexflow:is(:hover,:focus-visible,[data-pressed]) .print img:last-child { rotate:20deg }
+  .home-page .wuhan:is(:hover,:focus-visible,[data-pressed]) .wuhan-shots figure:nth-child(2) img { translate:0 -3% }
+}
