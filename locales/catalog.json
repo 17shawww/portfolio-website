@@ -6495,5 +6495,7 @@
   "59122b30383e": {"en": "Submitted prototype", "zh": "已交付原型", "keep": false},
   "8b2393f8e158": {"en": "I mapped the existing app and prototyped a clearer path from the workbench to a pending task.", "zh": "我梳理了现有 App 的页面与导航，并用原型重新设计了从工作台到待办详情的流程。", "keep": false},
   "cf5cff3a1054": {"en": "Pending task", "zh": "待办任务", "keep": false},
-  "f5fae5508a36": {"en": "See the confirmation design", "zh": "查看确认页设计", "keep": false}
+  "f5fae5508a36": {"en": "See the confirmation design", "zh": "查看确认页设计", "keep": false},
+  "d77b30f35e2b": {"en": "System map", "zh": "系统结构图", "keep": false},
+  "e38a79240548": {"en": "Redesign", "zh": "核心改版", "keep": false}
 }
