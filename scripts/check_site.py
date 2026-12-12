@@ -92,7 +92,7 @@ expected.update('assets/about/'+name for name in (
     'climb.webp', 'detail.webp', 'guitar.webp', 'sim.webp', 'snow.webp', 'cat.webp', 'steam-cs2.webp', 'steam-apex.webp', 'steam-wukong.webp', 'steam-elden-ring.webp',
 ))
 expected.update(name for page in PAGES for name in (page, 'zh/'+page))
-expected.update({'chakra.css','chakra.js','assets/portfolio/chakra.svg', 'assets/portfolio/rosa-station.svg'})
+expected.update({'chakra.css','chakra.js','assets/portfolio/rosa-station.svg'})
 expected.update({'navigate360.css', 'navigate360.js', 'portfolio-polish.css'})
 expected.update('assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard'))
 expected.update({'lexflow.css','lexflow-case.css','lexflow-editorial.css','lexflow-case.js'})

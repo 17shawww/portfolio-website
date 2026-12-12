@@ -6574,8 +6574,6 @@
   "a4c5c02b0c3b": {"en": "The prototype shows task counts above the shortcuts. All Businesses still opens the full list.", "zh": "原型在常用入口上方显示任务数量，点击「全部业务」仍能查看完整列表。", "keep": false},
   "614af4d02d74": {"en": "Prototype · Mock data", "zh": "原型 · 模拟数据", "keep": false},
   "2d25cea40541": {"en": "Rutgers MBS Externship Exchange · Fall 2026", "zh": "罗格斯大学 MBS 校企合作项目 · 2026 年秋", "keep": false},
-  "b4c4f849f9d7": {"en": "Concept illustration of an optional controller with a highlighted pause key", "zh": "可选控制器概念图，高亮显示暂停键", "keep": false},
-  "7b76f7f3ec87": {"en": "I designed a framework for reviewing AI actions across input methods and built a 3D workstation to demonstrate it.", "zh": "我设计了一套跨输入方式审核 AI 操作的交互框架，并用 3D 工作站原型演示它。", "keep": false},
   "81d618bb3e8e": {"en": "Interaction rules", "zh": "交互规则", "keep": false},
   "a6db007b6f13": {"en": "Review a draft", "zh": "审核草稿", "keep": false},
   "72e11fadaff7": {"en": "What to test", "zh": "待验证的问题", "keep": false},
@@ -6643,7 +6641,6 @@
   "ee49b1d15c5e": {"en": "I paired each claim with its source and asked reviewers to confirm the recipient and version.", "zh": "把草稿和依据放在一起，再请审核者核对收件人和版本。", "keep": false},
   "c4dde999ee13": {"en": "Review v2 for Sam", "zh": "审核给 Sam 的 v2", "keep": false},
   "8eb1db47e59a": {"en": "Hold with controller", "zh": "用控制器暂停", "keep": false},
-  "c985f48aa007": {"en": "I designed a review framework for AI actions. My 3D demo shows how to pause a reply, change inputs and keep the same draft.", "zh": "我设计了一套审核 AI 操作的交互框架。我的 3D 演示展示了暂停回复、切换输入方式并保留同一份草稿的过程。", "keep": false},
   "2cb864591de4": {"en": "Check an AI reply", "zh": "核对 AI 回复", "keep": false},
   "2731ed561068": {"en": "The research I reviewed didn’t establish a benefit for custom hardware. I kept Hold and Resume on screen.", "zh": "我查阅的资料不足以说明专用硬件有优势，因此保留了屏幕上的暂停和继续操作。", "keep": false},
   "30380575e784": {"en": "Review example", "zh": "审核示例", "keep": false},
@@ -6671,5 +6668,14 @@
   "7058c70cc77c": {"en": "Send confirmed", "zh": "已确认发送", "keep": false},
   "068d8a68a04c": {"en": "The simulated service reports that v2 was sent. Looking up request 08 avoided sending a second copy.", "zh": "模拟服务确认 v2 已发出。查询原请求 08，避免了重复发送。", "keep": false},
   "aa3bc4e266f6": {"en": "Restart example", "zh": "重新体验", "keep": false},
-  "3b5252f48d8e": {"en": "Reply delivery", "zh": "回复送达", "keep": false}
+  "3b5252f48d8e": {"en": "Reply delivery", "zh": "回复送达", "keep": false},
+  "2a2b0bc5a33e": {"en": "Illustrative AI reply on hold. The draft promises Friday, but the order has no date.", "zh": "AI 回复审核示意图。草稿承诺周五送达，订单却没有日期，因此暂缓发送。", "keep": false},
+  "bcf1f3da65ef": {"en": "AI draft · v1", "zh": "AI 草稿 · v1", "keep": false},
+  "ebe7db36e495": {"en": "On hold", "zh": "暂缓发送", "keep": false},
+  "9511590ee6e9": {"en": "“Your replacement will arrive", "zh": "“您的替换商品将于", "keep": false},
+  "5c97ebe88198": {"en": "No delivery date", "zh": "送达日期未定", "keep": false},
+  "d3de74e9bd1d": {"en": "I designed a framework for reviewing AI actions and built a 3D demo where a person decides what gets sent.", "zh": "我设计了一套审核 AI 操作的交互框架，并用 3D 原型演示如何由人决定发送内容。", "keep": false},
+  "2bfc016b192f": {"en": "I designed a framework for reviewing AI actions. In my 3D demo, reviewers can pause a reply and resume the same draft with a different input.", "zh": "我设计了一套审核 AI 操作的交互框架。在我的 3D 演示中，审核者可以暂停回复，换一种输入方式继续审核同一份草稿。", "keep": false},
+  "4800d5445a63": {"en": "Read case study", "zh": "阅读案例", "keep": false},
+  "211cee5882cb": {"en": "Friday.”", "zh": "周五送达。”", "keep": false}
 }
