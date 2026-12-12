@@ -4009,7 +4009,7 @@
     "zh": "从工业设计出发，我在罗格斯大学继续探索人与数字产品的关系。",
     "keep": false
   },
-  "b926ea471a6b": {
+  "e18f37efef7f": {
     "en": "View my résumé (PDF)",
     "zh": "查看英文简历（PDF）",
     "keep": false
@@ -6488,5 +6488,9 @@
     "en": "Confident the appointment was booked",
     "zh": "有信心预约已完成",
     "keep": false
-  }
+  },
+  "bed5c480198a": {"en": "From the workbench to a pending task, with the deadline and next action in view.", "zh": "从工作台进入待办详情，查看截止时间和下一步操作。", "keep": false},
+  "2f9161a2eeec": {"en": "A guided legal consultation and a deck of evidence cards for mock trials.", "zh": "用原型引导法律咨询，用实体证据卡练习模拟庭审。", "keep": false},
+  "8d52f4a24477": {"en": "Helping Rutgers students check when and where to meet their advisor.", "zh": "让罗格斯大学的学生在预约后看清会面时间和地点。", "keep": false},
+  "59122b30383e": {"en": "Submitted prototype", "zh": "已交付原型", "keep": false}
 }
