@@ -572,3 +572,24 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
   .wuhan .turn { right:16px; bottom:28px }
   .wm-editorial #project { font-size:clamp(2.7rem,12vw,4.8rem) }
 }
+
+/* On Work, read the three screens in task order from left to right. */
+.work-page .plate.wuhan { background:#dce6e0; color:#152f25 }
+.work-page .wuhan :is(.byline,small) { color:#355744 }
+.work-page .wuhan small { display:block; margin-top:12px }
+.work-page .wuhan .turn { display:none }
+.work-page .wuhan .print img:first-child { order:1 }
+.work-page .wuhan .print img { margin:0; width:26%; box-shadow:0 12px 22px #1b3b3526 }
+.work-page .wuhan .caption { padding-bottom:32px }
+.home-page .wuhan .turn { right:15px; bottom:16px }
+.plate:focus-visible { outline:3px solid #26583d; outline-offset:5px }
+@media (min-width:901px) {
+  .work-page .plate.wuhan { grid-template-columns:61% 39% }
+  .work-page .wuhan .print { grid-area:1/1; gap:4% }
+  .work-page .wuhan .caption { grid-area:1/2; padding:32px 10% 32px 0 }
+  .work-page .wuhan h2 { font-size:clamp(2.25rem,4.3vw,4.2rem) }
+}
+@media (max-width:680px) {
+  .home-page .wuhan .turn { bottom:30px; right:18px }
+  .v2 #main .hero h1 { font-size:clamp(3.15rem,15vw,5rem) }
+}
