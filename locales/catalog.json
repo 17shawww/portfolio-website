@@ -6797,5 +6797,11 @@
   "0b07c006377a": {"en": "Make the outcome verifiable", "zh": "结果可核查", "keep": false},
   "52884ca76ee3": {"en": "If the response is unclear, check the original request to see whether the note was added.", "zh": "如果答复不明确，可以查询原请求，核实备注是否已添加。", "keep": false},
   "e5e8d0372a69": {"en": "Original concept map · Full size (new tab)", "zh": "完整概念图 · 查看原图（新标签页）", "keep": false},
-  "56c513065a31": {"en": "Original concept map · Full size", "zh": "完整概念图 · 查看原图", "keep": false}
+  "56c513065a31": {"en": "Original concept map · Full size", "zh": "完整概念图 · 查看原图", "keep": false},
+  "bc0dbd4c4674": {"en": "Best on desktop. Choose “Start guided demo” to begin. No microphone needed.", "zh": "建议使用电脑。选择「Start guided demo」开始，无需麦克风。", "keep": false},
+  "39a4fc5fbc9d": {"en": "V4 · 3D workstation", "zh": "V4 · 3D 工作站", "keep": false},
+  "1de3df70ddf4": {"en": "Steps", "zh": "图文步骤", "keep": false},
+  "1e08fda9c966": {"en": "New tab", "zh": "新标签页", "keep": false},
+  "284604d3b74b": {"en": "Close demo", "zh": "关闭演示", "keep": false},
+  "7d1617269a3c": {"en": "Loading the workstation…", "zh": "正在载入工作站…", "keep": false}
 }
