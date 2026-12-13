@@ -104,3 +104,16 @@
 !/chakra.html
 !/chakra.js
 !/chakra.css
+
+!/assets/chakra/
+/assets/chakra/*
+!/assets/chakra/approach.png
+!/assets/chakra/desk.png
+!/assets/chakra/framework.png
+!/assets/chakra/hold.png
+!/assets/chakra/map.png
+!/assets/chakra/proposal.png
+!/assets/chakra/resume.png
+!/assets/chakra/revision.png
+!/assets/chakra/unknown.png
+!/assets/chakra/verified.png

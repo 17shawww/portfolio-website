@@ -1,5 +1,6 @@
 """Publish portfolio pages and branding from an explicit allowlist."""
 import hashlib
+import struct
 import shutil
 import json
 from localize_site import render, CATALOG, PAGES, route, ORIGIN, ROOT, SOURCE
@@ -16,6 +17,10 @@ case_demo = ["index.html", "assets/index-ipdpVm6X.js", "assets/index-DQ4IFDZL.cs
 assets = ["404.html", "robots.txt", "sitemap.xml", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "assets/portfolio/yp-monogram.png", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js"]
 share_images = ("home", "work", "wuhan", "lexflow", "navigate360")
 assets += [f"assets/portfolio/share/{name}-01.jpg" for name in share_images]
+assets += [f"assets/chakra/{name}.png" for name in (
+    "approach", "desk", "framework", "hold", "map",
+    "proposal", "resume", "revision", "unknown", "verified",
+)]
 assets += ["chakra.css", "chakra.js", "assets/portfolio/rosa-station.svg"]
 assets += ["localization.css", "i18n.js", "coming-soon.js"]
 assets += ["assets/portfolio/yp-monogram-display.webp", "assets/portfolio/yp-favicon.png"]
@@ -75,6 +80,11 @@ for name in assets:
     destination = out / name
     destination.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(source_path(name), destination)
+# Browsers request /favicon.ico when opening original images in a new tab.
+icon = (out / "assets/portfolio/yp-favicon.png").read_bytes()
+width, height = struct.unpack(">II", icon[16:24])
+header = struct.pack("<HHHBBBBHHII", 0, 1, 1, width, height, 0, 0, 1, 32, len(icon), 22)
+(out / "favicon.ico").write_bytes(header + icon)
 print("Portfolio static website ready in", out)
 
 # Generated from the same route definition; historic source sitemap remains preserved.

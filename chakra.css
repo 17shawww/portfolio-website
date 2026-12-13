@@ -142,3 +142,72 @@
 .proof-copy mark {display:inline-block;background:linear-gradient(transparent 64%,#ffcd77 64%);color:inherit}
 .proof-source {border-top:1px solid #b2bfb5;padding-top:3.5cqw}
 .rosa-proof:lang(zh) .proof-copy {letter-spacing:0;line-height:1.42}
+
+/* V4 workstation and evidence */
+.v4-cover img,.rosa figure img {display:block;width:100%;height:auto;border-radius:12px}
+.v4-cover {overflow:hidden;border-radius:12px}
+.rosa .rosa-intro {padding-block:clamp(28px,4.6vw,80px)}
+.rosa figure a {display:block;position:relative;text-decoration:none;color:var(--green)}
+.rosa figure a span {display:flex;align-items:center;gap:.3em;min-height:44px;width:fit-content;font:600 .91rem/1.4 Arial,sans-serif;text-decoration:underline;text-underline-offset:3px}
+.rosa figure a:hover img {outline:2px solid var(--green)}
+.rosa figure a i {font-style:normal}
+.rosa figure figcaption {margin-top:0;max-width:70ch}
+.v4-block {border-top:1px solid var(--line);padding-block:clamp(36px,5vw,88px);scroll-margin-top:80px}
+.v4-grid,.v4-feature {display:grid;gap:clamp(20px,3vw,52px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.v4-feature {grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);align-items:center;margin-block:clamp(26px,4vw,66px)}
+.v4-feature h3 {font:normal clamp(1.6rem,2.7vw,3rem)/1.11 Georgia,serif;letter-spacing:-.03em;margin:0 0 .65em}
+.v4-feature dt {font-weight:650;color:var(--green)}
+.v4-feature dd {margin:.28rem 0 1.2rem;line-height:1.55}
+.v4-block h2 {margin-bottom:.7em;text-wrap:balance}
+.v4-block img[src*="map.png"],.v4-block>figure img {background:white}
+.v4-block>figure img {box-sizing:border-box;padding:clamp(8px,2vw,32px)}
+.v4-reading {margin-top:2.2rem}
+.v4-reading a {display:block;font-weight:600;text-decoration:underline;text-underline-offset:4px;margin-bottom:.45rem}
+@media(min-width:901px) {
+  .rosa .rosa-intro {grid-template-columns:minmax(0,.82fr) minmax(0,1.35fr);gap:4vw}
+  .rosa .rosa-intro h1 {font-size:clamp(3rem,5vw,5.4rem)}
+}
+@media(max-width:900px) {
+  .rosa .rosa-intro,.v4-feature {grid-template-columns:minmax(0,1fr)}
+  .v4-feature dd:last-child {margin-bottom:0}
+}
+@media(max-width:660px) {
+  .v4-grid {grid-template-columns:minmax(0,1fr)}
+  .rosa .rosa-intro {padding-top:20px;gap:18px}
+  .rosa .rosa-intro h2 {font-size:1.42rem}
+  .rosa .rosa-intro nav a {font-size:.91rem}
+  .rosa .rosa-intro nav {gap:4px 10px}
+  .rosa .rosa-intro nav a:first-child {padding-inline:12px}
+}
+#guide h3,#guide summary strong {display:block;margin:0 0 .45em;font:normal clamp(1.35rem,2.1vw,2.1rem)/1.22 Georgia,serif;color:var(--green);letter-spacing:-.02em}
+
+.rosa-intro nav a:last-child {font-size:.93rem}
+@media(max-width:660px) {
+  .rosa .rosa-intro nav a:not(:first-child) {font-size:.88rem;min-height:44px}
+}
+
+.rosa .rosa-intro nav {display:grid;grid-template-columns:auto auto;justify-content:start;gap:6px 16px}
+.rosa .rosa-intro nav a:first-child {grid-column:1/-1;justify-self:start}
+.rosa .rosa-intro nav a {min-width:0;overflow-wrap:anywhere}
+@media(max-width:400px) {
+  .rosa .rosa-intro nav {column-gap:10px}
+}
+
+#guide details {margin-block:clamp(24px,3vw,46px);border-block:1px solid var(--line)}
+#guide details:last-child {margin-bottom:0;border-bottom:none}
+#guide summary {display:block;cursor:pointer;position:relative;padding:20px 0;line-height:1.5}
+#guide summary::-webkit-details-marker {display:none}
+#guide summary span {display:block;max-width:68ch}
+#guide summary b {display:flex;align-items:center;gap:.6em;margin-top:10px;color:var(--green);font-size:.95rem}
+#guide summary b::before {content:"";width:.55em;height:.55em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+#guide details[open] summary b::before {transform:rotate(45deg)}
+#guide summary:hover b {text-decoration:underline;text-underline-offset:.22em}
+#guide details[open] {padding-bottom:24px}
+@media(min-width:1000px){
+  #guide summary {padding-right:32%}
+  #guide summary b {position:absolute;right:0;top:50%;transform:translateY(-50%);max-width:31%;margin:0}
+}
+@media(max-width:295px){
+  .rosa .rosa-intro nav {grid-template-columns:1fr}
+}
+.rosa-page .contact-email .email {overflow-wrap:anywhere}
