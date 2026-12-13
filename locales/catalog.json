@@ -6789,5 +6789,18 @@
   "7d4c1d845c5a": {"en": "Original framework · Full size (new tab)", "zh": "框架原图 · 查看大图（新标签页）", "keep": false},
   "15c6f0632f5f": {"en": "Original framework · Full size", "zh": "框架原图 · 查看大图", "keep": false},
   "ed4bf6134e1b": {"en": "I used the guidance on correcting AI actions to give reviewers a revision step before approval.", "zh": "参考人机交互指南中的纠错建议，我让审核者能在批准前要求 AI 修改提议。", "keep": false},
-  "85ee87fe5965": {"en": "Deliberate pauses can reduce overreliance but feel burdensome. I chose to ask for confirmation at the point of action.", "zh": "研究中，停下来思考能减少过度依赖，也可能让人觉得麻烦。我把确认放在实际执行前。", "keep": false}
+  "85ee87fe5965": {"en": "Deliberate pauses can reduce overreliance but feel burdensome. I chose to ask for confirmation at the point of action.", "zh": "研究中，停下来思考能减少过度依赖，也可能让人觉得麻烦。我把确认放在实际执行前。", "keep": false},
+  "7158c7463401": {"en": "Concept map + gap assessment · Redrawn", "zh": "概念图与差距评估 · 提炼重绘", "keep": false},
+  "4ef27b2be1f5": {"en": "I used a simulated task update to explore three questions. My choices still need user testing.", "zh": "我用一次模拟任务更新探索三个问题。以下设计选择还需要用户验证。", "keep": false},
+  "5d7f89a7d27a": {"en": "What if the controller is hard to use?", "zh": "如果不方便操作控制器呢？", "keep": false},
+  "614fd0d58505": {"en": "Offer another input", "zh": "输入方式可替换", "keep": false},
+  "ef7c0b9ddb3b": {"en": "I kept screen and keyboard controls and proposed voice as an alternative. V4 simulates it with text.", "zh": "我保留了屏幕和键盘操作，并提出语音输入作为备选。V4 用文字模拟语音。", "keep": false},
+  "155d1bd73f1b": {"en": "Where was I before the pause?", "zh": "暂停前审到了哪一步？", "keep": false},
+  "2aa0989ca9b9": {"en": "Keep the review state", "zh": "保留审核状态", "keep": false},
+  "559ab6838d76": {"en": "Switching inputs brings back the same task, version and review stage, so there’s less to remember.", "zh": "切换输入方式后，任务、版本和审核进度都不变，不必靠记忆找回上一步。", "keep": false},
+  "fc708aa52196": {"en": "Did the change go through?", "zh": "修改生效了吗？", "keep": false},
+  "0b07c006377a": {"en": "Make the outcome verifiable", "zh": "结果可核查", "keep": false},
+  "52884ca76ee3": {"en": "If the response is unclear, check the original request to see whether the note was added.", "zh": "如果答复不明确，可以查询原请求，核实备注是否已添加。", "keep": false},
+  "e5e8d0372a69": {"en": "Original concept map · Full size (new tab)", "zh": "完整概念图 · 查看原图（新标签页）", "keep": false},
+  "56c513065a31": {"en": "Original concept map · Full size", "zh": "完整概念图 · 查看原图", "keep": false}
 }
