@@ -54,45 +54,71 @@
   desk.hidden = false;
 })();
 
-// Leave the original link intact when modal dialogs are unavailable.
+// Enhance the poster only when the inline player can run.
 (() => {
-  const dialog = document.getElementById('v4-player');
-  if (!dialog || typeof dialog.showModal !== 'function') return;
-
-  const link = document.getElementById('v4-open');
+  const scene = document.getElementById('v4-player');
+  const viewport = scene.querySelector('.v4-viewport');
+  const tools = scene.querySelector('.v4-tools');
+  const close = scene.querySelector('#v4-close');
+  const loading = viewport.querySelector('[role=status]');
+  const link = scene.querySelector('#v4-open');
   const launcher = document.createElement('button');
   launcher.type = 'button';
   launcher.id = link.id;
-  launcher.textContent = link.firstChild.textContent.trim();
-  launcher.setAttribute('aria-haspopup', 'dialog');
-  launcher.setAttribute('aria-controls', dialog.id);
-  const viewport = dialog.querySelector('.v4-viewport');
-  const loading = viewport.querySelector('[role=status]');
-  const close = dialog.querySelector('button');
-  const steps = dialog.querySelector('a[href="#guide"]');
+  launcher.append(link.querySelector('span'));
+  launcher.querySelector('i').remove();
+  link.replaceWith(launcher);
+  let returnY;
 
   launcher.addEventListener('click', () => {
+    const start = viewport.getBoundingClientRect();
+    returnY = window.scrollY;
+    launcher.hidden = true;
+    tools.hidden = loading.hidden = false;
+    scene.classList.add('is-open');
+    // Align to the actual viewport, without the site's chapter scroll padding.
+    window.scrollTo({top: window.scrollY + scene.getBoundingClientRect().top, behavior: 'instant'});
+    close.focus({preventScroll: true});
+
+    if (viewport.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const end = viewport.getBoundingClientRect();
+      // Animate bounds so the poster keeps its aspect ratio on tall phones.
+      const from = {
+        transform: `translate(${start.left - end.left}px,${start.top - end.top}px)`,
+        width: `${start.width}px`, height: `${start.height}px`
+      };
+      viewport.animate([from, {transform: 'none', width: `${end.width}px`, height: `${end.height}px`}],
+        {duration: 360, easing: 'cubic-bezier(.22,.72,.23,1)'});
+    }
+
     const frame = document.createElement('iframe');
     frame.title = document.getElementById('v4-player-title').textContent;
     frame.referrerPolicy = 'no-referrer';
     // The typed command uses a submit handler in the original workstation.
     frame.sandbox = 'allow-scripts allow-forms';
     frame.allow = "camera 'none'; microphone 'none'; geolocation 'none'";
-    loading.hidden = false;
     frame.addEventListener('load', () => {
-      if (frame.isConnected) loading.hidden = true;
+      if (!frame.isConnected) return;
+      loading.hidden = true;
+      frame.classList.add('ready');
     }, {once: true});
     frame.src = 'https://chakra-workstation-v4-demo.vercel.app/';
-    dialog.showModal();
     viewport.append(frame);
   });
 
-  close.addEventListener('click', () => dialog.close());
-  steps.addEventListener('click', () => dialog.close('steps'));
-  dialog.addEventListener('close', () => {
+  function collapse(restore) {
     viewport.querySelector('iframe')?.remove();
-    if (dialog.returnValue !== 'steps') launcher.focus({preventScroll: true});
-    dialog.returnValue = '';
+    scene.classList.remove('is-open');
+    tools.hidden = loading.hidden = true;
+    launcher.hidden = false;
+    if (restore) {
+      window.scrollTo({top: returnY, behavior: 'instant'});
+      launcher.focus({preventScroll: true});
+    }
+  }
+  close.addEventListener('click', () => collapse(true));
+  tools.querySelector('[href="#guide"]').addEventListener('click', () => collapse(false));
+  scene.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !tools.hidden) collapse(true);
   });
-  link.replaceWith(launcher);
 })();

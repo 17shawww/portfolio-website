@@ -6803,5 +6803,7 @@
   "1de3df70ddf4": {"en": "Steps", "zh": "图文步骤", "keep": false},
   "1e08fda9c966": {"en": "New tab", "zh": "新标签页", "keep": false},
   "284604d3b74b": {"en": "Close demo", "zh": "关闭演示", "keep": false},
-  "7d1617269a3c": {"en": "Loading the workstation…", "zh": "正在载入工作站…", "keep": false}
+  "7d1617269a3c": {"en": "Loading the workstation…", "zh": "正在载入工作站…", "keep": false},
+  "440c275f358a": {"en": "Enter workstation", "zh": "进入工作台", "keep": false},
+  "be6eb1fc3b05": {"en": "Collapse", "zh": "收起", "keep": false}
 }

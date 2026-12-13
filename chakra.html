@@ -6,13 +6,25 @@
     <h2>Should AI mark this task complete?</h2>
     <p>I designed the Adaptive Interaction Framework for ROSA® and built the 3D demo. Try pausing an AI update when the task log contradicts it.</p>
     <nav aria-label="Case sections">
-      <a id="v4-open" href="https://chakra-workstation-v4-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Open 3D demo <span aria-hidden="true">↗</span></a>
       <a href="#guide">Walkthrough <span aria-hidden="true">↓</span></a>
       <a href="#rules">Research notes <span aria-hidden="true">↓</span></a>
     </nav>
     <p class="rosa-note">Best on desktop. Choose “Start guided demo” to begin. No microphone needed.</p>
   </div>
-<figure><a href="assets/chakra/desk.png" target="_blank" rel="noopener noreferrer" aria-label="Workstation · Full size (new tab)"><img src="assets/chakra/desk.png" alt="A shared task on the monitor beside an optional controller." width="1440" height="900" fetchpriority="high"><span>Workstation · Full size <i aria-hidden="true">↗</i></span></a><figcaption>V4 · Simulated workstation and task. I contributed to the team research behind the prototype.</figcaption></figure>
+<figure id="v4-player">
+  <div class="v4-tools" hidden>
+    <h2 id="v4-player-title">V4 · 3D workstation</h2>
+    <a href="#guide">Steps</a>
+    <a href="https://chakra-workstation-v4-demo.vercel.app/" target="_blank" rel="noopener noreferrer">New tab <span aria-hidden="true">↗</span></a>
+    <button type="button" id="v4-close">Collapse <span aria-hidden="true">↑</span></button>
+  </div>
+  <div class="v4-viewport">
+    <img src="assets/chakra/desk.png" alt="A shared task on the monitor beside an optional controller." width="1440" height="900" fetchpriority="high">
+    <a id="v4-open" href="https://chakra-workstation-v4-demo.vercel.app/" target="_blank" rel="noopener noreferrer"><span>Enter workstation <i aria-hidden="true">↗</i></span></a>
+    <p role="status" hidden>Loading the workstation…</p>
+  </div>
+  <a class="v4-original" href="assets/chakra/desk.png" target="_blank" rel="noopener noreferrer" aria-label="Workstation · Full size (new tab)"><span>Workstation · Full size <i aria-hidden="true">↗</i></span></a>
+  <figcaption>V4 · Simulated workstation and task. I contributed to the team research behind the prototype.</figcaption></figure>
 </section>
 
 <section class="v4-block" id="guide" tabindex="-1">
@@ -206,15 +218,5 @@
     <nav><a href="work.html#chakra-overview">Back to Work</a><a href="about.html">About</a></nav></div>
   </section>
 </main>
-<dialog id="v4-player" aria-labelledby="v4-player-title">
-  <div class="v4-tools">
-    <h2 id="v4-player-title">V4 · 3D workstation</h2>
-    <a href="#guide">Steps</a>
-    <a href="https://chakra-workstation-v4-demo.vercel.app/" target="_blank" rel="noopener noreferrer">New tab <span aria-hidden="true">↗</span></a>
-    <button type="button" autofocus>Close demo <span aria-hidden="true">×</span></button>
-  </div>
-  <div class="v4-viewport">
-    <p role="status">Loading the workstation…</p>
-  </div>
-</dialog>
+
 <footer class="footer" id="contact"><div class="wrap"><div class="contact-layout"><div><p class="eyebrow">Contact</p><h2>Let’s talk.</h2><p>For design opportunities, collaborations,<br>or a conversation about my work.</p></div><div class="contact-links"><div class="contact-emails"><!-- portfolio-contact-emails --></div><a class="linkedin" href="https://www.linkedin.com/in/yixiao-peng/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></div></div><div class="footer-meta"><span>© 2026 Yixiao Peng</span><span>UX & Product Designer · New Brunswick, NJ</span><a href="#top">Back to top ↑</a></div></div></footer></body></html>
