@@ -1,3 +1,23 @@
+// Link to the visible summary so each section also works without JavaScript.
+(() => {
+  function reveal(hash) {
+    if (hash !== '#v4-hold' && hash !== '#v4-outcome') return;
+    const summary = document.getElementById(hash.slice(1));
+    summary.parentElement.open = true;
+    summary.focus({preventScroll: true});
+  }
+
+  window.addEventListener('hashchange', () => reveal(location.hash));
+  document.querySelector('.v4-trace').addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (link && link.hash === location.hash && !event.defaultPrevented &&
+        !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+      reveal(link.hash);
+    }
+  });
+  reveal(location.hash);
+})();
+
 // This local simulation never sends a message or uses a microphone.
 (() => {
   const desk = document.querySelector('.rosa-live');
