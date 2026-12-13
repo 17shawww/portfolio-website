@@ -255,3 +255,17 @@
   .nv-page .nv-callouts li[hidden] { display:list-item !important }
   .nv-pin.nv-quiet { opacity:1 }
 }
+
+/* Details from later Figma explorations, linked to the full frames. */
+.nv-next .nv-fragment {max-width:480px;margin-top:.9rem;color:#effbe8;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
+.nv-fragment span {display:block;overflow:hidden;aspect-ratio:3.45;margin-bottom:7px}
+.nv-fragment[href$="/goal.jpg"] span {aspect-ratio:4.15}
+.nv-fragment img {display:block;width:125%;max-width:none;transform:translate(-10%,-34%)}
+.nv-fragment[href$="confirmation-detail.jpg"] img {width:202%;transform:translateY(-75%)}
+.nv-page .nv-fragment:focus-visible {outline-color:#def6b7}
+@media(min-width:781px){
+ .nv-page .nv-next {display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+ .nv-next div {grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:8px;align-content:start;border-bottom:1px solid #739587}
+ .nv-next dd {display:flex;flex-direction:column;justify-content:space-between}
+ .nv-next .nv-fragment {width:100%;min-height:clamp(125px,14vw,170px)}
+}

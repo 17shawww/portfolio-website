@@ -365,8 +365,25 @@ html:has(#v4-player.is-open) {scroll-padding-top:0}
 .rosa-aside summary:hover {text-decoration:underline;text-underline-offset:4px}
 .rosa-aside .v4-agenda {margin-top:0;border-bottom:none}
 .rosa-aside .rosa-split {padding:2rem 0;scroll-margin-top:64px}
-.rosa .pivot {margin-top:2rem}
 @media(max-width:560px){
   .rosa .rosa-intro nav {gap:0 12px}
   .rosa .rosa-intro nav a {gap:4px}
+}
+.rosa-origin {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw}
+.rosa .rosa-origin figure {margin:0}
+.rosa-fork {padding:1.3rem 0;text-align:center;border-top:1px solid var(--line)}
+.rosa .rosa-fork figcaption {margin:0 auto 1rem}
+.rosa-inputs {display:flex;max-width:38rem;margin:auto;color:#214934}
+.rosa-inputs span {width:50%;display:grid;justify-items:center;align-content:start;gap:.4rem;font-weight:600}
+.rosa-fork svg {width:64px;fill:none;stroke:currentColor;stroke-width:1.8}
+.rosa-fork .rosa-join {display:block;width:min(100%,38rem);height:28px;margin:8px auto;color:#608067}
+.rosa-join path {vector-effect:non-scaling-stroke;stroke-width:1.5}
+.rosa-fork strong {font:normal clamp(1.4rem,2.3vw,2.1rem)/1.24 Georgia,serif;text-wrap:balance;color:var(--green)}
+.rosa-fork+.rosa-aside,.rosa-aside+.rosa-aside {margin-top:0}
+.rosa-aside+.rosa-aside {border-top:0}
+@media(max-width:760px){
+ .rosa-origin {display:block}
+ .rosa-origin img {display:none!important}
+ .rosa-origin .v4-original {margin-bottom:1rem}
+ .rosa-inputs {font-size:.94rem}
 }

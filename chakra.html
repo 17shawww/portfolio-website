@@ -32,8 +32,22 @@
 <section class="v4-block" id="rules" tabindex="-1">
   <p class="eyebrow">01 / Research &amp; gaps</p>
   <h2>Did we need a controller?</h2>
-  <p class="v4-lead">For our team, I created the visual agenda, gap assessment, comparison of existing controllers and concept map. We still needed to choose a user group and a task. Before proposing hardware, I looked at existing options and how they were evaluated.</p>
-  <p class="v4-lead pivot">I couldn’t establish where a custom controller would help more than software. I considered both for reviewing AI-drafted email. Either way, I had to check the draft and recipient before sending. That led me to design the review process first.</p>
+  <div class="rosa-origin">
+    <div>
+      <p>I made our team’s visual agenda, gap assessment, controller comparison and concept map. We still needed to identify who would benefit from a controller and for which task.</p>
+      <p>I reviewed existing controls and how they were evaluated. I found no clear reason to favor custom hardware, so I designed the review process first.</p>
+    </div>
+    <figure class="v4-original"><a href="assets/chakra/map.png" target="_blank" rel="noopener noreferrer" aria-label="Original concept map · Full size (new tab)"><img src="assets/chakra/map.png" loading="lazy" width="960" height="540" alt="Concept map connecting workplace needs to input, feedback and verification options"><span>Original concept map · Full size <i aria-hidden="true">↗</i></span></a></figure>
+  </div>
+  <figure class="rosa-fork">
+    <figcaption>Early email concept · Two inputs, one decision</figcaption>
+    <div class="rosa-inputs">
+      <span><svg viewBox="0 0 64 40" aria-hidden="true"><rect x="2" y="5" width="60" height="31" rx="6"></rect><path d="M10 13h11v14H10zM27 13h10v14H27zM43 13h11v14H43z"></path></svg>Physical pad</span>
+      <span><svg viewBox="0 0 64 40" aria-hidden="true"><rect x="6" y="2" width="50" height="29" rx="3"></rect><path d="M31 31v6m-9 0h18M16 11h19m-19 7h12M40 16l4 15 4-6 7-1z"></path></svg>On-screen control</span>
+    </div>
+    <svg class="rosa-join" preserveAspectRatio="none" viewBox="0 0 100 24" aria-hidden="true"><path d="M25 0V10H75V0M50 10V24"></path></svg>
+    <strong>Which draft am I sending, and to whom?</strong>
+  </figure>
 <details class="rosa-aside"><summary>Optional · Try the early email idea</summary>
   <section tabindex="-1" id="review" class="rosa-split">
     <div><p class="eyebrow">Early concept · Checkpoint</p><h2>Would you send this reply?</h2>
@@ -89,30 +103,29 @@
   <div class="v4-synthesis">
     <p class="eyebrow">Concept map + gap assessment · Redrawn</p>
     <h3>What should stay the same across inputs?</h3>
-    <p>I drew these design choices from a desk review of device manuals, software controls and human–AI interaction studies. They still need user testing.</p>
+    <p>I used device manuals, software examples and human–AI studies to make three design choices. They still need user testing.</p>
     <dl>
       <div>
-        <dt>Programmable keys and software shortcuts can trigger the same command.</dt>
-        <dd><strong>Keep the controller optional</strong>
-          I kept screen and keyboard controls and proposed voice as another access option.</dd>
+        <dt>Different controls can trigger the same command.</dt>
+        <dd><strong>Keep screen and keyboard access. Offer voice as an option.</strong></dd>
       </div>
       <div>
-        <dt>A reviewer can miss a mistake even when AI explains its suggestion.</dt>
-        <dd><strong>Show what the person is approving</strong>
-          I put the proposal beside its evidence and required a fresh review after edits.</dd>
+        <dt>Reviewers can miss errors even with an AI explanation.</dt>
+        <dd><strong>Show the evidence alongside the proposal. Review edits again.</strong></dd>
       </div>
       <div>
-        <dt>A button press tells me I acted. It can’t tell me what the service did.</dt>
-        <dd><strong>Separate receipt from outcome</strong>
-          I gave the reviewer a way to check the original request when the result was unclear.</dd>
+        <dt>A keypress can’t prove an action succeeded.</dt>
+        <dd><strong>Check the original request if the outcome is unclear.</strong></dd>
       </div>
     </dl>
-    <figure class="v4-original"><a href="assets/chakra/map.png" target="_blank" rel="noopener noreferrer" aria-label="Original concept map · Full size (new tab)"><span>Original concept map · Full size <i aria-hidden="true">↗</i></span></a></figure>
+
   </div>
+  <details class="rosa-aside"><summary>Research references and design rationale</summary>
   <div class="v4-grid v4-reading">
     <p><a href="https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/">Amershi et al. · Human–AI interaction</a>I used the guidance on correcting AI actions to give reviewers a revision step before approval.</p>
     <p><a href="https://arxiv.org/abs/2102.09692">Buçinca et al. · Overreliance on AI</a>Deliberate pauses can reduce overreliance but feel burdensome. I chose to ask for confirmation at the point of action.</p>
   </div>
+</details>
 <details class="rosa-aside"><summary>Team process and original agenda</summary>
   <div class="v4-agenda">
     <p class="eyebrow">Team agenda · Redrawn</p>

@@ -245,9 +245,14 @@ html:lang(zh) .wm-editorial .narrative-head h2 { line-height: 1.14; letter-spaci
 .wm-editorial .decision-trail li::before { content: counter(decision, decimal-leading-zero); position: absolute; inset: 20px auto auto 0; color: var(--green); font-size: 13px; line-height: 1.8; font-variant-numeric: tabular-nums; }
 .wm-editorial .source-note { font-size: 13px; color: var(--green); font-weight: 600; }
 .wm-editorial .decision-trail h3 { margin-top: 5px; max-width: 27ch; font-size: clamp(23px, 3vw, 39px); font-weight: 500; line-height: 1.14; letter-spacing: -.035em; text-wrap: pretty; }
-.wm-editorial .decision-trail li > p { color: var(--case-muted); max-width: 58ch; }
+.wm-editorial .decision-trail h3 + p { margin-top: .7rem; color: var(--case-muted); max-width: 58ch; }
 .wm-editorial .decision-trail a, .wm-editorial .handoff-list a { display: inline-block; margin-top: 7px; color: var(--green); font-weight: 600; font-size: 13px; }
-.wm-editorial .decision-trail a { display: block; width: fit-content; }
+.wm-editorial .decision-trail a { display: block; align-self: center; width: min(100%, 390px); text-decoration: underline; text-underline-offset: 3px; }
+.wm-detail { display: block; aspect-ratio: 3.05; overflow: hidden; margin-bottom: 8px; }
+.wm-detail img { display: block; width: 100%; transform: translateY(-20.2%); }
+[href="#messages"] .wm-detail img { transform: translateY(-60.8%); }
+[href="#safety"] .wm-detail img { transform: translateY(-21.5%); }
+.decision-trail a:is(:hover,:focus-visible) .wm-detail { outline: 2px solid var(--green); }
 .wm-editorial .thinking + #redesign .section-title { border-top: 0; }
 
 .wm-editorial .handoff { margin-block: clamp(28px, 5vw, 62px); }

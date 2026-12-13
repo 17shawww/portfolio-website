@@ -187,3 +187,13 @@
 
 .v2 .mast-right > a { text-decoration:none; }
 .v2 .mast-right > a:hover { text-decoration:underline; }
+
+/* Short excerpts link the research to the corresponding design. */
+.research-response .lex-sample {display:block;text-decoration:none;color:inherit}
+.lex-sample > span:first-child {display:flex;align-items:baseline;gap:.4em;justify-content:space-between}
+.lex-sample i {font:500 .76em/1 Arial,sans-serif;flex:none}
+.lex-cut {display:block;overflow:hidden;aspect-ratio:4;margin-top:14px;max-width:420px}
+.lex-cut img {width:100%;display:block;transform:translateY(-36%)}
+.lex-sample[href="#moot"] .lex-cut {display:flex;gap:3%;aspect-ratio:2.14}
+.lex-sample[href="#moot"] .lex-cut img {width:48.5%;height:auto;align-self:flex-start;transform:none}
+.lex-sample:is(:focus-visible,:hover) .lex-cut {outline:2px solid var(--green);outline-offset:3px}
