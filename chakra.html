@@ -3,13 +3,13 @@
   <div>
     <p class="eyebrow">Rutgers MBS Externship Exchange · Fall 2026</p>
     <h1>Chakra Solutions</h1>
-    <h2>Should AI mark this task complete?</h2>
-    <p>I designed the Adaptive Interaction Framework for ROSA® and built the 3D demo. Try pausing an AI update when the task log contradicts it.</p>
+    <h2>Who decides what AI can change?</h2>
+    <p>We explored a ROSA® controller for workplace accessibility. How would employees check AI suggestions? I designed the Adaptive Interaction Framework to keep that review consistent across inputs.</p>
     <nav aria-label="Case sections">
-      <a href="#guide">Walkthrough <span aria-hidden="true">↓</span></a>
-      <a href="#rules">Research notes <span aria-hidden="true">↓</span></a>
+      <a href="#rules">Research <span aria-hidden="true">↓</span></a>
+      <a href="#framework">Framework <span aria-hidden="true">↓</span></a>
+      <a href="#guide">V4 guide <span aria-hidden="true">↓</span></a>
     </nav>
-    <p class="rosa-note">Best on desktop. Choose “Start guided demo” to begin. No microphone needed.</p>
   </div>
 <figure id="v4-player">
   <div class="v4-tools" hidden>
@@ -24,146 +24,21 @@
     <p role="status" hidden>Loading the workstation…</p>
   </div>
   <a class="v4-original" href="assets/chakra/desk.png" target="_blank" rel="noopener noreferrer" aria-label="Workstation · Full size (new tab)"><span>Workstation · Full size <i aria-hidden="true">↗</i></span></a>
-  <figcaption>V4 · Simulated workstation and task. I contributed to the team research behind the prototype.</figcaption></figure>
-</section>
-
-<section class="v4-block" id="guide" tabindex="-1">
-  <p class="eyebrow">01 / Guided demo</p>
-  <h2>One task, two versions</h2>
-  <details>
-    <summary id="v4-hold" tabindex="0">
-      <strong>Pause and switch inputs</strong>
-      <span>Hold on the controller. Resume by simulated voice and check that the same task is still on v1.</span>
-      <b>Controller and voice · 2 screens</b>
-    </summary>
-  <div class="v4-grid">
-<figure><a href="assets/chakra/hold.png" target="_blank" rel="noopener noreferrer" aria-label="Hold control · Full size (new tab)"><img src="assets/chakra/hold.png" alt="The controller highlights Hold beside Revise." width="1440" height="900" loading="lazy"><span>Hold control · Full size <i aria-hidden="true">↗</i></span></a><figcaption>Choose “Review proposal,” then press Hold or H. The evidence doesn’t support closing the task.</figcaption></figure>
-<figure><a href="assets/chakra/resume.png" target="_blank" rel="noopener noreferrer" aria-label="Voice command · Full size (new tab)"><img src="assets/chakra/resume.png" alt="The Voice panel shows the typed command “resume review”." width="1440" height="900" loading="lazy"><span>Voice command · Full size <i aria-hidden="true">↗</i></span></a><figcaption>In Voice, choose “resume review” and press Run. You return to the same item and version.</figcaption></figure>
-  </div>
-  </details>
-  <h3 id="v4-compare" tabindex="-1">Approve the note, keep the task open</h3>
-  <div class="v4-grid">
-<figure><a href="assets/chakra/proposal.png" target="_blank" rel="noopener noreferrer" aria-label="v1 proposal · Full size (new tab)"><img src="assets/chakra/proposal.png" alt="The proposed change and task log appear side by side." width="1440" height="910" loading="lazy"><span>v1 proposal · Full size <i aria-hidden="true">↗</i></span></a><figcaption>v1 · AI proposes “Mark as complete” for Example item A. The log still says “In progress” and gives no proof of completion.</figcaption></figure>
-<figure><a href="assets/chakra/revision.png" target="_blank" rel="noopener noreferrer" aria-label="v2 revision · Full size (new tab)"><img src="assets/chakra/revision.png" alt="The same task with a revised proposal." width="1440" height="900" loading="lazy"><span>v2 revision · Full size <i aria-hidden="true">↗</i></span></a><figcaption>v2 · Add the note “Completion unverified” and leave Example item A in progress.</figcaption></figure>
-  </div>
-  <details>
-    <summary id="v4-outcome" tabindex="0">
-      <strong>Check before retrying</strong>
-      <span>The first response is inconclusive. A lookup confirms the note was added and the task is still in progress.</span>
-      <b>Unknown and confirmed · 2 screens</b>
-    </summary>
-  <div class="v4-grid">
-<figure><a href="assets/chakra/unknown.png" target="_blank" rel="noopener noreferrer" aria-label="Unknown outcome · Full size (new tab)"><img src="assets/chakra/unknown.png" alt="Outcome unknown and a Check status control." width="1440" height="900" loading="lazy"><span>Unknown outcome · Full size <i aria-hidden="true">↗</i></span></a><figcaption>Choose “Check status” to look up the original request.</figcaption></figure>
-<figure><a href="assets/chakra/verified.png" target="_blank" rel="noopener noreferrer" aria-label="Confirmed outcome · Full size (new tab)"><img src="assets/chakra/verified.png" alt="Outcome confirmed on the simulated workstation." width="1440" height="900" loading="lazy"><span>Confirmed outcome · Full size <i aria-hidden="true">↗</i></span></a><figcaption>“Outcome confirmed” refers to the note. The task is still open.</figcaption></figure>
-  </div>
-  </details>
+  <figcaption>I built this 3D simulation to show how the framework works when AI suggests closing an unfinished task.</figcaption>
+    <p class="rosa-note">Desktop recommended. Select “Start guided demo”. No microphone needed.</p>
+</figure>
 </section>
 
 <section class="v4-block" id="rules" tabindex="-1">
-  <p class="eyebrow">02 / Research &amp; gap assessment</p>
+  <p class="eyebrow">01 / Research &amp; gaps</p>
   <h2>Did we need a controller?</h2>
-  <p class="v4-lead">I contributed to our team’s research, concept map and visual agenda. We started with a physical controller. The research didn’t establish an advantage over software controls.</p>
-  <div class="v4-agenda">
-    <p class="eyebrow">Team agenda · Redrawn</p>
-    <div class="v4-phases">
-      <div><h3>Understand</h3>
-        <ol role="list">
-          <li><span>01</span>Initial research</li>
-          <li><span>02</span>Identify gaps</li>
-          <li><span>03</span>Market analysis</li>
-        </ol>
-      </div>
-      <div><h3>Build</h3>
-        <ol start="4" role="list">
-          <li><span>04</span>Explore ideas</li>
-          <li><span>05</span>Focused research</li>
-          <li><span>06</span>Prototype</li>
-        </ol>
-      </div>
-    </div>
-    <figure class="v4-original"><a href="assets/chakra/approach.png" target="_blank" rel="noopener noreferrer" aria-label="Original agenda · Full size (new tab)"><span>Original agenda · Full size <i aria-hidden="true">↗</i></span></a></figure>
-  </div>
-  <div class="v4-synthesis">
-    <p class="eyebrow">Concept map + gap assessment · Redrawn</p>
-    <h3>How I narrowed the scope</h3>
-    <p>I used a simulated task update to explore three questions. My choices still need user testing.</p>
-    <dl>
-      <div>
-        <dt>What if the controller is hard to use?</dt>
-        <dd><strong>Offer another input</strong>
-          I kept screen and keyboard controls and proposed voice as an alternative. V4 simulates it with text.</dd>
-      </div>
-      <div>
-        <dt>Where was I before the pause?</dt>
-        <dd><strong>Keep the review state</strong>
-          Switching inputs brings back the same task, version and review stage, so there’s less to remember.</dd>
-      </div>
-      <div>
-        <dt>Did the change go through?</dt>
-        <dd><strong>Make the outcome verifiable</strong>
-          If the response is unclear, check the original request to see whether the note was added.</dd>
-      </div>
-    </dl>
-    <figure class="v4-original"><a href="assets/chakra/map.png" target="_blank" rel="noopener noreferrer" aria-label="Original concept map · Full size (new tab)"><span>Original concept map · Full size <i aria-hidden="true">↗</i></span></a></figure>
-  </div>
-</section>
-<section class="v4-block" id="framework" tabindex="-1">
-  <p class="eyebrow">03 / My framework</p>
-  <h2>Switch inputs without losing your place</h2>
-  <p class="v4-lead">My framework keeps the task, target, version and review stage in sync across screen, keyboard, voice and controller. Changing inputs never approves a proposal.</p>
-  <div class="v4-trace">
-    <div class="trace-title"><p>How the framework works in V4</p><small>Redrawn example · Simulated task A</small></div>
-    <ol role="list">
-      <li>
-        <svg viewBox="0 0 170 84" width="170" height="84" aria-hidden="true" focusable="false">
-          <g transform="translate(6 19) skewX(-10)">
-            <rect x="5" y="1" width="81" height="51" rx="7"></rect>
-            <path d="M6 48v5q0 6 6 6h67q7 0 7-6v-7M13 11h16v12H13zM36 11h16v12H36zM13 30h16v12H13zM36 30h16v12H36zM59 30h16v12H59z"></path>
-            <path class="trace-fill" d="M59 11h16v12H59z"></path>
-          </g>
-          <path d="M94 38h13m-5-5 5 5-5 5M117 17h43q5 0 5 5v29q0 5-5 5h-24l-12 10v-10h-7q-5 0-5-5V22q0-5 5-5Z"></path>
-          <path class="trace-line" d="M122 34v5m6-9v13m7-19v25m7-19v13m7-16v19m7-12v5"></path>
-        </svg>
-        <h3>Resume v1</h3>
-        <p>Press Hold. In Voice, run “resume review”. You’re back on the same proposal.</p>
-        <a href="#v4-hold">See the input switch <span aria-hidden="true">↑</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 170 84" width="170" height="84" aria-hidden="true" focusable="false">
-          <path d="M9 13h50l10 10v47H9zM59 13v11h10M20 30h27m-27 9h37m-37 10h28M78 41h15m-5-5 5 5-5 5"></path>
-          <path d="M102 13h48l12 12v45h-60zM150 13v13h12M113 30h24m-24 9h34"></path>
-          <path class="trace-line" d="M20 59h37M113 50h34m-34 8h24"></path>
-          <circle cx="151" cy="62" r="13" class="trace-fill"></circle>
-          <path d="m145 62 4 4 8-9" class="trace-dark"></path>
-        </svg>
-        <h3>Confirm v2</h3>
-        <p>Ask for a revision. Review the new note before you authorize that exact change.</p>
-        <a href="#v4-compare">Compare versions <span aria-hidden="true">↑</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 170 84" width="170" height="84" aria-hidden="true" focusable="false">
-          <path d="M11 15h81v56l-9-6-9 6-9-6-9 6-9-6-9 6-9-6-9 6-9-6zM23 26h33m-33 9h49m-49 10h36m-36 10h29"></path>
-          <path d="M81 41h23" stroke-dasharray="3 5"></path>
-          <circle cx="126" cy="36" r="24"></circle>
-          <path d="m144 53 18 18-5 5-18-18z"></path>
-          <path class="trace-line" d="m115 36 8 8 14-16"></path>
-        </svg>
-        <h3>Check the result</h3>
-        <p>Choose “Check status” on the original request. The note was added. The task stays open.</p>
-        <a href="#v4-outcome">See the response <span aria-hidden="true">↑</span></a>
-      </li>
-    </ol>
-  </div>
-  <figure class="v4-original"><a href="assets/chakra/framework.png" target="_blank" rel="noopener noreferrer" aria-label="Original framework · Full size (new tab)"><span>Original framework · Full size <i aria-hidden="true">↗</i></span></a></figure>
-  <div class="v4-grid v4-reading">
-    <p><a href="https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/">Amershi et al. · Human–AI interaction</a>I used the guidance on correcting AI actions to give reviewers a revision step before approval.</p>
-    <p><a href="https://arxiv.org/abs/2102.09692">Buçinca et al. · Overreliance on AI</a>Deliberate pauses can reduce overreliance but feel burdensome. I chose to ask for confirmation at the point of action.</p>
-  </div>
-</section>
-  <section id="review" class="rosa-split">
-    <div><p class="eyebrow"><span>04 / </span>Separate exercise · Email</p><h2>Would you send this reply?</h2>
-    <p>Compare the AI draft with Sam’s order.</p>
-    <p class="rosa-note">Fictional demo. Inputs are simulated. Nothing is sent.</p></div>
+  <p class="v4-lead">For our team, I created the visual agenda, gap assessment, comparison of existing controllers and concept map. We still needed to choose a user group and a task. Before proposing hardware, I looked at existing options and how they were evaluated.</p>
+  <p class="v4-lead pivot">I couldn’t establish where a custom controller would help more than software. I considered both for reviewing AI-drafted email. Either way, I had to check the draft and recipient before sending. That led me to design the review process first.</p>
+<details class="rosa-aside"><summary>Optional · Try the early email idea</summary>
+  <section tabindex="-1" id="review" class="rosa-split">
+    <div><p class="eyebrow">Early concept · Checkpoint</p><h2>Would you send this reply?</h2>
+    <p>Sam’s draft promises a delivery date. Does the order record support it?</p>
+    <p class="rosa-note">This fictional example recreates that question. Nothing is sent.</p></div>
     <div class="rosa-desk">
       <div class="rosa-static">
         <h3>Order R17 · Sam’s replacement</h3>
@@ -210,11 +85,142 @@
       </div>
     </div>
   </section>
-  <section id="limits" class="rosa-split">
-    <div><p class="eyebrow"><span>05 / </span>Prototype scope</p><h2>What I could verify</h2></div>
-    <div><p><strong>What I tested in the 3D demo</strong> In the task-note demo, I paused with the controller, resumed by simulated voice and checked that the same proposal returned. I also looked up a request whose outcome was unclear.</p>
-    <p><strong>Still untested</strong> I haven’t tested the framework or voice accessibility with intended users, or connected real hardware or services. Would reviewers check the result before trying again?</p>
-    <p class="rosa-note">I contributed to the team’s research, concept mapping and visual agenda.</p>
+</details>
+  <div class="v4-synthesis">
+    <p class="eyebrow">Concept map + gap assessment · Redrawn</p>
+    <h3>What should stay the same across inputs?</h3>
+    <p>I drew these design choices from a desk review of device manuals, software controls and human–AI interaction studies. They still need user testing.</p>
+    <dl>
+      <div>
+        <dt>Programmable keys and software shortcuts can trigger the same command.</dt>
+        <dd><strong>Keep the controller optional</strong>
+          I kept screen and keyboard controls and proposed voice as another access option.</dd>
+      </div>
+      <div>
+        <dt>A reviewer can miss a mistake even when AI explains its suggestion.</dt>
+        <dd><strong>Show what the person is approving</strong>
+          I put the proposal beside its evidence and required a fresh review after edits.</dd>
+      </div>
+      <div>
+        <dt>A button press tells me I acted. It can’t tell me what the service did.</dt>
+        <dd><strong>Separate receipt from outcome</strong>
+          I gave the reviewer a way to check the original request when the result was unclear.</dd>
+      </div>
+    </dl>
+    <figure class="v4-original"><a href="assets/chakra/map.png" target="_blank" rel="noopener noreferrer" aria-label="Original concept map · Full size (new tab)"><span>Original concept map · Full size <i aria-hidden="true">↗</i></span></a></figure>
+  </div>
+  <div class="v4-grid v4-reading">
+    <p><a href="https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/">Amershi et al. · Human–AI interaction</a>I used the guidance on correcting AI actions to give reviewers a revision step before approval.</p>
+    <p><a href="https://arxiv.org/abs/2102.09692">Buçinca et al. · Overreliance on AI</a>Deliberate pauses can reduce overreliance but feel burdensome. I chose to ask for confirmation at the point of action.</p>
+  </div>
+<details class="rosa-aside"><summary>Team process and original agenda</summary>
+  <div class="v4-agenda">
+    <p class="eyebrow">Team agenda · Redrawn</p>
+    <div class="v4-phases">
+      <div><h3>Understand</h3>
+        <ol role="list">
+          <li><span>01</span>Initial research</li>
+          <li><span>02</span>Identify gaps</li>
+          <li><span>03</span>Market analysis</li>
+        </ol>
+      </div>
+      <div><h3>Build</h3>
+        <ol start="4" role="list">
+          <li><span>04</span>Explore ideas</li>
+          <li><span>05</span>Focused research</li>
+          <li><span>06</span>Prototype</li>
+        </ol>
+      </div>
+    </div>
+    <figure class="v4-original"><a href="assets/chakra/approach.png" target="_blank" rel="noopener noreferrer" aria-label="Original agenda · Full size (new tab)"><span>Original agenda · Full size <i aria-hidden="true">↗</i></span></a></figure>
+  </div>
+</details>
+</section>
+<section class="v4-block" id="framework" tabindex="-1">
+  <p class="eyebrow">02 / My framework</p>
+  <h2>One decision across four inputs</h2>
+  <p class="v4-lead">My framework keeps the same task, target, version, evidence and review stage across screen, keyboard, voice and controller. Switching inputs never grants approval.</p>
+  <div class="v4-trace">
+    <div class="trace-title"><p>AI wants to close a task. The log still says “In progress.”</p><small>Redrawn example · Simulated task A</small></div>
+    <ol role="list">
+      <li>
+        <svg viewBox="0 0 170 84" width="170" height="84" aria-hidden="true" focusable="false">
+          <g transform="translate(6 19) skewX(-10)">
+            <rect x="5" y="1" width="81" height="51" rx="7"></rect>
+            <path d="M6 48v5q0 6 6 6h67q7 0 7-6v-7M13 11h16v12H13zM36 11h16v12H36zM13 30h16v12H13zM36 30h16v12H36zM59 30h16v12H59z"></path>
+            <path class="trace-fill" d="M59 11h16v12H59z"></path>
+          </g>
+          <path d="M94 38h13m-5-5 5 5-5 5M117 17h43q5 0 5 5v29q0 5-5 5h-24l-12 10v-10h-7q-5 0-5-5V22q0-5 5-5Z"></path>
+          <path class="trace-line" d="M122 34v5m6-9v13m7-19v25m7-19v13m7-16v19m7-12v5"></path>
+        </svg>
+        <h3>Flexible input</h3>
+        <p>Pause v1 on the controller. Resume the same review with a typed voice command.</p>
+        <a href="#v4-hold">See the input switch <span aria-hidden="true">↓</span></a>
+      </li>
+      <li>
+        <svg viewBox="0 0 170 84" width="170" height="84" aria-hidden="true" focusable="false">
+          <path d="M9 13h50l10 10v47H9zM59 13v11h10M20 30h27m-27 9h37m-37 10h28M78 41h15m-5-5 5 5-5 5"></path>
+          <path d="M102 13h48l12 12v45h-60zM150 13v13h12M113 30h24m-24 9h34"></path>
+          <path class="trace-line" d="M20 59h37M113 50h34m-34 8h24"></path>
+          <circle cx="151" cy="62" r="13" class="trace-fill"></circle>
+          <path d="m145 62 4 4 8-9" class="trace-dark"></path>
+        </svg>
+        <h3>Human control</h3>
+        <p>The log can’t confirm completion. Review v2 and authorize just the note.</p>
+        <a href="#v4-compare">Compare versions <span aria-hidden="true">↓</span></a>
+      </li>
+      <li>
+        <svg viewBox="0 0 170 84" width="170" height="84" aria-hidden="true" focusable="false">
+          <path d="M11 15h81v56l-9-6-9 6-9-6-9 6-9-6-9 6-9-6-9 6-9-6zM23 26h33m-33 9h49m-49 10h36m-36 10h29"></path>
+          <path d="M81 41h23" stroke-dasharray="3 5"></path>
+          <circle cx="126" cy="36" r="24"></circle>
+          <path d="m144 53 18 18-5 5-18-18z"></path>
+          <path class="trace-line" d="m115 36 8 8 14-16"></path>
+        </svg>
+        <h3>Clear feedback</h3>
+        <p>When the result is unknown, check the original request. Only the note was added.</p>
+        <a href="#v4-outcome">See the response <span aria-hidden="true">↓</span></a>
+      </li>
+    </ol>
+  </div>
+  <figure class="v4-original"><a href="assets/chakra/framework.png" target="_blank" rel="noopener noreferrer" aria-label="Original framework · Full size (new tab)"><span>Original framework · Full size <i aria-hidden="true">↗</i></span></a></figure>
+</section>
+<section class="v4-block" id="guide" tabindex="-1">
+  <p class="eyebrow">03 / V4 simulation</p>
+  <h2>One task, two proposals</h2>
+  <details>
+    <summary id="v4-hold" tabindex="0">
+      <strong>Pause and switch inputs</strong>
+      <span>Hold on the controller. Resume by simulated voice and check that the same task is still on v1.</span>
+      <b>Controller and voice · 2 screens</b>
+    </summary>
+  <div class="v4-grid">
+<figure><a href="assets/chakra/hold.png" target="_blank" rel="noopener noreferrer" aria-label="Hold control · Full size (new tab)"><img src="assets/chakra/hold.png" alt="The controller highlights Hold beside Revise." width="1440" height="900" loading="lazy"><span>Hold control · Full size <i aria-hidden="true">↗</i></span></a><figcaption>Choose “Review proposal,” then press Hold or H. The evidence doesn’t support closing the task.</figcaption></figure>
+<figure><a href="assets/chakra/resume.png" target="_blank" rel="noopener noreferrer" aria-label="Voice command · Full size (new tab)"><img src="assets/chakra/resume.png" alt="The Voice panel shows the typed command “resume review”." width="1440" height="900" loading="lazy"><span>Voice command · Full size <i aria-hidden="true">↗</i></span></a><figcaption>In Voice, choose “resume review” and press Run. You return to the same item and version.</figcaption></figure>
+  </div>
+  </details>
+  <h3 id="v4-compare" tabindex="-1">Approve the note, keep the task open</h3>
+  <div class="v4-grid">
+<figure><a href="assets/chakra/proposal.png" target="_blank" rel="noopener noreferrer" aria-label="v1 proposal · Full size (new tab)"><img src="assets/chakra/proposal.png" alt="The proposed change and task log appear side by side." width="1440" height="910" loading="lazy"><span>v1 proposal · Full size <i aria-hidden="true">↗</i></span></a><figcaption>v1 · AI proposes “Mark as complete” for Example item A. The log still says “In progress” and gives no proof of completion.</figcaption></figure>
+<figure><a href="assets/chakra/revision.png" target="_blank" rel="noopener noreferrer" aria-label="v2 revision · Full size (new tab)"><img src="assets/chakra/revision.png" alt="The same task with a revised proposal." width="1440" height="900" loading="lazy"><span>v2 revision · Full size <i aria-hidden="true">↗</i></span></a><figcaption>v2 · Add the note “Completion unverified” and leave Example item A in progress.</figcaption></figure>
+  </div>
+  <details>
+    <summary id="v4-outcome" tabindex="0">
+      <strong>Check before retrying</strong>
+      <span>The first response is inconclusive. A lookup confirms the note was added and the task is still in progress.</span>
+      <b>Unknown and confirmed · 2 screens</b>
+    </summary>
+  <div class="v4-grid">
+<figure><a href="assets/chakra/unknown.png" target="_blank" rel="noopener noreferrer" aria-label="Unknown outcome · Full size (new tab)"><img src="assets/chakra/unknown.png" alt="Outcome unknown and a Check status control." width="1440" height="900" loading="lazy"><span>Unknown outcome · Full size <i aria-hidden="true">↗</i></span></a><figcaption>Choose “Check status” to look up the original request.</figcaption></figure>
+<figure><a href="assets/chakra/verified.png" target="_blank" rel="noopener noreferrer" aria-label="Confirmed outcome · Full size (new tab)"><img src="assets/chakra/verified.png" alt="Outcome confirmed on the simulated workstation." width="1440" height="900" loading="lazy"><span>Confirmed outcome · Full size <i aria-hidden="true">↗</i></span></a><figcaption>“Outcome confirmed” refers to the note. The task is still open.</figcaption></figure>
+  </div>
+  </details>
+</section>
+
+  <section tabindex="-1" id="limits" class="rosa-split">
+    <div><p class="eyebrow"><span>04 / </span>Prototype scope</p><h2>What I could verify</h2></div>
+    <div><p><strong>What I tested in the 3D demo</strong> I paused v1, resumed it by simulated voice and approved the v2 note. When the result was unclear, I checked the original request. The note was there and the task stayed open.</p>
+    <p><strong>Still untested</strong> I haven’t tested with intended users or verified live speech, hardware or service integration. I’d compare the same task with and without a controller. Can people spot the unsupported claim and verify the result?</p>
     <nav><a href="work.html#chakra-overview">Back to Work</a><a href="about.html">About</a></nav></div>
   </section>
 </main>
