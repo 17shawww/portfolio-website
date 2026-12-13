@@ -1,7 +1,7 @@
 /* One ink contour both depicts and controls native document scrolling. */
 (() => {
   const hero = document.querySelector('.editorial-ink');
-  if (hero) greetInHero(hero);
+  if (hero) addHeroParallax(hero);
   const actor = document.querySelector('.ink-companion');
   if (!actor) return;
   const chapterNav = document.querySelector('.wm-nav, .chapter-nav');
@@ -220,14 +220,10 @@
   if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(document.body);
   schedule();
 
-  function greetInHero(stage) {
-    const button = stage.querySelector('.editorial-ink-greet');
-    const reply = stage.querySelector('.editorial-ink-response');
-    const greeting = stage.querySelector('.editorial-ink-greeting');
+  function addHeroParallax(stage) {
     const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     let frame = 0;
-    let returnTimer;
 
     function settle() {
       cancelAnimationFrame(frame);
@@ -250,16 +246,6 @@
     stage.addEventListener('pointerleave', settle);
     finePointer.addEventListener('change', settle);
     reducedMotion.addEventListener('change', settle);
-    button.addEventListener('click', () => {
-      clearTimeout(returnTimer);
-      reply.textContent = greeting.textContent;
-      stage.dataset.greeting = '';
-      returnTimer = setTimeout(() => {
-        reply.textContent = '';
-        delete stage.dataset.greeting;
-      }, 1800);
-    });
-    button.hidden = false;
   }
 
   function followChapters(nav, character) {

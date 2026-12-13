@@ -86,30 +86,9 @@ html:lang(zh) .editorial-home .hero-intro { text-wrap: balance; }
   position: absolute; pointer-events: none; right: 16%; bottom: 12%;
   width: auto; height: 80%; transform-origin: 50% 96%;
 }
-.editorial-ink-greet {
-  position: absolute; bottom: 0; right: 16%;
-  padding-inline: .55rem; min-height: 44px;
-  background: transparent; border: 0; color: var(--portfolio-pine);
-  font-size: .875rem; text-decoration: underline; text-underline-offset: .22em;
-  cursor: pointer;
-}
-.editorial-ink-response {
-  position: absolute; top: 12%; right: 1%;
-  color: var(--portfolio-pine); font-size: .875rem; font-weight: 600;
-  pointer-events: none;
-}
-.editorial-ink-response:not(:empty) {
-  background: var(--paper); padding: .22em .5em;
-}
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .editorial-ink-figure, .editorial-ink-mark { transition: transform 320ms cubic-bezier(.2,.6,.25,1); }
   .editorial-ink-figure { transform: translate(var(--ink-x, 0px), var(--ink-y, 0px)); }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .editorial-ink[data-greeting] .editorial-ink-figure { animation: ink-hello 420ms ease-out; }
-  @keyframes ink-hello {
-    45% { rotate: -5deg; translate: 0 -4px; }
-  }
 }
 @media (max-width: 800px) {
   .hero.editorial-home { grid-template-columns: 1fr; gap: 1.55rem; }
@@ -117,7 +96,6 @@ html:lang(zh) .editorial-home .hero-intro { text-wrap: balance; }
   .editorial-ink { aspect-ratio: 2; }
   .editorial-ink-mark { width: 58%; top: 0; left: 11%; }
   .editorial-ink-figure { right: 21%; bottom: 20%; height: 76%; }
-  .editorial-ink-greet { right: 18%; bottom: -4px; }
 }
 @media (max-width: 370px) {
   .editorial-home #home-title { font-size: clamp(2.55rem, 12.3vw, 3rem); }
@@ -560,8 +538,7 @@ body #main :is(.about-deck,.case-hero .hero-intro,.nv-deck,.hero-text .deck) {
   .home-page .editorial-home .hero-role { font-size:5.1vw }
   .home-page .editorial-ink { aspect-ratio:.58 }
   .home-page .editorial-ink-mark { display:none }
-  .home-page .editorial-ink-figure { height:69%; bottom:29%; right:24% }
-  .home-page .editorial-ink-greet { width:100%; right:0; padding:0; font-size:12px }
+  .home-page .editorial-ink-figure { height:69%; bottom:17%; right:24% }
   .home-page .editorial-home-actions { gap:11px }
   .home-page .editorial-home-actions a { font-size:clamp(12px,3.35vw,15px) }
   .home-page .home-section-heading { margin-bottom:6px }
@@ -715,7 +692,6 @@ footer a[href="#top"],
   .home-page .editorial-home .hero-role { margin-inline-start:.1em }
   .home-page .wuhan .folio-number { font-size:clamp(2.2rem,3.6vw,3.5rem) }
   .home-page .editorial-ink-figure { height:73%; bottom:18% }
-  .home-page .editorial-ink-greet { right:14% }
   .home-page .wuhan .caption { padding-block:20px }
   .home-page .wuhan .caption h3 { margin-block:15px }
   .home-page .wuhan strong { margin-top:18px }
