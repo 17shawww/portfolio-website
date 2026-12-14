@@ -114,6 +114,12 @@
   });
   function observe(){observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','alt','title','content']});}
   function apply(next,{remember=false,updateURL=false}={}){
+    // Home and Work have different server-rendered project sequences.
+    if (next !== language && document.querySelector('.home-feature, .work-shelf')) {
+      if (remember) try { localStorage.setItem(key,next); } catch {}
+      location.replace(route(next)+location.search+location.hash);
+      return;
+    }
     const anchor=[...document.querySelectorAll('main h1,main h2,main section,main figure')].filter(el=>{const r=el.getBoundingClientRect();return r.height>0&&r.width>0&&r.top<=innerHeight/2;}).pop();
     const offset=anchor?.getBoundingClientRect().top;
     busy=true;observer.disconnect();language=next;

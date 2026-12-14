@@ -98,4 +98,39 @@ class LocalizedPage(HTMLParser):
             # An adjacent comment survives nested inline markup without adding a layout box.
             self.parts.append('<!--source:'+SOURCE_INDEX[normalize(d)]+'-->')
         self.parts.append(d if self.skip else escape(translated(d,self.lang),quote=False))
-def render(source,page,lang,versions):return ''.join(LocalizedPage(source,page,lang,versions).parts)
+
+
+# Both source listings keep the Chinese sequence. Chakra has a dedicated
+# full-width feature outside the three-plate grid on both pages.
+def english_listing(source, page):
+    home = page == 'index.html'
+    start = '<nav id="case-guide"' if home else '<nav class="work-project-index"'
+    prefix, nav = source.split(start)
+    nav, rest = nav.split('</nav>', 1)
+    items = re.findall(r'<div>.*?</div>' if home else r'<a .*?</a>', nav, re.S)
+    if len(items) != 4:
+        raise ValueError(f'Unexpected project index in {page}')
+    ordered = [items[i] for i in (3, 0, 2, 1)]
+    if home:
+        ordered = [re.sub(r'>0[1-4]</span>', f'>{n:02}</span>', item)
+                   for n, item in enumerate(ordered, 1)]
+    nav = nav[:nav.index(items[0])] + '\n    '.join(ordered) + '\n'
+
+    wrapper, cards = rest.split('<div class="folio-grid">')
+    feature_tag = '<a class="rosa-card"' if home else '<article class="rosa-entry"'
+    end_tag = '</a>' if home else '</article>'
+    grid, feature = cards.split(feature_tag, 1)
+    feature, tail = feature.split(end_tag, 1)
+    feature = feature.replace('loading="lazy"', 'fetchpriority="high"').replace('>04</span>', '>01</span>')
+    grid, closing = grid.rsplit('</div>', 1)
+    wuhan, lexflow, navigate = re.split(r'(?=  <a class="plate (?:lexflow|navigate360)")', grid)
+    wuhan = wuhan.replace('>01</span>', '>02</span>').replace('loading="eager"', 'loading="lazy"')
+    lexflow = lexflow.replace('>02</span>', '>04</span>')
+    return (prefix + start + nav + '</nav>' + wrapper + feature_tag + feature + end_tag +
+            '\n<div class="folio-grid">' + wuhan + navigate + lexflow + '</div>' + closing + tail)
+
+
+def render(source, page, lang, versions):
+    if lang == 'en' and page in ('index.html', 'work.html'):
+        source = english_listing(source, page)
+    return ''.join(LocalizedPage(source,page,lang,versions).parts)
