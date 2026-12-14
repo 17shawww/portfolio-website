@@ -45,3 +45,5 @@ dialog[data-reader] :focus-visible{outline:3px solid #ffce74;outline-offset:2px}
  dialog[data-reader]{padding-block:8px}
 }
 .rd-position {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[data-reader] .rd-stage img.rd-diagram {background:#fffefa}
+.rosa [data-original-label][hidden],.rosa [data-preview-label][hidden] {display:none}

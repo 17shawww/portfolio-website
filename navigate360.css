@@ -161,13 +161,13 @@
 .nv-vision img { width: 100%; }
 .nv-vision-gallery {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
   gap: clamp(1.35rem, 3vw, 2.75rem);
   margin-block: 1.8rem 1.1rem;
 }
 .nv-page .nv-vision-gallery .nv-vision { margin: 0; min-width: 0; }
 .nv-vision-gallery img { height: auto; }
-.nv-vision-connection { max-width: 66ch; }
+.nv-vision-gallery .nv-vision-connection { max-width: 33ch; align-self:center; margin:0; font-size:clamp(1.05rem,1.5vw,1.38rem); line-height:1.5 }
 @media (max-width: 680px) {
   .nv-vision-gallery { grid-template-columns: 1fr; }
 }

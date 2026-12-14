@@ -25,7 +25,6 @@
     'research-affinity.jpg': ['Affinity notes','亲和图笔记'],
     'ued.jpg': ['Screen decisions','界面决策'],
     'success-storyboard.jpg': ['Booking storyboard','预约成功故事板'],
-    'confirmation-sketch.jpg': ['Confirmation sketch','确认页草图'],
     'confirmation-detail.jpg': ['Next steps','后续提示'],
     'home.jpg': ['Start booking','开始预约'],
     'goal.jpg': ['Advising goals','咨询目标'],
@@ -75,7 +74,7 @@
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   function scale(active, event) {
     const box = photo.getBoundingClientRect();
-    const x = event ? (event.clientX-box.x)/box.width : .5;
+    const x = event ? (event.clientX-box.x)/box.width : photo.classList.contains('rd-diagram') ? 0 : .5;
     const top = event ? (event.clientY-box.y)/box.height : 0;
     enlarged = active;
     zoom.textContent = active ? '−' : '+';
@@ -109,6 +108,7 @@
     original.href = link.href;
     notice.textContent = '';
     const image = new Image();
+    if (file==='framework.png' || file==='approach.png') image.className='rd-diagram';
     image.alt = link.querySelector('img')?.alt || title.textContent;
     get('img').replaceWith(image);
     photo = image;
@@ -143,6 +143,13 @@
     dialog.showModal();
   }
   sources.forEach((link, id) => {
+    const preview = link.querySelector('[data-preview-label]');
+    if (preview) {
+      link.removeAttribute('aria-label');
+      link.querySelector('[data-original-label]').hidden=true;
+      preview.hidden=false;
+      link.setAttribute('aria-haspopup','dialog');
+    }
     link.addEventListener('click',e=>{
       if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || e.button) return;
       e.preventDefault();

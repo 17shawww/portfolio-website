@@ -20,11 +20,22 @@
 
   activatePanels(document.querySelector('[data-sequence]'),'[data-step]','[data-panel]');
 
-  const map = document.querySelector('[data-map]');
-  map.querySelector('.map-switch').hidden = false;
-  activatePanels(map,'[data-map-step]','[data-map-panel]', {
-    initial: -1, reset: true,
-    select(index) { map.querySelectorAll('[data-phase]').forEach((phase,i) => phase.toggleAttribute('data-active',i === index)); }
+  // Keep each stage and its explanation together, including without scripts.
+  document.querySelectorAll('[data-phase]').forEach(phase=>{
+    const heading=phase.querySelector('h3');
+    const note=phase.querySelector('[data-map-panel]');
+    const button=document.createElement('button');
+    button.type='button';
+    button.append(...heading.childNodes);
+    heading.append(button);
+    button.setAttribute('aria-controls',note.id);
+    button.setAttribute('aria-expanded','false');
+    note.hidden=true;
+    button.addEventListener('click',()=>{
+      note.hidden=!note.hidden;
+      button.setAttribute('aria-expanded',String(!note.hidden));
+      phase.toggleAttribute('data-active',!note.hidden);
+    });
   });
 
   const inspector = document.querySelector('[data-inspector]');

@@ -197,3 +197,8 @@
 .lex-sample[href="#moot"] .lex-cut {display:flex;gap:3%;aspect-ratio:2.14}
 .lex-sample[href="#moot"] .lex-cut img {width:48.5%;height:auto;align-self:flex-start;transform:none}
 .lex-sample:is(:focus-visible,:hover) .lex-cut {outline:2px solid var(--green);outline-offset:3px}
+.experience-map h3 button {display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;min-height:44px;background:none;color:inherit;border:0;padding:0;font:inherit;text-align:left;cursor:pointer}
+.experience-map h3 button::after {content:'+';font:400 22px/1 Arial}
+.experience-map h3 button[aria-expanded=true]::after {content:'−'}
+.experience-map h3 button:focus-visible {outline:2px solid currentColor;outline-offset:2px}
+.experience-map li>p[data-map-panel] {grid-column:1/-1;margin-top:12px;padding-top:10px;border-top:1px solid #92a898}

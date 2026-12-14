@@ -6891,5 +6891,17 @@
   "bb92bf993ee4": {"en": "“Am I booked?” and “What happens next?” need separate answers.", "zh": "“预约成功了吗？”和“接下来会怎样？”需要分别回答。", "keep": false},
   "62ef94568b57": {"en": "Figma detail · Goal options", "zh": "Figma 局部 · 目标选项", "keep": false},
   "ca7266788bbe": {"en": "Later Figma screen · Enlarge ↗", "zh": "后续 Figma 设计 · 放大查看 ↗", "keep": false},
-  "ef21b5b7c182": {"en": "Later Figma detail · Email notice", "zh": "后续 Figma 局部 · 邮件提示", "keep": false}
+  "ef21b5b7c182": {"en": "Later Figma detail · Email notice", "zh": "后续 Figma 局部 · 邮件提示", "keep": false},
+  "33304fc9facc": {"en": "I drew the Success Finalization storyboard and designed the confirmation screen.", "zh": "我绘制了预约成功故事板，并负责确认页设计。", "keep": false},
+  "5476ad55ca78": {"en": "I put “Appointment confirmed” first so students could see the result before checking the time or adding it to their calendar.", "zh": "我把“预约成功”放在最前面，让学生先确认结果，再核对时间或添加到日历。", "keep": false},
+  "01f1028d2fb1": {"en": "Workstation · Preview", "zh": "工作站 · 页内预览", "keep": false},
+  "b315db694514": {"en": "Original concept map · Preview", "zh": "完整概念图 · 页内预览", "keep": false},
+  "8dc1c0a7d365": {"en": "Original agenda · Preview", "zh": "议程原图 · 页内预览", "keep": false},
+  "f3328f9031d2": {"en": "Original framework · Preview", "zh": "框架原图 · 页内预览", "keep": false},
+  "09615c13cef3": {"en": "Hold control · Preview", "zh": "控制器暂停键 · 页内预览", "keep": false},
+  "f01ebbccb07b": {"en": "Voice command · Preview", "zh": "模拟语音指令 · 页内预览", "keep": false},
+  "02b5bae15126": {"en": "v1 proposal · Preview", "zh": "v1 提议 · 页内预览", "keep": false},
+  "5cc4258397e9": {"en": "v2 revision · Preview", "zh": "v2 修改稿 · 页内预览", "keep": false},
+  "61b61c0eff49": {"en": "Unknown outcome · Preview", "zh": "结果未知 · 页内预览", "keep": false},
+  "6956edea8c2d": {"en": "Confirmed outcome · Preview", "zh": "查询结果 · 页内预览", "keep": false}
 }

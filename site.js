@@ -231,6 +231,7 @@ document.querySelectorAll('a.plate, a.case-related-card').forEach(card => {
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const duration = 300;
+  if (document.body.matches(".wm-case,.v2,.nv-page,.rosa-page")) return;
   const extent = 64;
   let canvas;
   let context;
