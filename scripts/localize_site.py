@@ -100,9 +100,13 @@ class LocalizedPage(HTMLParser):
         self.parts.append(d if self.skip else escape(translated(d,self.lang),quote=False))
 
 
-# Both source listings keep the Chinese sequence. Chakra has a dedicated
-# full-width feature outside the three-plate grid on both pages.
-def english_listing(source, page):
+# The source templates list Wuhan, LexFlow, Navigate360, then the V4 feature.
+# Use one order for the directory, project numbers and keyboard reading order.
+LISTING_ORDER = {'en': (3, 0, 2, 1), 'zh': (0, 3, 1, 2)}
+
+
+def project_listing(source, page, lang):
+    order = LISTING_ORDER[lang]
     home = page == 'index.html'
     start = '<nav id="case-guide"' if home else '<nav class="work-project-index"'
     prefix, nav = source.split(start)
@@ -110,7 +114,7 @@ def english_listing(source, page):
     items = re.findall(r'<div>.*?</div>' if home else r'<a .*?</a>', nav, re.S)
     if len(items) != 4:
         raise ValueError(f'Unexpected project index in {page}')
-    ordered = [items[i] for i in (3, 0, 2, 1)]
+    ordered = [items[i] for i in order]
     if home:
         ordered = [re.sub(r'>0[1-4]</span>', f'>{n:02}</span>', item)
                    for n, item in enumerate(ordered, 1)]
@@ -121,16 +125,25 @@ def english_listing(source, page):
     end_tag = '</a>' if home else '</article>'
     grid, feature = cards.split(feature_tag, 1)
     feature, tail = feature.split(end_tag, 1)
-    feature = feature.replace('loading="lazy"', 'fetchpriority="high"').replace('>04</span>', '>01</span>')
+    if lang == 'zh':
+        feature = feature.replace('id="rosa-title">Chakra Solutions<',
+                                  'id="rosa-title">Chakra Solutions | AI product strategy and UX design externship<')
+    else:
+        feature = feature.replace('loading="lazy"', 'fetchpriority="high"')
     grid, closing = grid.rsplit('</div>', 1)
     wuhan, lexflow, navigate = re.split(r'(?=  <a class="plate (?:lexflow|navigate360)")', grid)
-    wuhan = wuhan.replace('>01</span>', '>02</span>').replace('loading="eager"', 'loading="lazy"')
-    lexflow = lexflow.replace('>02</span>', '>04</span>')
-    return (prefix + start + nav + '</nav>' + wrapper + feature_tag + feature + end_tag +
-            '\n<div class="folio-grid">' + wuhan + navigate + lexflow + '</div>' + closing + tail)
+    if lang == 'en':
+        wuhan = wuhan.replace('loading="eager"', 'loading="lazy"')
+    cards = [wuhan, lexflow, navigate, feature_tag + feature + end_tag + '\n']
+    ordered_cards = [re.sub(r'>0[1-4]</span>', f'>{n:02}</span>', cards[i], count=1)
+                     for n, i in enumerate(order, 1)]
+    # Only the English feature precedes the grid. In Chinese it spans row two.
+    lead = ordered_cards.pop(0) if order[0] == 3 else ''
+    return (prefix + start + nav + '</nav>' + wrapper + lead +
+            '<div class="folio-grid">' + ''.join(ordered_cards) + '</div>' + closing + tail)
 
 
 def render(source, page, lang, versions):
-    if lang == 'en' and page in ('index.html', 'work.html'):
-        source = english_listing(source, page)
+    if page in ('index.html', 'work.html'):
+        source = project_listing(source, page, lang)
     return ''.join(LocalizedPage(source,page,lang,versions).parts)
