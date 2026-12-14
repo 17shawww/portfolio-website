@@ -13,6 +13,8 @@
 <nav class="case-track" aria-label="Case study chapters">
   <a href="#report">Report lookup</a>
   <a href="#proposal">Report status</a>
+  <a href="#insights">Report views</a>
+  <a href="#workspace">Clinician dashboard</a>
   <a href="#scheduling">Scheduling</a>
   <a href="#retest">Retest</a>
   <a href="#scope">Evaluation scope</a>
@@ -43,8 +45,40 @@
   <figcaption><strong>Report ready</strong>Once the file is ready, the same screen offers View report and Download report.</figcaption></figure>
  </div>
 </section>
+<section id="insights" class="proof" tabindex="-1">
+ <p class="ma-tag">03 / Report views</p>
+ <div class="lead"><h2>One session or several?</h2>
+ <p>Our team explored two ways to read a report in Figma. Both charts use sample data. A model can label video frames, but those labels cannot tell us how someone felt.</p></div>
+ <div data-gallery class="pair evidence insights">
+ <figure><a data-enlarge href="assets/mindaware/details/ma-distribution.webp" aria-label="Enlarge: Single session"><img loading="lazy" width="834" height="561" src="assets/mindaware/details/ma-distribution.webp" alt="A bar chart groups video frames by the label the model assigned."></a>
+  <figcaption><strong>Single session</strong>Each bar shows the share of frames with that label in one session.</figcaption></figure>
+ <figure><a data-enlarge href="assets/mindaware/details/ma-timeline.webp" aria-label="Enlarge: Across sessions"><img loading="lazy" width="876" height="359" src="assets/mindaware/details/ma-timeline.webp" alt="A line chart with controls for session, day, week and month."></a>
+  <figcaption><strong>Across sessions</strong>As a future option, we sketched a way to compare the same labels over time.</figcaption></figure>
+ </div>
+</section>
+<section id="workspace" class="proof" tabindex="-1">
+ <p class="ma-tag">04 / Dashboard concepts</p>
+ <div class="lead"><h2>What’s on today?</h2>
+ <p>Looking for reports brought me back to the dashboard. We also designed for two questions clinicians might ask before a session. When is my next appointment? How do I join?</p></div>
+ <div data-gallery class="pair evidence workspace">
+ <figure><a data-enlarge href="assets/mindaware/details/ma-overview.webp" aria-label="Enlarge: Daily overview"><img loading="lazy" width="1258" height="478" src="assets/mindaware/details/ma-overview.webp" alt="Dashboard with session counts, a search field and list and calendar views."></a>
+  <figcaption><strong>Daily overview</strong>The overview puts today’s count above the schedule, alongside the weekly total.</figcaption></figure>
+ <figure><a data-enlarge href="assets/mindaware/details/ma-actions.webp" aria-label="Enlarge: Appointment actions"><img loading="lazy" width="310" height="197" src="assets/mindaware/details/ma-actions.webp" alt="An appointment shows the time and duration above four actions."></a>
+  <figcaption><strong>Appointment actions</strong>In another draft, clinicians can send a message, start the session, edit or cancel from the appointment itself.</figcaption></figure>
+ </div>
+</section>
 <section id="scheduling" class="proof" tabindex="-1">
- <p class="ma-tag">03 / Scheduling</p>
+ <p class="ma-tag">05 / Scheduling</p>
+ <div class="lead"><h2>When can I add an appointment?</h2>
+ <p>We paired a week at a glance with a booking form. The calendar shows where there’s room. The form sets the time and how often the appointment repeats.</p></div>
+ <div data-gallery class="pair evidence scheduling">
+ <figure><a data-enlarge href="assets/mindaware/details/ma-week.webp" aria-label="Enlarge: Week view"><img loading="lazy" width="1230" height="406" src="assets/mindaware/details/ma-week.webp" alt="A weekly grid with five time blocks. Names have been removed."></a>
+  <figcaption><strong>Week view</strong>Time blocks show how bookings line up across the week. Names are omitted here.</figcaption></figure>
+ <figure><a data-enlarge href="assets/mindaware/details/ma-booking.webp" aria-label="Enlarge: New appointment"><img loading="lazy" width="455" height="572" src="assets/mindaware/details/ma-booking.webp" alt="Blank scheduling form with date, time and repeat options."></a>
+  <figcaption><strong>New appointment</strong>Clinicians can set a repeat schedule while booking the first session.</figcaption></figure>
+ </div>
+ <details>
+ <summary>Compare the scheduling wireframes</summary>
  <div class="lead"><h2>Which appointment am I opening?</h2>
  <p>We proposed showing the time and an identifier the clinician is allowed to see on each calendar entry. Details and actions stay one step away.</p></div>
  <p class="proof-note">The wireframes below use fictional appointments.</p>
@@ -62,9 +96,10 @@
  <figure><a data-enlarge href="assets/mindaware/proposals/review.png" aria-label="Enlarge: Review before booking"><img loading="lazy" width="606" height="675" src="assets/mindaware/proposals/review.png" alt="Review panel for four weekly sessions with dates and a summary of AI settings."></a>
   <figcaption><strong>Review before booking</strong>The summary lists four dates. The button confirms that all four sessions will be booked.</figcaption></figure>
  </div>
+ </details>
 </section>
 <section id="retest" tabindex="-1">
-  <div><p class="ma-tag">04 / Account permissions</p>
+  <div><p class="ma-tag">06 / Account permissions</p>
   <h2>How many hours of AI analysis are left?</h2>
   <p>The Group Clinician account didn’t show how many hours were left. We recommended a read-only summary so they could check the balance without access to the administrator’s Usage Reports.</p>
   <p>In a later test build, we saw a new card showing used and remaining hours. The clinician account still couldn’t open Usage Reports.</p></div>
@@ -79,7 +114,7 @@
   </figure>
 </section>
 <section id="scope" tabindex="-1">
-  <div><p class="ma-tag">05 / Evaluation scope</p>
+  <div><p class="ma-tag">07 / Evaluation scope</p>
   <h2>What I checked this semester</h2></div>
   <div class="ma-notes">
     <p><strong>Walkthroughs.</strong> We reviewed onboarding, scheduling, live session states and report lookup. I compared our findings with the developer tracker before retesting updates.</p>

@@ -120,3 +120,14 @@
 
 !/mindaware.html
 !/mindaware.css
+
+!/assets/mindaware/
+/assets/mindaware/*
+!/assets/mindaware/details/
+/assets/mindaware/details/*
+!/assets/mindaware/details/ma-distribution.webp
+!/assets/mindaware/details/ma-timeline.webp
+!/assets/mindaware/details/ma-overview.webp
+!/assets/mindaware/details/ma-actions.webp
+!/assets/mindaware/details/ma-week.webp
+!/assets/mindaware/details/ma-booking.webp

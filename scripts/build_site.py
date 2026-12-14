@@ -19,6 +19,7 @@ share_images = ("home", "work", "wuhan", "lexflow", "navigate360", "mindaware")
 assets += [f"assets/portfolio/share/{name}-01.jpg" for name in share_images]
 assets += ["assets/mindaware/session-ended.png", "assets/mindaware/appointment-report-menu.png"]
 assets += ["assets/mindaware/proposals/waiting.png", "assets/mindaware/proposals/ready.png", "assets/mindaware/proposals/calendar.png", "assets/mindaware/proposals/appointment.png", "assets/mindaware/proposals/form.png", "assets/mindaware/proposals/review.png"]
+assets += [f"assets/mindaware/details/ma-{key}.webp" for key in ('distribution', 'timeline', 'overview', 'actions', 'week', 'booking')]
 assets += [f"assets/chakra/{name}.png" for name in (
     "approach", "desk", "framework", "hold", "map",
     "proposal", "resume", "revision", "unknown", "verified",

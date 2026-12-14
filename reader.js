@@ -6,6 +6,12 @@
   const words = (en, zh) => document.documentElement.lang.startsWith('zh') ? zh : en;
   // Editorial labels are separate from the descriptive alt text in each case.
   const labels = {
+    "ma-distribution.webp": ["Single session", "单次咨询"],
+    "ma-timeline.webp": ["Across sessions", "多次咨询"],
+    "ma-overview.webp": ["Daily overview", "当天安排"],
+    "ma-actions.webp": ["Appointment actions", "预约操作"],
+    "ma-week.webp": ["Week view", "一周安排"],
+    "ma-booking.webp": ["New appointment", "新建预约"],
     "waiting.png": ["Preparing the report", "报告生成中"],
     "ready.png": ["Report ready", "报告已生成"],
     "calendar.png": ["Weekly calendar", "周日历"],

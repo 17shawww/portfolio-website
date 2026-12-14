@@ -112,3 +112,24 @@
 .proof figure a:focus-visible{outline:3px solid var(--iris)}
 .proof figcaption strong::after{content:" ＋";font-family:Arial,sans-serif}
 .proof .proof-note+.pair{margin-top:18px}
+
+/* Paired details from the team concepts. Keep whole charts visible. */
+.ma .workspace {grid-template-columns:2fr 1fr}
+.ma .scheduling {grid-template-columns:1.9fr 1fr}
+.ma .evidence a {display:flex;align-items:center;justify-content:center;background:#ebeff8;padding:4%;aspect-ratio:1.38}
+.ma .evidence img {max-height:100%;object-fit:contain}
+.ma .workspace a {aspect-ratio:2.12}
+.ma .workspace figure+figure a {aspect-ratio:1.06;padding:8%}
+.ma .workspace figure+figure img {max-width:310px}
+.ma .scheduling a {aspect-ratio:1.9}
+.ma .scheduling figure+figure a {aspect-ratio:1}
+.ma .proof details {margin-top:2rem;border-block:1px solid var(--rule)}
+.ma .proof summary {padding:1rem .25rem;color:var(--iris);font-weight:600;cursor:pointer}
+.ma .proof summary:focus-visible {outline:3px solid var(--iris)}
+.ma .proof details[open] {padding-bottom:2rem}
+.ma .proof details .lead {margin-top:1.5rem}
+@media(max-width:850px){
+ .ma .proof .evidence figure {width:100%}
+ .ma .proof .evidence figure a {aspect-ratio:auto;padding:3%}
+ .ma .proof .scheduling figure+figure img {max-width:390px}
+}
