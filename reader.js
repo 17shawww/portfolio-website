@@ -6,6 +6,13 @@
   const words = (en, zh) => document.documentElement.lang.startsWith('zh') ? zh : en;
   // Editorial labels are separate from the descriptive alt text in each case.
   const labels = {
+    "waiting.png": ["Preparing the report", "报告生成中"],
+    "ready.png": ["Report ready", "报告已生成"],
+    "calendar.png": ["Weekly calendar", "周日历"],
+    "appointment.png": ["Appointment details", "预约详情"],
+    "form.png": ["Scheduling form", "预约表单"],
+    "review.png": ["Review before booking", "提交前核对"],
+
     'footwear-sketch.webp': ['Outdoor footwear','户外鞋草图'],
     'sensory-garden-sketch.webp': ['Sensory garden','感官花园平面草图'],
     'clue.png': ['Missing footage','缺失的录像','CLUE · 08:30 – 09:00','线索卡 · 08:30 – 09:00'],
@@ -172,6 +179,15 @@
     tracked = Boolean(source);
     if (dialog.open) dialog.close();
     if (source && source.getClientRects().length) enter(source, event.state.portfolioSlide);
+    else if (document.body.classList.contains('ma-page') && trigger && !source) {
+      const opener=trigger, top=y;
+      trigger=null;
+      requestAnimationFrame(()=>{
+        if (dialog.open || !opener.isConnected) return;
+        opener.focus({preventScroll:true});
+        window.scrollTo({top,behavior:'instant'});
+      });
+    }
   });
   dialog.addEventListener('cancel',e=>{e.preventDefault();leave()});
   dialog.addEventListener('close',()=>{

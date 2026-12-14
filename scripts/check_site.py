@@ -116,6 +116,7 @@ expected.update(f"assets/chakra/{name}.png" for name in (
 expected.update({'chakra.css','chakra.js','assets/portfolio/rosa-station.svg'})
 expected.update({'mindaware.css', 'archive.css', 'reader.css', 'reader.js', 'navigate360.css', 'navigate360.js', 'portfolio-polish.css'})
 expected.update({"assets/mindaware/session-ended.png", "assets/mindaware/appointment-report-menu.png"})
+expected.update(["assets/mindaware/proposals/waiting.png", "assets/mindaware/proposals/ready.png", "assets/mindaware/proposals/calendar.png", "assets/mindaware/proposals/appointment.png", "assets/mindaware/proposals/form.png", "assets/mindaware/proposals/review.png"])
 expected.update('assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard'))
 expected.update({'lexflow.css','lexflow-case.css','lexflow-editorial.css','lexflow-case.js'})
 expected.update('assets/lexflow/web/'+name+ext for name in ('home', 'intake', 'recommendation', 'clue', 'evidence') for ext in (".png", ".webp"))

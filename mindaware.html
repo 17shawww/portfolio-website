@@ -7,12 +7,13 @@
     <p>Our team evaluated the clinician dashboard. I followed the path from ending a session to opening its report, documented problems and retested changes with test accounts.</p>
   </div>
   <figure>
-    <div class="source-crop"><img src="assets/mindaware/session-ended.png" width="980" height="926" alt="Session ended. The only action is Go to Dashboard."></div><figcaption><strong>Walkthrough · Original screen</strong>The page invites me to review notes but only offers “Go to Dashboard.”</figcaption>
+    <div class="source-crop"><img src="assets/mindaware/session-ended.png" width="980" height="926" alt="Session ended. The only action is Go to Dashboard."></div><figcaption><strong>Test environment · Session ended</strong>The page invites me to review notes but only offers “Go to Dashboard.”</figcaption>
   </figure>
 </header>
 <nav class="case-track" aria-label="Case study chapters">
   <a href="#report">Report lookup</a>
   <a href="#proposal">Report status</a>
+  <a href="#scheduling">Scheduling</a>
   <a href="#retest">Retest</a>
   <a href="#scope">Evaluation scope</a>
 </nav>
@@ -21,7 +22,7 @@
   <h2>The report was in the appointment menu.</h2>
   <p>The session had ended, but there was no report link on that screen. I had to go back to the dashboard or Sessions, find the appointment and open its menu.</p></div>
   <div class="ma-route">
-    <figure><div class="source-crop"><img src="assets/mindaware/appointment-report-menu.png" width="343" height="218" alt="The appointment menu offers View Report and Download Report."></div><figcaption><strong>Appointment menu · Original screen</strong>I found the report under the appointment’s three-dot menu.</figcaption></figure>
+    <figure><div class="source-crop"><img src="assets/mindaware/appointment-report-menu.png" width="343" height="218" alt="The appointment menu offers View Report and Download Report."></div><figcaption><strong>Test environment · Appointment menu</strong>I found the report under the appointment’s three-dot menu.</figcaption></figure>
     <ol>
       <li>End the session</li>
       <li>Return to Dashboard or Sessions</li>
@@ -30,20 +31,40 @@
     </ol>
   </div>
 </section>
-<section id="proposal" tabindex="-1">
-  <div><p class="ma-tag">02 / Report status</p>
-  <h2>Show the status while the report is being prepared.</h2>
-  <p>Reports take time to generate. We proposed keeping the return link available and showing the report status on the end screen. The link to open the report would appear only when it was ready.</p></div>
-  <figure>
-    <div class="ma-pair">
-      <div><span>Preparing</span><b>Your report is being prepared.</b><small>Return to dashboard</small></div>
-      <div><span>Ready</span><b>View session report</b><small>Return to dashboard</small></div>
-    </div>
-    <figcaption><strong>Proposed change · Illustration</strong>Our proposal for the end screen. We did not verify a release.</figcaption>
-  </figure>
+<section id="proposal" class="proof" tabindex="-1">
+ <p class="ma-tag">02 / Report status</p>
+ <div class="lead"><h2>Can I leave while the report is being prepared?</h2>
+ <p>We kept the dashboard link in our proposal. Clinicians could check the report status on the end screen or return to the session list later.</p></div>
+ <p class="proof-note">Proposed designs with fictional appointments. Release unconfirmed. Select a design to enlarge it.</p>
+ <div data-gallery class="pair">
+ <figure><a data-enlarge href="assets/mindaware/proposals/waiting.png" aria-label="Enlarge: Preparing the report"><img loading="lazy" width="704" height="414" src="assets/mindaware/proposals/waiting.png" alt="The end screen explains the wait and shows a Preparing status in Completed Sessions."></a>
+  <figcaption><strong>Preparing the report</strong>Clinicians can leave and come back later. View report stays disabled while the file is being prepared.</figcaption></figure>
+ <figure><a data-enlarge href="assets/mindaware/proposals/ready.png" aria-label="Enlarge: Report ready"><img loading="lazy" width="706" height="414" src="assets/mindaware/proposals/ready.png" alt="The Ready state enables viewing and downloading the report."></a>
+  <figcaption><strong>Report ready</strong>Once the file is ready, the same screen offers View report and Download report.</figcaption></figure>
+ </div>
+</section>
+<section id="scheduling" class="proof" tabindex="-1">
+ <p class="ma-tag">03 / Scheduling</p>
+ <div class="lead"><h2>Which appointment am I opening?</h2>
+ <p>We proposed showing the time and an identifier the clinician is allowed to see on each calendar entry. Details and actions stay one step away.</p></div>
+ <p class="proof-note">The wireframes below use fictional appointments.</p>
+ <div data-gallery class="pair calendar">
+ <figure><a data-enlarge href="assets/mindaware/proposals/calendar.png" aria-label="Enlarge: Weekly calendar"><img loading="lazy" width="980" height="545" src="assets/mindaware/proposals/calendar.png" alt="Weekly view with two fictional appointments and the existing view choices."></a>
+  <figcaption><strong>Weekly calendar</strong>Time and patient label distinguish the two bookings in the weekly view.</figcaption></figure>
+ <figure><a data-enlarge href="assets/mindaware/proposals/appointment.png" aria-label="Enlarge: Appointment details"><img loading="lazy" width="449" height="540" src="assets/mindaware/proposals/appointment.png" alt="Appointment details with recurrence and actions for rescheduling, cancelling and joining."></a>
+  <figcaption><strong>Appointment details</strong>Check the date and recurrence before rescheduling or joining.</figcaption></figure>
+ </div>
+ <div class="lead"><h2>Check the bookings before scheduling.</h2>
+ <p>We put the appointment details first and grouped the required AI settings separately. The review panel lists every date in the series before the clinician commits.</p></div>
+ <div data-gallery class="pair form">
+ <figure><a data-enlarge href="assets/mindaware/proposals/form.png" aria-label="Enlarge: Scheduling form"><img loading="lazy" width="949" height="646" src="assets/mindaware/proposals/form.png" alt="Scheduling form with a separate expandable row for AI analysis settings."></a>
+  <figcaption><strong>Scheduling form</strong>The time, duration and repeat schedule appear above the AI settings.</figcaption></figure>
+ <figure><a data-enlarge href="assets/mindaware/proposals/review.png" aria-label="Enlarge: Review before booking"><img loading="lazy" width="606" height="675" src="assets/mindaware/proposals/review.png" alt="Review panel for four weekly sessions with dates and a summary of AI settings."></a>
+  <figcaption><strong>Review before booking</strong>The summary lists four dates. The button confirms that all four sessions will be booked.</figcaption></figure>
+ </div>
 </section>
 <section id="retest" tabindex="-1">
-  <div><p class="ma-tag">03 / Account permissions</p>
+  <div><p class="ma-tag">04 / Account permissions</p>
   <h2>How many hours of AI analysis are left?</h2>
   <p>The Group Clinician account didn’t show how many hours were left. We recommended a read-only summary so they could check the balance without access to the administrator’s Usage Reports.</p>
   <p>In a later test build, we saw a new card showing used and remaining hours. The clinician account still couldn’t open Usage Reports.</p></div>
@@ -58,7 +79,7 @@
   </figure>
 </section>
 <section id="scope" tabindex="-1">
-  <div><p class="ma-tag">04 / Evaluation scope</p>
+  <div><p class="ma-tag">05 / Evaluation scope</p>
   <h2>What I checked this semester</h2></div>
   <div class="ma-notes">
     <p><strong>Walkthroughs.</strong> We reviewed onboarding, scheduling, live session states and report lookup. I compared our findings with the developer tracker before retesting updates.</p>

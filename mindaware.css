@@ -86,3 +86,29 @@
 .ma-route ol {margin-top:1rem}
 .ma .ma-intro {padding-block:clamp(24px,4vw,76px)}
 @media(max-width:520px){.ma figcaption{margin-top:9px}.ma-route .source-crop{padding:17px 7%}}
+
+/* Team proposals, grouped by clinician task. */
+.ma>section.proof{display:block;padding-block:clamp(36px,5vw,80px)}
+.proof .lead,.proof .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,52px);align-items:start}
+.proof .lead p{margin:0}
+.proof .lead h2{font-size:clamp(30px,3.3vw,54px)}
+.proof .pair{margin-top:clamp(22px,3vw,42px);gap:clamp(16px,2vw,34px)}
+.proof .calendar{grid-template-columns:980fr 449fr}
+.proof .form{grid-template-columns:949fr 606fr}
+.proof .pair+.lead{border-top:1px solid var(--rule);margin-top:clamp(36px,5vw,80px);padding-top:clamp(36px,5vw,80px)}
+.proof figure a{display:block;cursor:zoom-in;outline-offset:5px}
+.proof img{display:block;width:100%;height:auto}
+.proof figcaption{font-size:clamp(15px,1.1vw,18px);max-width:54ch}
+.proof figcaption strong{font-size:1em;display:block}
+.ma p.proof-note{color:#545260;max-width:none;font-size:14px;margin-top:1.4rem}
+@media(max-width:850px){
+ .ma .proof .lead,.ma .proof .pair{grid-template-columns:1fr;gap:22px}
+ .ma .proof .lead{gap:12px}
+ .ma .proof figure{margin-inline:auto}
+ .ma .proof .calendar figure:last-child{max-width:380px}
+ .ma .proof .form figure:last-child{max-width:440px}
+}
+.proof figure:has(a:focus-visible) strong,.proof figure:has(a:hover) strong{text-decoration:underline;text-underline-offset:.18em}
+.proof figure a:focus-visible{outline:3px solid var(--iris)}
+.proof figcaption strong::after{content:" ＋";font-family:Arial,sans-serif}
+.proof .proof-note+.pair{margin-top:18px}
