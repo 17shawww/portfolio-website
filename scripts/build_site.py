@@ -15,7 +15,7 @@ case_images = ["workbench.png", "messages.png", "statistics.png", "management.pn
 case_demo = ["index.html", "assets/index-ipdpVm6X.js", "assets/index-DQ4IFDZL.css",
              "assets/login-industrial-C9ytOitd.png", "assets/workbench-harbor-Bp7slw5B.png"]
 assets = ["404.html", "robots.txt", "sitemap.xml", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "assets/portfolio/yp-monogram.png", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js"]
-share_images = ("home", "work", "wuhan", "lexflow", "navigate360")
+share_images = ("home", "work", "wuhan", "lexflow", "navigate360", "mindaware")
 assets += [f"assets/portfolio/share/{name}-01.jpg" for name in share_images]
 assets += [f"assets/chakra/{name}.png" for name in (
     "approach", "desk", "framework", "hold", "map",
@@ -47,7 +47,7 @@ assets.extend("assets/wmmp/inline/" + name + ".webp" for name in (
 ))
 assets += ["assets/wmmp/demo/" + name for name in case_demo]
 assets += ["assets/about/" + name for name in ("about.css", "portrait.webp", "portrait-small.webp", "model.webp", "footwear-sketch.webp", "sensory-garden-sketch.webp", "climb.webp", "detail.webp", "guitar.webp", "sim.webp", "snow.webp", "cat.webp", "steam-cs2.webp", "steam-apex.webp", "steam-wukong.webp", "steam-elden-ring.webp")]
-assets += ['archive.css', 'reader.css', 'reader.js', 'navigate360.css', 'navigate360.js', 'portfolio-polish.css']
+assets += ['mindaware.css', 'archive.css', 'reader.css', 'reader.js', 'navigate360.css', 'navigate360.js', 'portfolio-polish.css']
 assets += ["assets/about/yixiao-peng-resume.pdf"]
 assets += ['assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard')]
 
@@ -60,7 +60,7 @@ for name in pages + assets:
     if not source_path(name).is_file():
         raise FileNotFoundError(name)
 versions = {name: hashlib.sha256(source_path(name).read_bytes()).hexdigest()[:12]
-            for name in ["archive.css", "reader.css", "reader.js", "chakra.css", "chakra.js", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js", "localization.css", "i18n.js", "coming-soon.js", "ink-character.css", "ink-character.js", "assets/wmmp/editorial.css", "assets/about/about.css", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js", "navigate360.css", "navigate360.js", "portfolio-polish.css"]}
+            for name in ["mindaware.css", "archive.css", "reader.css", "reader.js", "chakra.css", "chakra.js", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js", "localization.css", "i18n.js", "coming-soon.js", "ink-character.css", "ink-character.js", "assets/wmmp/editorial.css", "assets/about/about.css", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js", "navigate360.css", "navigate360.js", "portfolio-polish.css"]}
 # Rebuild generated output so an older case study/image cannot survive locally
 # or in a restored build cache. Source files outside dist are never removed.
 if out.is_symlink():

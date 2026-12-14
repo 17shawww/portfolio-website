@@ -1,0 +1,81 @@
+<!doctype html><html lang="en" id="top"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="We evaluated report lookup after a session and checked what clinicians could see in a later test build."><meta name="theme-color" content="#faf9f6"><title>MindAware · Clinician dashboard evaluation — Yixiao Peng</title><link rel="canonical" href="https://yixiaopeng.com/mindaware.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Yixiao Peng"><meta property="og:title" content="MindAware · Clinician dashboard evaluation — Yixiao Peng"><meta property="og:description" content="We evaluated report lookup after a session and checked what clinicians could see in a later test build."><meta property="og:url" content="https://yixiaopeng.com/mindaware.html"><meta property="og:image" content="https://yixiaopeng.com/assets/portfolio/share/mindaware-01.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Illustration of a session report being prepared and becoming available."><link rel="icon" href="assets/portfolio/yp-favicon.png"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="project-transitions.css"><script src="project-transitions.js"></script><script src="site.js" defer></script><link rel="stylesheet" href="signature-motion.css"><script src="signature-motion.js" defer></script><link rel="stylesheet" href="mindaware.css"></head><body class="ma-page"><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="Yixiao Peng — Home"><img class="logo" src="assets/portfolio/yp-monogram-display.webp" width="64" height="54" alt="YP monogram"><span>YIXIAO PENG</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button><nav class="nav" id="primary-navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="work.html" aria-current="page">Work</a><a href="about.html">About</a></nav></div></header><main class="wrap ma" id="main">
+<header class="ma-intro">
+  <div>
+    <p class="ma-tag">Rutgers UX &amp; PD Practicum · 2026</p>
+    <h1>MindAware</h1>
+    <h2>Once a session ends, where is the report?</h2>
+    <p>Our team evaluated the clinician dashboard. I followed the path from ending a session to opening its report, documented problems and retested changes with test accounts.</p>
+  </div>
+  <figure>
+    <div class="ma-art">
+      <div class="ma-sheet ma-wait"><span>Session ended</span><b>Session report</b><i></i><small>Preparing</small></div>
+      <div class="ma-sheet ma-ready"><span>Session ended</span><b>Session report</b><i></i><small>Ready</small></div>
+    </div>
+    <figcaption>Report status concept. All diagrams use fictional examples.</figcaption>
+  </figure>
+</header>
+<nav class="case-track" aria-label="Case study chapters">
+  <a href="#report">Report lookup</a>
+  <a href="#proposal">Report status</a>
+  <a href="#retest">Retest</a>
+  <a href="#scope">Evaluation scope</a>
+</nav>
+<section id="report" tabindex="-1">
+  <div><p class="ma-tag">01 / Walkthrough</p>
+  <h2>The report was in the appointment menu.</h2>
+  <p>The session had ended, but there was no report link on that screen. I had to go back to the dashboard or Sessions, find the appointment and open its menu.</p></div>
+  <figure class="ma-route">
+    <ol>
+      <li>End the session</li>
+      <li>Return to Dashboard or Sessions</li>
+      <li>Find the appointment</li>
+      <li>Open its menu to find the report</li>
+    </ol>
+    <div class="ma-menu">
+      <span>Sessions</span>
+      <div><b>Appointment 04</b><span>Ended</span><strong aria-hidden="true">•••</strong></div>
+      <small>View report</small>
+    </div>
+    <figcaption>The route I followed during evaluation.</figcaption>
+  </figure>
+</section>
+<section id="proposal" tabindex="-1">
+  <div><p class="ma-tag">02 / Report status</p>
+  <h2>Show the status while the report is being prepared.</h2>
+  <p>Reports take time to generate. We proposed keeping the return link available and showing the report status on the end screen. The link to open the report would appear only when it was ready.</p></div>
+  <figure>
+    <div class="ma-pair">
+      <div><span>Preparing</span><b>Your report is being prepared.</b><small>Return to dashboard</small></div>
+      <div><span>Ready</span><b>View session report</b><small>Return to dashboard</small></div>
+    </div>
+    <figcaption>Proposed end screen. Release status is unconfirmed.</figcaption>
+  </figure>
+</section>
+<section id="retest" tabindex="-1">
+  <div><p class="ma-tag">03 / Account permissions</p>
+  <h2>How many hours of AI analysis are left?</h2>
+  <p>The Group Clinician account didn’t show how many hours were left. We recommended a read-only summary so they could check the balance without access to the administrator’s Usage Reports.</p>
+  <p>In a later test build, we saw a new card showing used and remaining hours. The clinician account still couldn’t open Usage Reports.</p></div>
+  <figure>
+    <div class="ma-hours">
+      <span>Group Clinician · AI analysis</span>
+      <div class="ma-meter"></div>
+      <div class="ma-values"><b>Used · 3 h</b><b>Remaining · 7 h</b></div>
+      <div class="ma-access">Usage Reports <strong>No access</strong></div>
+    </div>
+    <figcaption>We checked access with a clinician account. The hours shown here are examples.</figcaption>
+  </figure>
+</section>
+<section id="scope" tabindex="-1">
+  <div><p class="ma-tag">04 / Evaluation scope</p>
+  <h2>What I checked this semester</h2></div>
+  <div class="ma-notes">
+    <p><strong>Walkthroughs.</strong> We reviewed onboarding, scheduling, live session states and report lookup. I compared our findings with the developer tracker before retesting updates.</p>
+    <p><strong>Accessibility.</strong> I combined an automated scan of one page with manual checks. One reminder control showed only an icon, with no visible text explaining what it did.</p>
+    <p><strong>Limits.</strong> We did not run a formal study with clinicians. These checks tell us what was visible in the test build, not whether the changes helped clinicians in practice.</p>
+    <a class="text-link" href="work.html#mindaware-overview">Back to Work</a>
+  </div>
+</section>
+
+</main>
+<footer class="footer" id="contact"><div class="wrap"><div class="contact-layout"><div><p class="eyebrow">Contact</p><h2>Let’s talk.</h2><p>For design opportunities, collaborations,<br>or a conversation about my work.</p></div><div class="contact-links"><div class="contact-emails"><!-- portfolio-contact-emails --></div><a class="linkedin" href="https://www.linkedin.com/in/yixiao-peng/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></div></div><div class="footer-meta"><span>© 2026 Yixiao Peng</span><span>UX & Product Designer · New Brunswick, NJ</span><a href="#top">Back to top ↑</a></div></div></footer></body></html>

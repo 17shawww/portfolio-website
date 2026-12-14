@@ -6,7 +6,7 @@ import json, re
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT
 ORIGIN='https://yixiaopeng.com'
-PAGES=['index.html','work.html','about.html','wuhan-marine-machinery.html','lexflow.html','navigate360.html','chakra.html']
+PAGES=['index.html','work.html','about.html','wuhan-marine-machinery.html','lexflow.html','navigate360.html','chakra.html','mindaware.html']
 CATALOG=json.loads((SOURCE/'locales/catalog.json').read_text())
 TRANSLATIONS={v['en']:v['zh'] for v in CATALOG.values()}
 # A Chinese label can correspond to several English originals. Preserve the
@@ -100,9 +100,9 @@ class LocalizedPage(HTMLParser):
         self.parts.append(d if self.skip else escape(translated(d,self.lang),quote=False))
 
 
-# The source templates list Wuhan, LexFlow, Navigate360, then the V4 feature.
+# The source templates list Wuhan, LexFlow, Navigate360, the V4 feature and MindAware.
 # Use one order for the directory, project numbers and keyboard reading order.
-LISTING_ORDER = {'en': (3, 0, 2, 1), 'zh': (0, 3, 1, 2)}
+LISTING_ORDER = {'en': (3, 0, 2, 1, 4), 'zh': (0, 3, 1, 2, 4)}
 
 
 def project_listing(source, page, lang):
@@ -112,11 +112,11 @@ def project_listing(source, page, lang):
     prefix, nav = source.split(start)
     nav, rest = nav.split('</nav>', 1)
     items = re.findall(r'<div>.*?</div>' if home else r'<a .*?</a>', nav, re.S)
-    if len(items) != 4:
+    if len(items) != len(order):
         raise ValueError(f'Unexpected project index in {page}')
     ordered = [items[i] for i in order]
     if home:
-        ordered = [re.sub(r'>0[1-4]</span>', f'>{n:02}</span>', item)
+        ordered = [re.sub(r'>0[1-9]</span>', f'>{n:02}</span>', item)
                    for n, item in enumerate(ordered, 1)]
     nav = nav[:nav.index(items[0])] + '\n    '.join(ordered) + '\n'
 
@@ -131,11 +131,11 @@ def project_listing(source, page, lang):
     else:
         feature = feature.replace('loading="lazy"', 'fetchpriority="high"')
     grid, closing = grid.rsplit('</div>', 1)
-    wuhan, lexflow, navigate = re.split(r'(?=  <a class="plate (?:lexflow|navigate360)")', grid)
+    wuhan, lexflow, navigate, mindaware = re.split(r'(?=  <a class="plate (?:lexflow|navigate360|mindaware)")', grid)
     if lang == 'en':
         wuhan = wuhan.replace('loading="eager"', 'loading="lazy"')
-    cards = [wuhan, lexflow, navigate, feature_tag + feature + end_tag + '\n']
-    ordered_cards = [re.sub(r'>0[1-4]</span>', f'>{n:02}</span>', cards[i], count=1)
+    cards = [wuhan, lexflow, navigate, feature_tag + feature + end_tag + '\n', mindaware]
+    ordered_cards = [re.sub(r'>0[1-9]</span>', f'>{n:02}</span>', cards[i], count=1)
                      for n, i in enumerate(order, 1)]
     # Only the English feature precedes the grid. In Chinese it spans row two.
     lead = ordered_cards.pop(0) if order[0] == 3 else ''

@@ -2,12 +2,12 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
-from localize_site import PAGES, ORIGIN
+from localize_site import PAGES, ORIGIN, LISTING_ORDER
 from check_chakra import check_review
 ROOT=Path(__file__).resolve().parents[1]/'dist'
 class Page(HTMLParser):
     def __init__(self,text):
-        super().__init__();self.social={};self.named_links=[];self.ids=[];self.refs=[];self.h1=0;self.image_alt_errors=[];self.feed(text)
+        super().__init__();self.social={};self.named_links=[];self.cards=[];self.ids=[];self.refs=[];self.h1=0;self.image_alt_errors=[];self.feed(text)
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag == 'meta' and a.get('property', '').startswith('og:'):
@@ -15,6 +15,8 @@ class Page(HTMLParser):
         if 'id' in a:self.ids.append(a['id'])
         if tag == 'a' and a.get('name'):
             self.named_links.append((a['name'], a.get('id'), a.get('href')))
+        if tag=='a' and {'plate', 'rosa-card'}.intersection(a.get('class','').split()):
+            self.cards.append(a.get('href'))
         if tag=='h1':self.h1+=1
         if tag=='img' and not a.get('alt') and not ('alt' in a and a.get('aria-hidden')=='true'):self.image_alt_errors.append(a.get('src'))
         for key in ['href','src']:
@@ -41,6 +43,12 @@ for prefix, lang in (('', 'en'), ('zh/', 'zh')):
     else:
         problems = check_review((ROOT / case).read_text(), lang)
         errors.extend(f'{case}: {error}' for error in problems)
+
+    projects = ('wuhan-marine-machinery', 'lexflow', 'navigate360', 'chakra', 'mindaware')
+    ordered = [f'/{prefix}{projects[i]}.html' for i in LISTING_ORDER[lang]]
+    for listing in ('index.html', 'work.html'):
+        if pages[prefix + listing].cards != ordered:
+            errors.append(f'{prefix}{listing}: unexpected project links or order')
 
     # The archived Module 10 home page linked directly to work.html#lexflow.
     work = pages[prefix + 'work.html']
@@ -69,7 +77,7 @@ expected={'404.html','robots.txt','sitemap.xml','styles.css','site.js',
           'wmmp-case.css','wmmp-case.js','assets/portfolio/yp-monogram.png','signature-motion.css','signature-motion.js','project-transitions.css','project-transitions.js','immersive-case.css','immersive-case.js'}
 share_pages = {
     "index.html": "home", "work.html": "work", "wuhan-marine-machinery.html": "wuhan",
-    "lexflow.html": "lexflow", "navigate360.html": "navigate360",
+    "lexflow.html": "lexflow", "navigate360.html": "navigate360", "mindaware.html": "mindaware",
 }
 expected.update(f"assets/portfolio/share/{name}-01.jpg" for name in share_pages.values())
 expected.update({'assets/portfolio/yp-monogram-display.webp', 'assets/portfolio/yp-favicon.png'})
@@ -106,7 +114,7 @@ expected.update(f"assets/chakra/{name}.png" for name in (
     "proposal", "resume", "revision", "unknown", "verified",
 ))
 expected.update({'chakra.css','chakra.js','assets/portfolio/rosa-station.svg'})
-expected.update({'archive.css', 'reader.css', 'reader.js', 'navigate360.css', 'navigate360.js', 'portfolio-polish.css'})
+expected.update({'mindaware.css', 'archive.css', 'reader.css', 'reader.js', 'navigate360.css', 'navigate360.js', 'portfolio-polish.css'})
 expected.update('assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard'))
 expected.update({'lexflow.css','lexflow-case.css','lexflow-editorial.css','lexflow-case.js'})
 expected.update('assets/lexflow/web/'+name+ext for name in ('home', 'intake', 'recommendation', 'clue', 'evidence') for ext in (".png", ".webp"))
