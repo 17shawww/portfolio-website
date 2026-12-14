@@ -118,6 +118,7 @@ expected.update({'mindaware.css', 'archive.css', 'reader.css', 'reader.js', 'nav
 expected.update({"assets/mindaware/session-ended.png", "assets/mindaware/appointment-report-menu.png"})
 expected.update(["assets/mindaware/proposals/waiting.png", "assets/mindaware/proposals/ready.png", "assets/mindaware/proposals/calendar.png", "assets/mindaware/proposals/appointment.png", "assets/mindaware/proposals/form.png", "assets/mindaware/proposals/review.png"])
 expected.update([f"assets/mindaware/details/ma-{key}.webp" for key in ('distribution', 'timeline', 'overview', 'actions', 'week', 'booking')])
+expected.update([f"assets/mindaware/details/screen-{key}.webp" for key in ('dashboard', 'current-session', 'trends', 'improved-dashboard', 'calendar', 'menus')])
 expected.update('assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard'))
 expected.update({'lexflow.css','lexflow-case.css','lexflow-editorial.css','lexflow-case.js'})
 expected.update('assets/lexflow/web/'+name+ext for name in ('home', 'intake', 'recommendation', 'clue', 'evidence') for ext in (".png", ".webp"))
