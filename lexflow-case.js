@@ -49,10 +49,6 @@
       if (a.lang === document.documentElement.lang) a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
     });
-    document.querySelectorAll('.chapters a').forEach(a => {
-      if (a.hash && a.hash === location.hash) a.setAttribute('aria-current','location');
-      else a.removeAttribute('aria-current');
-    });
   }
   document.querySelectorAll('[data-languages] a').forEach(a => {
     a.addEventListener('click', event => {

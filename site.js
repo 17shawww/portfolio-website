@@ -409,3 +409,71 @@ if (guide) {
   addEventListener('resize', schedule);
   update();
 })();
+
+// One native fragment strip for each case. Only follow chapters, never a
+// percentage of the page, which changes when a reader opens a disclosure.
+(() => {
+  const strip = document.querySelector('.case-track');
+  if (!strip) return;
+  const links = [...strip.querySelectorAll('a')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  let current, pending = false;
+  function reveal(link) {
+    const box = strip.getBoundingClientRect();
+    const rect = link.getBoundingClientRect();
+    if (rect.left < box.left || rect.right > box.right)
+      strip.scrollLeft += rect.left - box.left - (box.width - rect.width) / 2;
+  }
+  function update() {
+    pending = false;
+    const line = strip.offsetHeight + 18;
+    const bottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    const index = bottom ? links.length - 1 : sections.findLastIndex(section => section.getBoundingClientRect().top <= line);
+    const next = links[index];
+    if (next === current) return;
+    current?.removeAttribute('aria-current');
+    current = next;
+    current?.setAttribute('aria-current','location');
+    if (current && !strip.querySelector(':focus-visible')) reveal(current);
+  }
+  function schedule() {
+    if (!pending) requestAnimationFrame(update);
+    pending = true;
+  }
+  function resize() {
+    document.documentElement.style.setProperty('--chapter-clearance', (strip.offsetHeight + 10)+'px');
+    schedule();
+  }
+  strip.addEventListener('focusin', event => {
+    if (event.target.matches('a:focus-visible')) reveal(event.target);
+  });
+  // Localized pages keep the same fragment. Re-align after translating and
+  // closing the mobile menu, including a target inside a closed disclosure.
+  document.addEventListener('click',event=>{
+    if (!event.target.closest('[data-language]') || !event.defaultPrevented) return;
+    closeMenu();
+    const target=document.getElementById(location.hash.slice(1));
+    if (!target?.matches('main section[id],main article[id],.legacy-anchor,#guide summary[id],#reflection')) return;
+    const disclosure=target.closest('details');
+    if (disclosure) disclosure.open=true;
+    resize();
+    target.focus({preventScroll:true});
+    target.scrollIntoView({behavior:'instant',block:'start'});
+  });
+  strip.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (link && !event.defaultPrevented && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey)
+      sections[links.indexOf(link)].focus({preventScroll:true});
+  });
+  addEventListener('scroll',schedule,{passive:true});
+  addEventListener('pageshow',schedule);
+  addEventListener('hashchange',schedule);
+  addEventListener('resize',resize);
+  document.addEventListener('portfolio:languagechange',resize);
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(resize);
+    observer.observe(strip);
+    observer.observe(document.querySelector('main'));
+  }
+  resize();
+})();

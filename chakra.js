@@ -17,17 +17,6 @@
   });
   reveal(location.hash);
 
-  // Language changes replace the URL in place, so the browser won't follow the fragment.
-  document.addEventListener('click', event => {
-    if (!event.target.closest('[data-language]') || !event.defaultPrevented || !location.hash) return;
-    const target = document.getElementById(location.hash.slice(1));
-    if (!target?.matches('main section[id], #v4-hold, #v4-compare, #v4-outcome')) return;
-    document.querySelector('.menu-toggle[aria-expanded="true"]')?.click();
-    const disclosure = target.closest('details');
-    if (disclosure) disclosure.open = true;
-    target.focus({preventScroll: true});
-    target.scrollIntoView({behavior: 'instant', block: 'start'});
-  });
 })();
 
 // This local simulation never sends a message or uses a microphone.

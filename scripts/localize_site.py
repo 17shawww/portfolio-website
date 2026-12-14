@@ -75,11 +75,11 @@ class LocalizedPage(HTMLParser):
         self.parts.append('<'+t+''.join(' '+k+('="'+escape(v,quote=True)+'"' if v is not None else '') for k,v in a.items())+'>')
     def handle_endtag(self,t):
         if t in ('script','style'):self.skip-=1
-        if t=='body' and self.page in ('index.html', 'about.html', 'wuhan-marine-machinery.html'):
+        if t=='body' and self.page in ('index.html', 'about.html'):
             self.parts.append(companion_markup())
         if t=='head':
             self.parts.append(f'<link rel="stylesheet" href="/portfolio-polish.css?v={self.versions["portfolio-polish.css"]}">')
-            if self.page in ('index.html', 'about.html', 'wuhan-marine-machinery.html'):
+            if self.page in ('index.html', 'about.html'):
                 self.parts.append(f'<link rel="stylesheet" href="/ink-character.css?v={self.versions["ink-character.css"]}">')
                 self.parts.append(f'<script src="/ink-character.js?v={self.versions["ink-character.js"]}" defer></script>')
             for lang in ('en','zh'):
