@@ -418,12 +418,39 @@ if (guide) {
   strip.dataset.enhanced = '';
   const links = [...strip.querySelectorAll('a')];
   const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  // Keep the links native. Edge buttons move only the horizontal viewport.
+  const rail = document.createElement('div');
+  rail.className = 'chapter-rail';
+  rail.id = 'chapter-rail';
+  rail.append(...links);
+  let pages = [];
+  function cue(label, direction) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.hidden = true;
+    button.setAttribute('aria-label', window.portfolioI18n?.t(label) || label);
+    button.setAttribute('aria-controls',rail.id);
+    button.addEventListener('click',()=>{
+      if (button.getAttribute('aria-disabled')==='true') return;
+      const page = Math.round(rail.scrollLeft / rail.clientWidth);
+      rail.scrollLeft = (page + direction) * rail.clientWidth;
+      syncEdges();
+    });
+    return button;
+  }
+  const earlier = cue('Show earlier chapters',-1);
+  const later = cue('Show later chapters',1);
+  strip.replaceChildren(earlier,rail,later);
+  function syncEdges() {
+    earlier.setAttribute('aria-disabled',String(rail.scrollLeft<=1));
+    later.setAttribute('aria-disabled',String(rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-1));
+  }
+  rail.addEventListener('scroll',syncEdges,{passive:true});
   let current, pending = false;
   function reveal(link) {
-    const box = strip.getBoundingClientRect();
-    const rect = link.getBoundingClientRect();
-    if (rect.left < box.left || rect.right > box.right)
-      strip.scrollLeft += rect.left - box.left - (box.width - rect.width) / 2;
+    const page = pages.findIndex(group => group.includes(link));
+    if (page >= 0) rail.scrollLeft = page * rail.clientWidth;
+    syncEdges();
   }
   function update() {
     pending = false;
@@ -442,6 +469,38 @@ if (guide) {
     pending = true;
   }
   function resize() {
+    // Size pages using translated label widths, not a fixed link count.
+    // Padding fills each page so a swipe never settles on a partial word.
+    links.forEach(link => {
+      link.style.removeProperty('padding-inline');
+      link.removeAttribute('data-page-start');
+    });
+    const style = getComputedStyle(strip);
+    const available = strip.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    const gap = parseFloat(getComputedStyle(rail).getPropertyValue('--chapter-gap'));
+    const widths = links.map(link=>link.getBoundingClientRect().width);
+    const needed = widths.reduce((sum,width)=>sum+width, gap*(links.length-1));
+    earlier.hidden = later.hidden = needed <= available;
+    pages = [];
+    if (!later.hidden) {
+      const width = rail.clientWidth;
+      let used = 0;
+      links.forEach((link,i)=>{
+        if (!i || used + gap + widths[i] > width) {
+          pages.push([]);
+          used = 0;
+          link.dataset.pageStart = '';
+        }
+        pages.at(-1).push(link);
+        used += (used ? gap : 0) + widths[i];
+      });
+      for (const group of pages) {
+        const spare = width - group.reduce((sum,link)=>sum+widths[links.indexOf(link)],0);
+        const inset = Math.max(0,spare / group.length / 2);
+        group.forEach(link=>link.style.paddingInline=inset+'px');
+      }
+    }
+    reveal(rail.querySelector(':focus') || current || links[0]);
     document.documentElement.style.setProperty('--chapter-clearance', (strip.offsetHeight + 10)+'px');
     schedule();
   }

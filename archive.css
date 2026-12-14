@@ -151,3 +151,33 @@ html:has(.case-track) #main :is(section[id],article[id],.legacy-anchor,#reflecti
 @media(max-width:960px) {
   #main nav.case-track:not([data-enhanced]) {position:static;flex-wrap:wrap;justify-content:flex-start;row-gap:0}
 }
+
+/* Separate hit areas stay outside the scrollable labels. */
+#main nav.case-track[data-enhanced] {gap:0;overflow:visible}
+.case-track .chapter-rail {
+  display:flex;flex:1;min-width:0;overflow-x:auto;overscroll-behavior-inline:contain;
+  --chapter-gap:20px;justify-content:space-between;gap:var(--chapter-gap);scrollbar-width:none
+}
+.case-track .chapter-rail::-webkit-scrollbar {display:none}
+#main nav.case-track button:not([hidden]) {
+  flex:none;width:44px;min-height:44px;padding:0;display:grid;place-items:center;
+  background:transparent;color:#183f36;border:none;border-radius:0;cursor:pointer
+}
+#main nav.case-track button[hidden] {display:none}
+#main nav.case-track button::before {
+  content:"";width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)
+}
+#main nav.case-track button:first-child::before {transform:rotate(135deg)}
+#main nav.case-track button[aria-disabled=true] {opacity:.28;cursor:default}
+#main nav.case-track button:focus-visible {outline:2px solid #183f36;outline-offset:-4px;opacity:1}
+@media(max-width:680px) {
+  .case-track .chapter-rail {--chapter-gap:16px}
+}
+
+.case-track:has(button:not([hidden])) .chapter-rail {gap:0;scroll-snap-type:x mandatory}
+.case-track [data-page-start] {scroll-snap-align:start}
+
+@media(max-width:680px) {
+  #main:not(.rosa) .case-track button:first-child {margin-inline-start:-4%}
+  #main:not(.rosa) .case-track button:last-child {margin-inline-end:-4%}
+}
