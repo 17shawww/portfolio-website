@@ -76,3 +76,13 @@
   .ma-sheet span {font-size:3.4cqw}
   .ma-sheet b {font-size:4.5cqw}
 }
+
+/* Approved evidence crops */
+.ma-intro .source-crop {background:#e1f2f6;display:grid;place-items:center;background:linear-gradient(#dcf4f6,#e8edfc)}
+.source-crop img {width:100%;height:auto;display:block;max-width:435px}
+.ma-route .source-crop {display:flex;align-items:center;justify-content:center;padding:22px 6%;margin-top:0;background:#eae9f7}
+.ma-route .source-crop img {width:min(100%,305px);border:6px solid white;border-radius:10px;box-shadow:0 6px 18px #31395715}
+.ma figcaption strong {display:block;color:#393777;font-size:13px;margin-bottom:3px;font-weight:600}
+.ma-route ol {margin-top:1rem}
+.ma .ma-intro {padding-block:clamp(24px,4vw,76px)}
+@media(max-width:520px){.ma figcaption{margin-top:9px}.ma-route .source-crop{padding:17px 7%}}

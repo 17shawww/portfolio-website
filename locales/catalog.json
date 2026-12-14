@@ -6963,5 +6963,14 @@
   "0b90654ae749": {"en": "Accessibility.", "zh": "无障碍检查。", "keep": false},
   "125cb0bf4962": {"en": "I combined an automated scan of one page with manual checks. One reminder control showed only an icon, with no visible text explaining what it did.", "zh": "我对一个页面做了自动扫描，也手动检查了界面。例如，有个提醒按钮只显示图标，旁边没有文字说明它的用途。", "keep": false},
   "829bc425346d": {"en": "Limits.", "zh": "局限。", "keep": false},
-  "1f1ea5d0c3b3": {"en": "We did not run a formal study with clinicians. These checks tell us what was visible in the test build, not whether the changes helped clinicians in practice.", "zh": "我们没有邀请临床人员参加正式的用户研究。这些检查只能说明测试版里有哪些变化。实际工作中是否更好用，还需要请临床人员试用。", "keep": false}
+  "1f1ea5d0c3b3": {"en": "We did not run a formal study with clinicians. These checks tell us what was visible in the test build, not whether the changes helped clinicians in practice.", "zh": "我们没有邀请临床人员参加正式的用户研究。这些检查只能说明测试版里有哪些变化。实际工作中是否更好用，还需要请临床人员试用。", "keep": false},
+  "0c93c084e545": {"en": "Session ended. The only action is Go to Dashboard.", "zh": "咨询已结束，页面上只有「返回工作台」一个按钮。", "keep": false},
+  "13653ed025ae": {"en": "The page invites me to review notes but only offers “Go to Dashboard.”", "zh": "页面说可以查看记录，却只能点「返回工作台」。", "keep": false},
+  "64323e67d32c": {"en": "The appointment menu offers View Report and Download Report.", "zh": "预约菜单里有「查看报告」和「下载报告」两项。", "keep": false},
+  "5194a7fd59a7": {"en": "I found the report under the appointment’s three-dot menu.", "zh": "点开预约右上角的「…」，才能看到「查看报告」。", "keep": false},
+  "b150269e0881": {"en": "Our proposal for the end screen. We did not verify a release.", "zh": "我们建议在结束页显示报告状态。这个方案是否上线，还没有得到确认。", "keep": false},
+  "238e0c7a96e6": {"en": "Walkthrough · Original screen", "zh": "走查记录 · 原结束页", "keep": false},
+  "4149e010eb8e": {"en": "Appointment menu · Original screen", "zh": "走查记录 · 原预约菜单", "keep": false},
+  "363be6e479d0": {"en": "Proposed change · Illustration", "zh": "改进建议 · 示意图", "keep": false},
+  "11967b2d32fc": {"en": "Retest · Illustrative hours", "zh": "复测记录 · 时长为示例", "keep": false}
 }

@@ -17,6 +17,7 @@ case_demo = ["index.html", "assets/index-ipdpVm6X.js", "assets/index-DQ4IFDZL.cs
 assets = ["404.html", "robots.txt", "sitemap.xml", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "assets/portfolio/yp-monogram.png", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js"]
 share_images = ("home", "work", "wuhan", "lexflow", "navigate360", "mindaware")
 assets += [f"assets/portfolio/share/{name}-01.jpg" for name in share_images]
+assets += ["assets/mindaware/session-ended.png", "assets/mindaware/appointment-report-menu.png"]
 assets += [f"assets/chakra/{name}.png" for name in (
     "approach", "desk", "framework", "hold", "map",
     "proposal", "resume", "revision", "unknown", "verified",
