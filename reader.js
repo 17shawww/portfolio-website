@@ -117,26 +117,30 @@
     };
     image.src = link.href;
   }
-  document.querySelectorAll(selector).forEach(link => {
+  const sources = [...document.querySelectorAll(selector)].filter(link => labels[link.pathname.split('/').pop()]);
+  function enter(link) {
+    trigger=link;
+    y=scrollY;
+    const group=link.closest(setSelector);
+    links=link.matches('.cover-card') ? [...document.querySelectorAll('.cover-card')] :
+      group ? [...group.querySelectorAll(selector)] : [link];
+    get('.rd-project').textContent=link.hasAttribute('data-art') ? words('Sketchbook','手绘作品') : document.querySelector('main h1').textContent.trim();
+    label(close,'Close image','关闭图片');
+    label(prev,'Previous image','上一张');
+    label(next,'Next image','下一张');
+    label(original,'Open original in new tab','在新标签页查看原图');
+    label(stage,'Image detail','图片细节');
+    show(links.indexOf(link));
+    dialog.showModal();
+  }
+  sources.forEach((link, id) => {
     link.addEventListener('click',e=>{
-      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || e.button || !labels[link.pathname.split('/').pop()]) return;
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || e.button) return;
       e.preventDefault();
-      trigger=link;
-      y=scrollY;
-      const group=link.closest(setSelector);
-      links=link.matches('.cover-card') ? [...document.querySelectorAll('.cover-card')] :
-        group ? [...group.querySelectorAll(selector)] : [link];
-      get('.rd-project').textContent=link.hasAttribute('data-art') ? words('Sketchbook','手绘作品') : document.querySelector('main h1').textContent.trim();
-      label(close,'Close image','关闭图片');
-      label(prev,'Previous image','上一张');
-      label(next,'Next image','下一张');
-      label(original,'Open original in new tab','在新标签页查看原图');
-      label(stage,'Image detail','图片细节');
-      show(links.indexOf(link));
-      dialog.showModal();
+      enter(link);
       tracked=false;
       try {
-        history.pushState({...history.state, portfolioDetail:true},'');
+        history.pushState({...history.state, portfolioDetail:id+1},'');
         tracked=true;
       } catch { /* The close button works even if history is unavailable. */ }
     });
@@ -147,7 +151,12 @@
     if (tracked && history.state?.portfolioDetail) history.back();
     tracked=false;
   }
-  window.addEventListener('popstate',()=>{tracked=false; if(dialog.open) dialog.close()});
+  window.addEventListener('popstate',event=>{
+    const source = sources[event.state?.portfolioDetail - 1];
+    tracked = Boolean(source);
+    if (dialog.open) dialog.close();
+    if (source && source.getClientRects().length) enter(source);
+  });
   dialog.addEventListener('cancel',e=>{e.preventDefault();leave()});
   dialog.addEventListener('close',()=>{
     if(dialog.open) return;
@@ -167,15 +176,17 @@
       show(index+(e.key==='ArrowRight'?1:-1));
     }
   });
-  let start;
-  stage.addEventListener('pointerdown',e=>{start=e.isPrimary && !enlarged ? e.clientX : null});
+  let start, swiped;
+  stage.addEventListener('pointerdown',e=>{swiped=false; start=e.isPrimary && !enlarged ? e.clientX : null});
   stage.addEventListener('pointerup',e=>{
-    if(start===null || Math.abs(e.clientX-start)<56 || links.length<2)return;
+    if(start==null || Math.abs(e.clientX-start)<56 || links.length<2)return;
+    swiped=true;
     show(index+(start>e.clientX?1:-1));
     start=null;
   });
   stage.addEventListener('pointercancel',()=>{start=null});
   dialog.addEventListener('click',e=>{
+    if(swiped && stage.contains(e.target)){swiped=false;return}
     if(e.target===photo && !zoom.disabled)scale(!enlarged,e);
     else if(e.target===dialog || e.target===stage)leave();
   });

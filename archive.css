@@ -94,10 +94,6 @@ body.v2 #main .hero .jump,body.v2 #main .hero a:not([data-view]) {color:var(--ty
 :lang(zh) #main :is(#project,#home-title,#rosa-title,.caption h2,.caption h3,.work-mast h1) {letter-spacing:-.035em;line-height:1.15}
 .home-page #main .editorial-ink {background:transparent;mix-blend-mode:multiply}
 body.v2 #main .hero .hero-art-caption {color:#50483e;border-color:var(--rule)}
-.work-page #main .rosa-entry {position:relative}
-.work-page #main .rosa-links .rosa-card {position:static}
-.work-page #main .rosa-links .rosa-card::after {content:"";position:absolute;inset:0}
-.work-page #main .rosa-shortcut {position:relative;z-index:1}
 .work-page #main .rosa-entry:has(.rosa-card:focus-visible) .v4-cover {outline:3px solid currentColor;outline-offset:4px}
 #main :is(.nv-hero,.rosa-intro,.about-meet) h1 {
   font:400 clamp(54px,7.4vw,120px)/.99 var(--display);
