@@ -3494,9 +3494,9 @@
     "zh": "试用 r6 交互原型",
     "keep": false
   },
-  "a2eb72cdd0bb": {
-    "en": "The demo uses mock data. Open with any non-empty account and password.",
-    "zh": "演示使用模拟数据，输入任意非空账号和密码即可进入。",
+  "ecc924dcc6f8": {
+    "en": "Enter any made-up username and password. Open Messages (消息) → Safety Management (安全生产管理系统) to see pending tasks.",
+    "zh": "输入任意虚构账号和密码。进入“消息” → “安全生产管理系统”查看待办。",
     "keep": false
   },
   "71b2d427c4b6": {

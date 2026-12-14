@@ -124,7 +124,7 @@ body.v2 #main .hero .hero-art-caption {color:#50483e;border-color:var(--rule)}
 /* Chapter links stay in the article. Their measured height offsets fragment
    targets and native focus scrolling, including legacy anchors. */
 html:has(.case-track) {scroll-padding-top:var(--chapter-clearance,64px)}
-html:has(.case-track) #main :is(section[id],article[id],.legacy-anchor,#reflection,#guide summary[id]) {scroll-margin-top:0}
+html:has(.case-track) #main :is(section[id],article[id],.legacy-anchor,#reflection,#guide [id^="v4-"]) {scroll-margin-top:0}
 #main nav.case-track {
   position:sticky;top:0;z-index:12;display:flex;flex-wrap:nowrap;align-items:stretch;
   justify-content:space-between;gap:clamp(20px,3vw,48px);margin:0 auto;padding:0 max(5%,(100% - 1260px)/2);
@@ -140,8 +140,14 @@ html:has(.case-track) #main :is(section[id],article[id],.legacy-anchor,#reflecti
 #main nav.case-track a[aria-current],#main nav.case-track a:hover {color:#173e32;border-bottom-color:currentColor}
 #main nav.case-track a:focus-visible {outline:2px solid currentColor;outline-offset:-2px}
 #main:has(.case-track) section[tabindex="-1"]:focus-visible {outline:none}
-#main:has(.case-track) section[tabindex="-1"]:focus-visible:not(:target) h2:first-of-type {outline:2px solid #507e6b;outline-offset:4px}
+#main:has(.case-track) section[data-chapter-focus]:focus h2:first-of-type {outline:2px solid currentColor;outline-offset:4px}
 @media(max-width:680px){
  #main nav.case-track {gap:1.2rem;padding-inline:4%}
  #main nav.case-track a {font-size:.86rem;min-height:44px}
+}
+
+/* Without enhancement a focused label must not be stranded just outside
+   the scroller. Provide all chapters as naturally wrapping links. */
+@media(max-width:960px) {
+  #main nav.case-track:not([data-enhanced]) {position:static;flex-wrap:wrap;justify-content:flex-start;row-gap:0}
 }

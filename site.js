@@ -415,6 +415,7 @@ if (guide) {
 (() => {
   const strip = document.querySelector('.case-track');
   if (!strip) return;
+  strip.dataset.enhanced = '';
   const links = [...strip.querySelectorAll('a')];
   const sections = links.map(link => document.getElementById(link.hash.slice(1)));
   let current, pending = false;
@@ -434,7 +435,7 @@ if (guide) {
     current?.removeAttribute('aria-current');
     current = next;
     current?.setAttribute('aria-current','location');
-    if (current && !strip.querySelector(':focus-visible')) reveal(current);
+    if (!strip.querySelector(':focus-visible')) reveal(current || links[0]);
   }
   function schedule() {
     if (!pending) requestAnimationFrame(update);
@@ -453,7 +454,7 @@ if (guide) {
     if (!event.target.closest('[data-language]') || !event.defaultPrevented) return;
     closeMenu();
     const target=document.getElementById(location.hash.slice(1));
-    if (!target?.matches('main section[id],main article[id],.legacy-anchor,#guide summary[id],#reflection')) return;
+    if (!target?.matches('main section[id],main article[id],.legacy-anchor,#guide [id^="v4-"],#reflection')) return;
     const disclosure=target.closest('details');
     if (disclosure) disclosure.open=true;
     resize();
@@ -462,8 +463,13 @@ if (guide) {
   });
   strip.addEventListener('click', event => {
     const link = event.target.closest('a');
-    if (link && !event.defaultPrevented && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey)
-      sections[links.indexOf(link)].focus({preventScroll:true});
+    if (!link || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const section = sections[links.indexOf(link)];
+    if (event.detail === 0) {
+      section.dataset.chapterFocus = '';
+      section.addEventListener('blur',()=>delete section.dataset.chapterFocus,{once:true});
+    }
+    section.focus({preventScroll:true});
   });
   addEventListener('scroll',schedule,{passive:true});
   addEventListener('pageshow',schedule);

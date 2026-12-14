@@ -48,11 +48,6 @@
 .nv-facts { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.25rem; padding-block: 1.65rem; }
 .nv-facts dt { color: var(--nv-muted); font-size: .8rem; }
 .nv-facts dd { margin: .3rem 0 0; font-weight: 600; }
-.nv-index {
-  display: flex; flex-wrap: wrap; gap: .2rem 1.55rem; border-block: 1px solid var(--nv-rule);
-}
-.nv-index a { display: inline-flex; align-items: center; min-height: 48px; color: var(--nv-dark); font-size: .875rem; }
-.nv-index a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .nv-section { padding-block: clamp(3.7rem, 8vw, 8rem); }
 .nv-heading { max-width: 52rem; }
 .nv-page .nv-heading h2 {
@@ -113,7 +108,6 @@
   .nv-cover-mobile { width: 27%; inset-inline-end: 4%; box-shadow: 0 8px 15px #091f1780; border-radius: .4rem; }
   .nv-facts, .nv-mobile-study { grid-template-columns: 1fr; }
   .nv-facts { gap: .85rem; }
-  .nv-index { column-gap: 1.1rem; }
   .nv-steps, .nv-page .nv-metrics { grid-template-columns: 1fr 1fr; }
   .nv-mobile-study h3 { max-width: none; }
   .nv-work-copy { order: -1; }

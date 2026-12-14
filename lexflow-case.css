@@ -40,10 +40,6 @@ a{color:inherit;text-underline-offset:.25em}
 .facts{display:grid;grid-template-columns:.7fr .75fr 1.55fr 1.1fr;gap:16px 22px;margin:0;padding:17px 0}
 .facts dt,.annotations dt{font-size:.8rem;font-weight:740;color:var(--green)}
 .facts dd{margin:3px 0 0;line-height:1.45}
-.chapter-strip{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
-.chapters{display:flex;align-items:center;gap:clamp(17px,3vw,44px);min-height:52px}
-.chapters a{display:inline-flex;align-items:center;min-height:49px;text-decoration:none;font-size:.89rem;color:var(--muted)}
-.chapters a[aria-current="location"],.chapters a:hover{color:var(--green);text-decoration:underline;text-decoration-thickness:2px}
 section[id]{scroll-margin-top:53px}
 .section{padding-block:clamp(60px,8.2vw,120px)}
 .section-head{margin:0 0 clamp(30px,4.3vw,60px);max-width:880px}
@@ -125,7 +121,6 @@ section[id]{scroll-margin-top:53px}
  .hero-art{aspect-ratio:1.27}.hero-art-title,.hero-art-caption{font-size:.64rem;bottom:7px}
  .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
  .facts dd{font-size:.9rem}
- .chapter-strip{position:static}.chapters{flex-wrap:wrap;gap:0 13px;min-height:43px}.chapters a{min-height:42px;font-size:.81rem}
  section[id]{scroll-margin-top:10px}
  .section{padding-block:48px}.section-head{margin-bottom:24px}
  .perspectives,.wrap-up,.learning{grid-template-columns:1fr;gap:21px}.perspectives{padding-block:15px}

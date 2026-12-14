@@ -88,12 +88,10 @@
 .map-cell small { display:block;color:var(--muted);font-size:.72rem; }
 .map-cell strong { display:block;line-height:1.28; }
 .map-cell:empty::before { content:""; display:block;width:22px;height:1px;background:#a2b3a4;margin-top:11px; }
-.map-switch { padding:12px 0;border-top:1px solid #9aaf9e; }
 .sub-controls { display:flex;gap:6px;flex-wrap:wrap; }
 .sub-controls button { min-height:42px;padding:4px 10px;border:1px solid #91aa97;background:#f6f6ec;color:var(--green);font-size:.82rem;font-weight:680;text-align:left; }
 .sub-controls button:hover { background:#d8e6d7; }
 .sub-controls button[aria-pressed=true] { background:#244c37;border-color:#244c37;color:white; }
-.map-notes p { margin:8px 0 0;color:var(--green);font-size:.87rem;max-width:72ch; }
 
 .v2 .ui-spread { grid-template-columns:minmax(0,.78fr) minmax(0,1.15fr) minmax(0,1.15fr);gap:clamp(13px,3vw,42px); }
 .v2 .ui-spread>.screen:first-child { margin-top:clamp(24px,6.3vw,93px); }
