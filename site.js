@@ -385,3 +385,26 @@ if (guide) {
     toggle.focus();
   });
 }
+
+// Keep the printed Work index aligned with the project in the reading area.
+(() => {
+  const entries = Array.from(document.querySelectorAll('.work-project-index a[href^="#"]'),
+    link => [link, document.getElementById(link.hash.slice(1))]).filter(([, section]) => section);
+  if (!entries.length) return;
+  let current, pending;
+  function update() {
+    pending = false;
+    const [next] = entries.filter(([, section]) => section.getBoundingClientRect().top <= innerHeight * .42).pop() || [];
+    if (next === current) return;
+    current?.removeAttribute('aria-current');
+    next?.setAttribute('aria-current', 'location');
+    current = next;
+  }
+  function schedule() {
+    if (!pending) requestAnimationFrame(update);
+    pending = true;
+  }
+  addEventListener('scroll', schedule, {passive:true});
+  addEventListener('resize', schedule);
+  update();
+})();

@@ -1,11 +1,13 @@
 // One inspection surface. Links still lead straight to the originals without JS.
 (() => {
   if (!window.HTMLDialogElement?.prototype.showModal) return;
-  const selector = 'a[data-view], a[data-enlarge], a[data-nv-image], .rosa figure a[href$=".png"]';
-  const setSelector = '[data-gallery], .card-spread, .ui-spread, .nv-journey, .nv-phones, .nv-cover, .nv-compare, .v4-grid';
+  const selector = 'a[data-art], a[data-view], a[data-enlarge], a[data-nv-image], .rosa figure a[href$=".png"]';
+  const setSelector = '.about-process-gallery, [data-gallery], .card-spread, .ui-spread, .nv-journey, .nv-phones, .nv-cover, .nv-compare, .v4-grid';
   const words = (en, zh) => document.documentElement.lang.startsWith('zh') ? zh : en;
   // Editorial labels are separate from the descriptive alt text in each case.
   const labels = {
+    'footwear-sketch.webp': ['Outdoor footwear','户外鞋草图'],
+    'sensory-garden-sketch.webp': ['Sensory garden','感官花园平面草图'],
     'clue.png': ['Missing footage','缺失的录像','CLUE · 08:30 – 09:00','线索卡 · 08:30 – 09:00'],
     'evidence.png': ['Two timestamps','两个时间点','EVIDENCE · 19:30 / 20:15','证据卡 · 19:30 / 20:15'],
     'home.png': ['LawPath','LawPath'],
@@ -124,7 +126,7 @@
       const group=link.closest(setSelector);
       links=link.matches('.cover-card') ? [...document.querySelectorAll('.cover-card')] :
         group ? [...group.querySelectorAll(selector)] : [link];
-      get('.rd-project').textContent=document.querySelector('main h1').textContent.trim();
+      get('.rd-project').textContent=link.hasAttribute('data-art') ? words('Sketchbook','手绘作品') : document.querySelector('main h1').textContent.trim();
       label(close,'Close image','关闭图片');
       label(prev,'Previous image','上一张');
       label(next,'Next image','下一张');

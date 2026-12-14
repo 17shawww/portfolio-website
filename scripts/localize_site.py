@@ -86,7 +86,7 @@ class LocalizedPage(HTMLParser):
                 self.parts.append('<link rel="alternate" hreflang="'+('zh-Hans' if lang=='zh' else 'en')+'" href="'+ORIGIN+route(self.page,lang)+'">')
             self.parts.append('<link rel="alternate" hreflang="x-default" href="'+ORIGIN+route(self.page,'en')+'"><meta property="og:locale" content="'+('zh_CN' if self.lang=='zh' else 'en_US')+'"><link rel="stylesheet" href="/localization.css?v='+self.versions['localization.css']+'">')
             self.parts.append(f'<link rel="stylesheet" href="/archive.css?v={self.versions["archive.css"]}">')
-            if self.page in ('lexflow.html', 'wuhan-marine-machinery.html', 'navigate360.html', 'chakra.html'):
+            if self.page in ('lexflow.html', 'wuhan-marine-machinery.html', 'navigate360.html', 'chakra.html', 'about.html'):
                 self.parts.append(f'<link rel="stylesheet" href="/reader.css?v={self.versions["reader.css"]}"><script defer src="/reader.js?v={self.versions["reader.js"]}"></script>')
             if self.page == 'work.html':
                 self.parts.append(f'<script src="/coming-soon.js?v={self.versions["coming-soon.js"]}" defer></script>')
