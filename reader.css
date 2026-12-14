@@ -44,3 +44,4 @@ dialog[data-reader] :focus-visible{outline:3px solid #ffce74;outline-offset:2px}
  dialog[data-reader] .rd-close{top:4px}
  dialog[data-reader]{padding-block:8px}
 }
+.rd-position {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

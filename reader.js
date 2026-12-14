@@ -54,7 +54,7 @@
         <div class="rd-project"></div>
         <h2 id="reader-title"></h2>
         <div class="rd-note"></div>
-        <div class="rd-count"></div>
+        <div class="rd-count"></div><span class="rd-position"></span>
       </div>
       <div class="rd-tools">
         <button class="rd-prev">←</button><button class="rd-next">→</button>
@@ -93,9 +93,18 @@
     index = (n+links.length)%links.length;
     const link = links[index], file = link.pathname.split('/').pop();
     const [en,zh,sub,cn]=labels[file];
+    // One history entry per visit. The opener remains the return focus target.
+    if (dialog.open && tracked) {
+      try {
+        history.replaceState({...history.state, portfolioSlide:index}, '');
+      } catch { /* Allow paging even when history updates are throttled. */ }
+    }
     title.textContent = words(en,zh);
     get('.rd-note').textContent = words(sub,cn)||'';
     get('.rd-count').textContent = links.length>1 ? String(index+1).padStart(2,'0')+' / '+String(links.length).padStart(2,'0') : '';
+    get('.rd-count').setAttribute('aria-hidden','true');
+    get('.rd-position').textContent = links.length>1 ? words(
+      'Image '+(index+1)+' of '+links.length, '第 '+(index+1)+' 张，共 '+links.length+' 张') : '';
     next.hidden = prev.hidden = links.length<2;
     original.href = link.href;
     notice.textContent = '';
@@ -118,7 +127,7 @@
     image.src = link.href;
   }
   const sources = [...document.querySelectorAll(selector)].filter(link => labels[link.pathname.split('/').pop()]);
-  function enter(link) {
+  function enter(link, slide) {
     trigger=link;
     y=scrollY;
     const group=link.closest(setSelector);
@@ -130,7 +139,7 @@
     label(next,'Next image','下一张');
     label(original,'Open original in new tab','在新标签页查看原图');
     label(stage,'Image detail','图片细节');
-    show(links.indexOf(link));
+    show(links[slide] ? slide : links.indexOf(link));
     dialog.showModal();
   }
   sources.forEach((link, id) => {
@@ -140,7 +149,7 @@
       enter(link);
       tracked=false;
       try {
-        history.pushState({...history.state, portfolioDetail:id+1},'');
+        history.pushState({...history.state, portfolioDetail:id+1, portfolioSlide:index},'');
         tracked=true;
       } catch { /* The close button works even if history is unavailable. */ }
     });
@@ -155,7 +164,7 @@
     const source = sources[event.state?.portfolioDetail - 1];
     tracked = Boolean(source);
     if (dialog.open) dialog.close();
-    if (source && source.getClientRects().length) enter(source);
+    if (source && source.getClientRects().length) enter(source, event.state.portfolioSlide);
   });
   dialog.addEventListener('cancel',e=>{e.preventDefault();leave()});
   dialog.addEventListener('close',()=>{
@@ -176,17 +185,24 @@
       show(index+(e.key==='ArrowRight'?1:-1));
     }
   });
-  let start, swiped;
-  stage.addEventListener('pointerdown',e=>{swiped=false; start=e.isPrimary && !enlarged ? e.clientX : null});
+  let start, dragged;
+  stage.addEventListener('pointerdown',e=>{
+    dragged=false;
+    start=e.isPrimary && !enlarged && e.button===0 ? e : null;
+  });
   stage.addEventListener('pointerup',e=>{
-    if(start==null || Math.abs(e.clientX-start)<56 || links.length<2)return;
-    swiped=true;
-    show(index+(start>e.clientX?1:-1));
+    const from=start;
     start=null;
+    if (!from || from.pointerId!==e.pointerId || enlarged) return;
+    const dx=e.clientX-from.clientX, dy=e.clientY-from.clientY;
+    dragged=Math.hypot(dx,dy)>12;
+    if (links.length>1 && Math.abs(dx)>=56 && Math.abs(dx)>1.4*Math.abs(dy)) {
+      show(index+(dx<0 ? 1 : -1));
+    }
   });
   stage.addEventListener('pointercancel',()=>{start=null});
   dialog.addEventListener('click',e=>{
-    if(swiped && stage.contains(e.target)){swiped=false;return}
+    if(dragged && stage.contains(e.target)){dragged=false;return}
     if(e.target===photo && !zoom.disabled)scale(!enlarged,e);
     else if(e.target===dialog || e.target===stage)leave();
   });
