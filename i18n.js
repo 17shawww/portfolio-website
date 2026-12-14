@@ -66,7 +66,7 @@
     return canonical(value);
   }
   function text(node) {
-    if (node.parentElement?.closest('script,style,noscript,[data-signature-glyph],.signature-char')) return;
+    if (node.parentElement?.closest('[data-reader],script,style,noscript,[data-signature-glyph],.signature-char')) return;
     const raw=node.nodeValue, normalized=normalize(raw);
     if (!normalized || node.parentElement?.getAttribute('href') === 'mailto:'+normalized) return;
     let record=originals.get(node);
@@ -77,7 +77,7 @@
     originals.set(node,record);
   }
   function element(el) {
-    if (!(el instanceof Element)) return;
+    if (!(el instanceof Element) || el.closest('[data-reader]')) return;
     let records=attributes.get(el);if(!records){records={};attributes.set(el,records);}
     const keys=['aria-label','alt','title','data-in','data-out'];
     if(el.matches('meta[name="description"],meta[property="og:title"],meta[property="og:description"],meta[property="og:image:alt"]')) keys.push('content');

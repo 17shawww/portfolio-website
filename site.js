@@ -347,29 +347,6 @@ document.querySelectorAll('a.plate, a.case-related-card').forEach(card => {
   reduced.addEventListener('change', clear);
 })();
 
-// Keep the original file link available if a case image fails in the viewer.
-document.querySelectorAll('dialog[data-image-viewer]').forEach(dialog => {
-  const image = dialog.querySelector('img');
-  const status = dialog.querySelector('[role="status"]');
-  const retry = dialog.querySelector('[data-retry]');
-  const zoom = dialog.querySelector('#zoom');
-  const close = dialog.querySelector('#close, button[type="submit"]');
-  function showFailure(failed) {
-    if (!failed && document.activeElement === retry) close.focus();
-    status.hidden = !failed;
-    retry.hidden = !failed;
-    image.hidden = failed;
-    if (zoom) zoom.disabled = failed;
-  }
-  image.addEventListener('error', () => showFailure(dialog.open));
-  image.addEventListener('load', () => showFailure(false));
-  retry.addEventListener('click', () => {
-    showFailure(false);
-    image.src = image.src;
-  });
-  dialog.addEventListener('close', () => showFailure(false));
-});
-
 // Store the guide on this history entry only, so Back returns to the same shortcuts.
 const guide = document.getElementById('case-guide');
 if (guide) {

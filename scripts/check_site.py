@@ -106,7 +106,7 @@ expected.update(f"assets/chakra/{name}.png" for name in (
     "proposal", "resume", "revision", "unknown", "verified",
 ))
 expected.update({'chakra.css','chakra.js','assets/portfolio/rosa-station.svg'})
-expected.update({'navigate360.css', 'navigate360.js', 'portfolio-polish.css'})
+expected.update({'archive.css', 'reader.css', 'reader.js', 'navigate360.css', 'navigate360.js', 'portfolio-polish.css'})
 expected.update('assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard'))
 expected.update({'lexflow.css','lexflow-case.css','lexflow-editorial.css','lexflow-case.js'})
 expected.update('assets/lexflow/web/'+name+ext for name in ('home', 'intake', 'recommendation', 'clue', 'evidence') for ext in (".png", ".webp"))

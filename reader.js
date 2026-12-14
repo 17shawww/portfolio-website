@@ -1,0 +1,180 @@
+// One inspection surface. Links still lead straight to the originals without JS.
+(() => {
+  if (!window.HTMLDialogElement?.prototype.showModal) return;
+  const selector = 'a[data-view], a[data-enlarge], a[data-nv-image], .rosa figure a[href$=".png"]';
+  const setSelector = '[data-gallery], .card-spread, .ui-spread, .nv-journey, .nv-phones, .nv-cover, .nv-compare, .v4-grid';
+  const words = (en, zh) => document.documentElement.lang.startsWith('zh') ? zh : en;
+  // Editorial labels are separate from the descriptive alt text in each case.
+  const labels = {
+    'clue.png': ['Missing footage','缺失的录像','CLUE · 08:30 – 09:00','线索卡 · 08:30 – 09:00'],
+    'evidence.png': ['Two timestamps','两个时间点','EVIDENCE · 19:30 / 20:15','证据卡 · 19:30 / 20:15'],
+    'home.png': ['LawPath','LawPath'],
+    'intake.png': ['The case brief','案情摘要'],
+    'recommendation.png': ['Why this match?','为何推荐这位律师？','LawPath · Consultation','LawPath · 法律咨询'],
+    'r6-workbench-task-overview.png': ['Task overview','任务概览','Workbench · Mock data','工作台 · 模拟数据'],
+    'r6-message-task.png': ['Deadline & status','期限与状态','Task detail · Mock data','任务详情 · 模拟数据'],
+    'original-workbench.jpg': ['Original Workbench','原版工作台'],
+    'original-messages.jpg': ['Original messages','原版消息中心'],
+    'exploration-04.png': ['Early exploration','早期探索'],
+    'r6-messages.png': ['Business groups','业务分组'],
+    'r6-message-inbox.png': ['Pending tasks','待办任务'],
+    'r6-safety-rectification.png': ['Hazard rectification','隐患整改'],
+    'figma-library-overview.png': ['Design library','设计组件库'],
+    'research-affinity.jpg': ['Affinity notes','亲和图笔记'],
+    'ued.jpg': ['Screen decisions','界面决策'],
+    'success-storyboard.jpg': ['Booking storyboard','预约成功故事板'],
+    'confirmation-sketch.jpg': ['Confirmation sketch','确认页草图'],
+    'confirmation-detail.jpg': ['Next steps','后续提示'],
+    'home.jpg': ['Start booking','开始预约'],
+    'goal.jpg': ['Advising goals','咨询目标'],
+    'advisor.jpg': ['Advisor & time','顾问与时间'],
+    'confirm.jpg': ['Booking confirmed','预约成功'],
+    'mobile-goal.jpg': ['Mobile goals','移动端目标选择'],
+    'mobile-confirm.jpg': ['Mobile confirmation','移动端确认页'],
+    'desk.png': ['V4 workstation','V4 工作台'],
+    'approach.png': ['Team process','团队流程'],
+    'map.png': ['Concept map','概念图'],
+    'framework.png': ['Interaction framework','交互框架'],
+    'hold.png': ['Hold the proposal','暂停提案'],
+    'resume.png': ['Resume v1','继续审核 v1'],
+    'proposal.png': ['The original proposal','初始提案'],
+    'revision.png': ['The revised note','修订后的备注'],
+    'unknown.png': ['Outcome unknown','结果未知'],
+    'verified.png': ['Note added','备注已添加']
+  };
+  const dialog = document.createElement('dialog');
+  dialog.dataset.reader = '';
+  dialog.setAttribute('aria-labelledby','reader-title');
+  dialog.innerHTML = `
+    <button class="rd-close" autofocus><span aria-hidden="true">×</span></button>
+    <div class="rd-copy">
+      <div class="rd-info" role="status" aria-atomic="true">
+        <div class="rd-project"></div>
+        <h2 id="reader-title"></h2>
+        <div class="rd-note"></div>
+        <div class="rd-count"></div>
+      </div>
+      <div class="rd-tools">
+        <button class="rd-prev">←</button><button class="rd-next">→</button>
+        <button class="rd-zoom">+</button><a class="rd-original" target="_blank" rel="noopener noreferrer">↗</a>
+      </div>
+    </div>
+    <div class="rd-stage" tabindex="0" role="region"><img alt=""><span role="alert"></span></div>`;
+  document.body.append(dialog);
+  const get = s => dialog.querySelector(s);
+  const close = get('.rd-close'), prev = get('.rd-prev'), next = get('.rd-next');
+  const stage = get('.rd-stage'), zoom = get('.rd-zoom'), original = get('a');
+  const title = get('h2'), notice = get('[role=alert]');
+  const label = (el, en, zh) => {
+    el.title = words(en,zh);
+    el.setAttribute('aria-label', el.title);
+  };
+  let links, index, trigger, y, photo, enlarged, tracked;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  function scale(active, event) {
+    const box = photo.getBoundingClientRect();
+    const x = event ? (event.clientX-box.x)/box.width : .5;
+    const top = event ? (event.clientY-box.y)/box.height : 0;
+    enlarged = active;
+    zoom.textContent = active ? '−' : '+';
+    label(zoom, ...(active ? ['Fit image','适应窗口'] : ['Zoom in','放大']));
+    stage.classList.toggle('rd-large', active);
+    photo.style.width = active ? Math.max(box.width*2,Math.min(photo.naturalWidth,stage.clientWidth))+'px' : '';
+    if (!active) return;
+    const updated = photo.getBoundingClientRect();
+    const card = /\/(clue|evidence)\.png$/.test(photo.src);
+    stage.scrollTo({left:x*updated.width-stage.clientWidth/2,
+      top:event ? top*updated.height-stage.clientHeight/2 : card ? updated.height : 0,behavior:'instant'});
+    stage.focus({preventScroll:true});
+  }
+  function show(n) {
+    index = (n+links.length)%links.length;
+    const link = links[index], file = link.pathname.split('/').pop();
+    const [en,zh,sub,cn]=labels[file];
+    title.textContent = words(en,zh);
+    get('.rd-note').textContent = words(sub,cn)||'';
+    get('.rd-count').textContent = links.length>1 ? String(index+1).padStart(2,'0')+' / '+String(links.length).padStart(2,'0') : '';
+    next.hidden = prev.hidden = links.length<2;
+    original.href = link.href;
+    notice.textContent = '';
+    const image = new Image();
+    image.alt = link.querySelector('img')?.alt || title.textContent;
+    get('img').replaceWith(image);
+    photo = image;
+    scale(false);
+    zoom.disabled = true;
+    image.onload = () => {
+      if (image!==photo) return;
+      zoom.disabled = false;
+      if (!motion.matches) image.animate([{opacity:.3,transform:'scale(.975)'},{opacity:1,transform:'none'}],{duration:190,easing:'ease-out'});
+    };
+    image.onerror = () => {
+      if (image!==photo) return;
+      image.hidden = true;
+      notice.textContent = words('Image unavailable. Use ↗ to open the original.','图片未载入。可用 ↗ 查看原图。');
+    };
+    image.src = link.href;
+  }
+  document.querySelectorAll(selector).forEach(link => {
+    link.addEventListener('click',e=>{
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || e.button || !labels[link.pathname.split('/').pop()]) return;
+      e.preventDefault();
+      trigger=link;
+      y=scrollY;
+      const group=link.closest(setSelector);
+      links=link.matches('.cover-card') ? [...document.querySelectorAll('.cover-card')] :
+        group ? [...group.querySelectorAll(selector)] : [link];
+      get('.rd-project').textContent=document.querySelector('main h1').textContent.trim();
+      label(close,'Close image','关闭图片');
+      label(prev,'Previous image','上一张');
+      label(next,'Next image','下一张');
+      label(original,'Open original in new tab','在新标签页查看原图');
+      label(stage,'Image detail','图片细节');
+      show(links.indexOf(link));
+      dialog.showModal();
+      tracked=false;
+      try {
+        history.pushState({...history.state, portfolioDetail:true},'');
+        tracked=true;
+      } catch { /* The close button works even if history is unavailable. */ }
+    });
+  });
+  function leave() {
+    if (!dialog.open) return;
+    dialog.close();
+    if (tracked && history.state?.portfolioDetail) history.back();
+    tracked=false;
+  }
+  window.addEventListener('popstate',()=>{tracked=false; if(dialog.open) dialog.close()});
+  dialog.addEventListener('cancel',e=>{e.preventDefault();leave()});
+  dialog.addEventListener('close',()=>{
+    if(dialog.open) return;
+    photo=null;
+    get('img').replaceWith(new Image());
+    trigger?.focus({preventScroll:true});
+    window.scrollTo({top:y,behavior:'instant'});
+  });
+  close.onclick=leave;
+  prev.onclick=()=>show(index-1);
+  next.onclick=()=>show(index+1);
+  zoom.onclick=()=>scale(!enlarged);
+  dialog.addEventListener('keydown',e=>{
+    if(enlarged || links.length<2 || e.metaKey || e.altKey || e.ctrlKey) return;
+    if(['ArrowLeft','ArrowRight'].includes(e.key)){
+      e.preventDefault();
+      show(index+(e.key==='ArrowRight'?1:-1));
+    }
+  });
+  let start;
+  stage.addEventListener('pointerdown',e=>{start=e.isPrimary && !enlarged ? e.clientX : null});
+  stage.addEventListener('pointerup',e=>{
+    if(start===null || Math.abs(e.clientX-start)<56 || links.length<2)return;
+    show(index+(start>e.clientX?1:-1));
+    start=null;
+  });
+  stage.addEventListener('pointercancel',()=>{start=null});
+  dialog.addEventListener('click',e=>{
+    if(e.target===photo && !zoom.disabled)scale(!enlarged,e);
+    else if(e.target===dialog || e.target===stage)leave();
+  });
+})();

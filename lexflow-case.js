@@ -1,38 +1,4 @@
 (() => {
-  const viewer = document.getElementById('viewer');
-  const large = document.getElementById('large');
-  const stage = viewer.querySelector('.viewer-stage');
-  const zoom = document.getElementById('zoom');
-  let opener;
-
-  function setZoom(active) {
-    stage.classList.toggle('zoomed',active);
-    const card = opener.matches('.cover-card, .card a');
-    stage.classList.toggle('card-detail', active && card);
-    zoom.textContent = active ? zoom.dataset.out : zoom.dataset.in;
-    // Both printed cards put the case text below the illustration.
-    stage.scrollTo({ left: 0, top: active && card ? stage.scrollHeight : 0, behavior: 'instant' });
-    if (active) stage.focus({preventScroll:true});
-  }
-
-  document.querySelectorAll('[data-view]').forEach(link => {
-    link.addEventListener('click',event => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !viewer.showModal) return;
-      event.preventDefault();
-      opener = link;
-      const image = link.querySelector('img');
-      large.src = link.href;
-      large.alt = image.alt;
-      document.getElementById('viewer-title').textContent = image.alt;
-      document.getElementById('original').href = link.href;
-      viewer.showModal();
-      setZoom(false);
-    });
-  });
-  zoom.addEventListener('click',() => setZoom(!stage.classList.contains('zoomed')));
-  document.getElementById('close').addEventListener('click',() => viewer.close());
-  viewer.addEventListener('close',() => opener?.focus({preventScroll:true}));
-
   function activatePanels(root, buttonSelector, panelSelector, {initial = 0, select, reset = false} = {}) {
     const buttons = [...root.querySelectorAll(buttonSelector)];
     const panels = [...root.querySelectorAll(panelSelector)];
