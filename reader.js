@@ -12,7 +12,7 @@
     'evidence.png': ['Two timestamps','两个时间点','EVIDENCE · 19:30 / 20:15','证据卡 · 19:30 / 20:15'],
     'home.png': ['LawPath','LawPath'],
     'intake.png': ['The case brief','案情摘要'],
-    'recommendation.png': ['Why this match?','为何推荐这位律师？','LawPath · Consultation','LawPath · 法律咨询'],
+    'recommendation.png': ['Why this match?','为什么推荐这位律师？','LawPath · Consultation','LawPath · 法律咨询'],
     'r6-workbench-task-overview.png': ['Task overview','任务概览','Workbench · Mock data','工作台 · 模拟数据'],
     'r6-message-task.png': ['Deadline & status','期限与状态','Task detail · Mock data','任务详情 · 模拟数据'],
     'original-workbench.jpg': ['Original Workbench','原版工作台'],
@@ -23,24 +23,24 @@
     'r6-safety-rectification.png': ['Hazard rectification','隐患整改'],
     'figma-library-overview.png': ['Design library','设计组件库'],
     'research-affinity.jpg': ['Affinity notes','亲和图笔记'],
-    'ued.jpg': ['Screen decisions','界面决策'],
+    'ued.jpg': ['Screen decisions','每一页的设计思路'],
     'success-storyboard.jpg': ['Booking storyboard','预约成功故事板'],
-    'confirmation-detail.jpg': ['Next steps','后续提示'],
+    'confirmation-detail.jpg': ['Next steps','预约后的安排'],
     'home.jpg': ['Start booking','开始预约'],
     'goal.jpg': ['Advising goals','咨询目标'],
     'advisor.jpg': ['Advisor & time','顾问与时间'],
     'confirm.jpg': ['Booking confirmed','预约成功'],
-    'mobile-goal.jpg': ['Mobile goals','移动端目标选择'],
-    'mobile-confirm.jpg': ['Mobile confirmation','移动端确认页'],
-    'desk.png': ['V4 workstation','V4 工作台'],
-    'approach.png': ['Team process','团队流程'],
+    'mobile-goal.jpg': ['Mobile goals','手机端咨询目标'],
+    'mobile-confirm.jpg': ['Mobile confirmation','手机端预约确认页'],
+    'desk.png': ['V4 workstation','V4 工作站'],
+    'approach.png': ['Team process','团队工作流程'],
     'map.png': ['Concept map','概念图'],
     'framework.png': ['Interaction framework','交互框架'],
-    'hold.png': ['Hold the proposal','暂停提案'],
+    'hold.png': ['Hold the proposal','暂停审核'],
     'resume.png': ['Resume v1','继续审核 v1'],
-    'proposal.png': ['The original proposal','初始提案'],
+    'proposal.png': ['The original proposal','最初的建议'],
     'revision.png': ['The revised note','修订后的备注'],
-    'unknown.png': ['Outcome unknown','结果未知'],
+    'unknown.png': ['Outcome unknown','结果待确认'],
     'verified.png': ['Note added','备注已添加']
   };
   const dialog = document.createElement('dialog');
@@ -122,7 +122,7 @@
     image.onerror = () => {
       if (image!==photo) return;
       image.hidden = true;
-      notice.textContent = words('Image unavailable. Use ↗ to open the original.','图片未载入。可用 ↗ 查看原图。');
+      notice.textContent = words('Image unavailable. Use ↗ to open the original.','图片加载失败。点「↗」试试打开原图。');
     };
     image.src = link.href;
   }
