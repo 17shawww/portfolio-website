@@ -3566,7 +3566,7 @@
   },
   "8d68aca755ce": {
     "en": "The app combines production, safety and internal services. I mapped its pages and kept the existing navigation and workflows as I redesigned the path from the Workbench to a pending task.",
-    "zh": "这款应用涵盖船厂的生产、安全和内部服务。我梳理了各个页面，保留原有导航和业务流程，重新设计了员工从工作台找到待办、查看详情的过程。",
+    "zh": "船厂员工用这款应用处理生产、安全和内部服务相关的事务。我逐页梳理了员工从哪里接收任务、去哪里看详情，在不改变业务流程的前提下重新设计了这条路径。",
     "keep": false
   },
   "29ef9b2afe18": {
@@ -4006,7 +4006,7 @@
   },
   "96967c138282": {
     "en": "I started with physical products. At Rutgers, I’m bringing that perspective to digital experiences.",
-    "zh": "我学的是工业设计。现在在罗格斯大学，我把设计实体产品时的思路用在了数字产品上。",
+    "zh": "我从工业设计起步，现在在罗格斯大学研究怎样让手机和电脑上的操作更容易上手。",
     "keep": false
   },
   "e18f37efef7f": {
@@ -4291,7 +4291,7 @@
   },
   "99d651adb74f": {
     "en": "I designed a guided consultation prototype and a physical evidence system for mock-court practice.",
-    "zh": "我设计了手机端咨询原型 LawPath，也把模拟法庭的案情材料做成了可以拿在手里对照的卡牌。",
+    "zh": "我为 LawPath 设计了找律师的手机界面。当事人填完案情，就能看到推荐的律师和推荐理由。模拟法庭用的是另一套材料：我把一桩虚构案件拆成线索卡和证据卡，供参与者在辩论时对照。",
     "keep": false
   },
   "83861d15c76b": {
@@ -4591,7 +4591,7 @@
   },
   "9c57eeea75fe": {
     "en": "Design decision / LawPath",
-    "zh": "咨询原型 / LawPath",
+    "zh": "用 LawPath 找律师",
     "keep": false
   },
   "dcde024da712": {
@@ -4891,7 +4891,7 @@
   },
   "0bb63a69d070": {
     "en": "A consultation prototype and evidence cards for mock trials.",
-    "zh": "法律咨询原型与模拟庭审证据卡。",
+    "zh": "在手机上找律师，用线索卡和证据卡练习模拟庭审。",
     "keep": false
   },
   "55898ede8fa7": {
@@ -5726,7 +5726,7 @@
   },
   "841dfe0196e4": {
     "en": "Make it clear when an advising appointment is booked.",
-    "zh": "让学生一眼就知道有没有约上。",
+    "zh": "约好了，为什么还要反复确认？",
     "keep": false
   },
   "053825e7081b": {
@@ -5791,7 +5791,7 @@
   },
   "5eb858367b8f": {
     "en": "Students booked successfully and still double-checked.",
-    "zh": "预约成功了，学生为什么还要反复确认？",
+    "zh": "六名学生都约上了，哪里还不够清楚？",
     "keep": false
   },
   "8543a93dd518": {
@@ -5886,7 +5886,7 @@
   },
   "142063773e9b": {
     "en": "The team kept the redesign to one task. Students start with what they need, see relevant advisors and times, then get a clear confirmation.",
-    "zh": "我们把这次改版集中在预约这件事上。学生先选需要哪类帮助，再挑顾问和时间，最后核对预约结果。",
+    "zh": "学生先选需要哪类帮助，再挑顾问和时间，最后核对预约结果。",
     "keep": false
   },
   "a5362b493a94": {
@@ -5981,7 +5981,7 @@
   },
   "a7f7d0cb7b5e": {
     "en": "Mean SUS score",
-    "zh": "平均 SUS 得分",
+    "zh": "平均可用性评分（SUS）",
     "keep": false
   },
   "b57bf595ec88": {
@@ -6061,7 +6061,7 @@
   },
   "548271030a70": {
     "en": "Our four-person Rutgers MBS team redesigned the Navigate360 advising appointment flow for MBS students. I led the confirmation experience, from storyboard to prototype.",
-    "zh": "我们四人小组为罗格斯大学 MBS 学生重新设计了 Navigate360 的学业咨询预约流程。我负责预约确认这一步，先画故事板，再做出可操作的原型。",
+    "zh": "我们四人小组为罗格斯大学 MBS 学生重新设计了 Navigate360 的学业咨询预约流程。我负责最后的确认页，从画故事板到做原型，重点是让学生一眼看出有没有约上、约在什么时候。",
     "keep": false
   },
   "f8dd0cccbd9e": {
@@ -6076,7 +6076,7 @@
   },
   "e9a24c797517": {
     "en": "Guessed what institutional labels meant",
-    "zh": "靠猜才明白学校的术语",
+    "zh": "学生看不懂学校的术语，只能猜",
     "keep": false
   },
   "c2c8e6c9228e": {
@@ -6121,7 +6121,7 @@
   },
   "f52c66a2aa6b": {
     "en": "We used User Environment Design to map each decision to a screen. Goal Selection would translate a student’s need into a service category. Confirmation would give them what they needed to finish.",
-    "zh": "我们用用户环境设计图（UED）梳理每一步需要做的决定。学生先选自己想解决的问题，系统据此匹配服务类别。到了确认页，学生需要知道是否约上、接下来要做什么。",
+    "zh": "我们用一张用户环境设计图（UED）梳理了每一步。学生先说自己需要什么帮助，系统再匹配服务类别。到了最后一步，页面要说清楚是否约上、接下来要做什么。",
     "keep": false
   },
   "3536e690fdd3": {
@@ -6346,7 +6346,7 @@
   },
   "7edc52e4cfc2": {
     "en": "participants hesitated between similar goals",
-    "zh": "人在几个相似的目标之间犹豫",
+    "zh": "人在几个相似的咨询选项之间犹豫",
     "keep": false
   },
   "4c802faecbd5": {
@@ -6386,7 +6386,7 @@
   },
   "d3c735535b12": {
     "en": "View selected work",
-    "zh": "看精选作品",
+    "zh": "查看作品",
     "keep": false
   },
   "a9383eed4ccb": {
@@ -6401,7 +6401,7 @@
   },
   "90dcd38c0243": {
     "en": "How the Workbench balances two jobs",
-    "zh": "工作台既要找业务，也要查待办",
+    "zh": "在工作台上，既能找业务，也能查待办",
     "keep": false
   },
   "35902cbd6292": {
@@ -6446,7 +6446,7 @@
   },
   "71bbdaa1dc50": {
     "en": "A booking prototype for Rutgers students, from goal to confirmation.",
-    "zh": "罗格斯大学学业咨询预约原型，涵盖选择咨询目标到确认预约的全过程。",
+    "zh": "罗格斯大学学业咨询预约原型，从选择咨询内容到确认预约。",
     "keep": false
   },
   "9c5960b11aed": {
@@ -6497,8 +6497,8 @@
   "246b3755b751": {"en": "I map the task, sketch a few options and test the flow in a prototype.", "zh": "我先理清任务步骤，画出几种方案，再做成原型，看看操作起来是否顺手。", "keep": false},
   "02e80cd53f29": {"en": "Workbench with shortcuts for crane reporting, inspections and safety", "zh": "工作台上的起重报工、报检报工与安全生产入口", "keep": false},
   "1072af1e82bb": {"en": "I prototyped a Workbench panel that shows shipyard staff how many tasks are pending.", "zh": "我为船厂 App 的工作台设计了任务面板原型，员工展开面板就能看到待办数量。", "keep": false},
-  "54f97efeaec9": {"en": "I designed a legal consultation prototype and evidence cards for mock trials.", "zh": "我设计了法律咨询原型，也为模拟法庭设计了一套实体证据卡。", "keep": false},
-  "80483fc17c0a": {"en": "I led the design of the confirmation step in our team’s advising appointment prototype.", "zh": "我们为罗格斯大学的学生设计了学业咨询预约原型。我主导了预约确认这一步的设计。", "keep": false},
+  "54f97efeaec9": {"en": "I designed a legal consultation prototype and evidence cards for mock trials.", "zh": "我设计了找律师的手机界面。填完案情，就能看到推荐哪位律师、为什么推荐。我还做了线索卡和证据卡，供模拟法庭的参与者核对案情。", "keep": false},
+  "80483fc17c0a": {"en": "I led the design of the confirmation step in our team’s advising appointment prototype.", "zh": "有的学生约好了学业咨询，却不确定预约是否成功。在团队设计的原型里，我负责确认页，把预约结果、时间和后续安排放在一起。", "keep": false},
   "3c64fa7544a6": {"en": "Jump to the Wuhan Marine Machinery summary", "zh": "跳至武汉船机项目简介", "keep": false},
   "3d6da236b846": {"en": "Jump to the LexFlow summary", "zh": "跳至 LexFlow 项目简介", "keep": false},
   "7a363f31c8e2": {"en": "Jump to the Navigate360 summary", "zh": "跳至 Navigate360 项目简介", "keep": false},
@@ -6541,28 +6541,28 @@
   "1bd2a018ba40": {"en": "Sketch options", "zh": "画出不同方案", "keep": false},
   "d23097f37ed8": {"en": "Explore several directions before committing to one.", "zh": "把几种想法画出来，再决定哪一种值得往下做。", "keep": false},
   "69052d634d0e": {"en": "Test the flow", "zh": "检验操作流程", "keep": false},
-  "ef4074af61c5": {"en": "Use a working prototype to check navigation and form rules.", "zh": "试着走一遍原型，检查页面跳转和表单校验。", "keep": false},
+  "ef4074af61c5": {"en": "Use a working prototype to check navigation and form rules.", "zh": "我会自己试一遍原型，看看能不能找到下一步，漏填信息时有没有提示。", "keep": false},
   "92452b095995": {"en": "Rutgers course · Team project", "zh": "罗格斯大学课程 · 团队项目", "keep": false},
-  "f881bbcd414a": {"en": "I led the design of the appointment confirmation screen.", "zh": "我负责预约确认页的设计。", "keep": false},
+  "f881bbcd414a": {"en": "I led the design of the appointment confirmation screen.", "zh": "我设计了预约确认页，让学生可以核对时间，把预约加到日历里。", "keep": false},
   "246516ea3fe0": {"en": "Summer 2026 · UX/UI internship", "zh": "2026 年夏季 · UX/UI 实习", "keep": false},
-  "d913c0d4d98e": {"en": "I mapped the app and prototyped a task panel for the Workbench.", "zh": "我梳理了应用的页面结构，做了工作台待办面板的原型。", "keep": false},
+  "d913c0d4d98e": {"en": "I mapped the app and prototyped a task panel for the Workbench.", "zh": "我梳理了应用里的业务入口，做了一个打开工作台就能查看待办的原型。", "keep": false},
   "e8ab24851a2d": {"en": "Independent concept", "zh": "个人概念项目", "keep": false},
-  "1c7556249285": {"en": "I designed a consultation prototype and physical cards for mock trials.", "zh": "我设计了法律咨询原型和模拟法庭用的实体卡牌。", "keep": false},
+  "1c7556249285": {"en": "I designed a consultation prototype and physical cards for mock trials.", "zh": "我设计了找律师的手机界面，还做了模拟法庭用的线索卡和证据卡。", "keep": false},
   "bd208fed30e2": {"en": "From industrial design to digital products.", "zh": "从工业设计到数字产品。", "keep": false},
   "5055c5d5738c": {"en": "I studied industrial design at Fuzhou University. At Rutgers University, I’m pursuing a Master of Business & Science in User Experience Design.", "zh": "我在福州大学学的是工业设计，目前在罗格斯大学攻读商业与科学硕士学位，方向是用户体验设计。", "keep": false},
   "d1071a2f22ed": {"en": "Yixiao Peng, UX and product designer, with his ink portrait", "zh": "Yixiao Peng 的署名和水墨人物肖像", "keep": false},
   "0ce5e0f778ee": {"en": "Explore Yixiao Peng’s enterprise app redesign, legal service concept and student booking prototype.", "zh": "查看 Yixiao Peng 的企业应用改版、法律服务概念设计与学生预约原型。", "keep": false},
   "d2331c07834c": {"en": "Workbench shortcuts, a LexFlow clue card and a Navigate360 booking confirmation", "zh": "工作台快捷入口、LexFlow 线索卡和 Navigate360 预约确认页", "keep": false},
-  "a46e2bac72e6": {"en": "During a UX/UI internship, Yixiao Peng mapped the enterprise app and prototyped a task panel for the Workbench.", "zh": "在武汉船机实习期间，Yixiao Peng 梳理了企业应用的页面结构，设计了工作台待办面板原型。", "keep": false},
+  "a46e2bac72e6": {"en": "During a UX/UI internship, Yixiao Peng mapped the enterprise app and prototyped a task panel for the Workbench.", "zh": "在武汉船机实习期间，Yixiao Peng 梳理了应用里的业务入口，用模拟数据做了一个在工作台查看待办的原型。", "keep": false},
   "b8947396ec7e": {"en": "Business shortcuts in the original Workbench and the r6 design", "zh": "原工作台与 r6 设计稿中的业务快捷入口", "keep": false},
-  "f9ab1e89ac2b": {"en": "Yixiao Peng’s independent legal service concept pairs a consultation prototype with physical cards for mock trials.", "zh": "LexFlow 是 Yixiao Peng 的个人法律服务设计项目，包括法律咨询原型和模拟法庭用的实体卡牌。", "keep": false},
+  "f9ab1e89ac2b": {"en": "Yixiao Peng’s independent legal service concept pairs a consultation prototype with physical cards for mock trials.", "zh": "LexFlow 是 Yixiao Peng 的个人设计项目。他为找律师的人设计了手机界面，也为模拟法庭设计了线索卡和证据卡。", "keep": false},
   "653ad03c52ac": {"en": "Orange Clue and blue Evidence cards from the LexFlow mock trial", "zh": "LexFlow 模拟法庭的橙色线索卡与蓝色证据卡", "keep": false},
   "7bd9abfdc238": {"en": "Appointment confirmed message in the Navigate360 team prototype", "zh": "Navigate360 团队原型中的预约成功提示", "keep": false},
   "ca29353956d8": {"en": "Workbench prototype with a pending task count above business shortcuts", "zh": "工作台原型在业务快捷入口上方显示待办数量", "keep": false},
   "ea74b2d04b89": {"en": "Pending reports in the business inbox", "zh": "业务收件箱里的待办报工单", "keep": false},
   "331551b0de41": {"en": "Pending", "zh": "待办", "keep": false},
-  "0677113f7759": {"en": "I mapped the app and prototyped a Workbench task panel with mock data.", "zh": "我梳理了企业应用的页面结构，用模拟数据做了工作台上的待办面板原型。", "keep": false},
-  "88ce4b417594": {"en": "My prototype shows pending tasks on the Workbench and keeps navigation grouped by business area.", "zh": "我在工作台原型里加了待办概览，保留了原来按业务分类的导航。", "keep": false},
+  "0677113f7759": {"en": "I mapped the app and prototyped a Workbench task panel with mock data.", "zh": "原来，员工得先找到对应的业务系统，才能查看待办。我用模拟数据做了一个原型，把待办数量和入口直接放在工作台上。", "keep": false},
+  "88ce4b417594": {"en": "My prototype shows pending tasks on the Workbench and keeps navigation grouped by business area.", "zh": "原来，员工得先选业务系统，才能看到待办。我在原型里保留了原有的业务入口，在上方加了一栏，点开就能看待办。", "keep": false},
   "0e9cb608e6af": {"en": "Original vs. redesign", "zh": "对比改版前后", "keep": false},
   "d414df45733a": {"en": "Task panel · Mock data", "zh": "任务面板 · 模拟数据", "keep": false},
   "9c9a3c23f692": {"en": "Enlarge Workbench prototype with mock data", "zh": "放大工作台原型（模拟数据）", "keep": false},
@@ -6572,7 +6572,7 @@
   "81d618bb3e8e": {"en": "Interaction rules", "zh": "交互规则", "keep": false},
   "a6db007b6f13": {"en": "Review a draft", "zh": "审核草稿", "keep": false},
   "72e11fadaff7": {"en": "What to test", "zh": "待验证的问题", "keep": false},
-  "bdc2e7cec0b8": {"en": "My Adaptive Interaction Framework for ROSA® keeps the same decision in view when people switch inputs.", "zh": "我为 ROSA® 设计了自适应交互框架。即使换了输入方式，也能接着审核同一项 AI 操作。", "keep": false},
+  "bdc2e7cec0b8": {"en": "My Adaptive Interaction Framework for ROSA® keeps the same decision in view when people switch inputs.", "zh": "在我为 ROSA® 设计的演示里，员工可以先核对任务记录，再决定是否批准 AI 的修改建议。换一种操作方式也能接着审核。", "keep": false},
   "b070a7189231": {"en": "Chakra Solutions · Adaptive Interaction Framework — Yixiao Peng", "zh": "Chakra Solutions · 自适应交互框架 — Yixiao Peng", "keep": false},
   "2c4390730ef4": {"en": "Case sections", "zh": "案例章节", "keep": false},
   "31df66dc9f06": {"en": "Controller", "zh": "控制器", "keep": false},
@@ -6610,7 +6610,7 @@
   "5634f9a672f0": {"en": "Who gets the final say?", "zh": "谁来做最后的决定？", "keep": false},
   "0e2c6ec48fb0": {"en": "The draft promises Friday, but the record only confirms approval. Ask for a revision before sending.", "zh": "草稿承诺周五送达，订单却只确认了换货申请。发送前需要修改。", "keep": false},
   "f190a38b748a": {"en": "Explore the framework", "zh": "查看交互框架", "keep": false},
-  "96678a6e6e05": {"en": "Explore Yixiao Peng’s work in enterprise UX, legal services, student advising and human review of AI actions.", "zh": "Yixiao Peng 的四个设计项目涉及企业应用、法律服务、学业咨询预约和 AI 操作审核。", "keep": false},
+  "96678a6e6e05": {"en": "Explore Yixiao Peng’s work in enterprise UX, legal services, student advising and human review of AI actions.", "zh": "Yixiao Peng 的四个设计项目，分别关注船厂员工怎么找待办、员工怎么审核 AI 的建议、当事人怎么找律师，以及学生怎么确认预约。", "keep": false},
   "30eb4cd54475": {"en": "Review a reply", "zh": "审核回复", "keep": false},
   "6a1b2e6ce6c0": {"en": "Compare the AI draft with Sam’s order.", "zh": "对照 Sam 的订单检查 AI 草稿。", "keep": false},
   "c3cc465c68cf": {"en": "Fictional demo. Inputs are simulated. Nothing is sent.", "zh": "虚构示例，模拟输入，不会实际发送。", "keep": false},
@@ -6675,7 +6675,7 @@
   "84bdae831c9a": {"en": "The status check used the original request, so no second copy was sent.", "zh": "这里只查询了原来的请求，没有再发一封邮件。", "keep": false},
   "44d2b3e58308": {"en": "3D walkthrough", "zh": "3D 演示步骤", "keep": false},
   "f202ff5f46fb": {"en": "Simulated workstation for reviewing a shared task.", "zh": "在模拟工作站上审核共享任务的修改建议", "keep": false},
-  "b6f53ce311cc": {"en": "I designed the rules for reviewing an AI action across inputs. In my 3D demo, pause a task update and resume it by typed voice command.", "zh": "我设计了一套审核 AI 操作的规则，切换输入方式也不用从头来。在 3D 演示里，你可以先暂停，再用文字模拟语音指令，接着审核。", "keep": false},
+  "b6f53ce311cc": {"en": "I designed the rules for reviewing an AI action across inputs. In my 3D demo, pause a task update and resume it by typed voice command.", "zh": "AI 建议把任务标为「已完成」，记录却显示「进行中」。在我设计的 3D 演示里，你可以核对记录，再决定是否批准。", "keep": false},
   "fe94fafbb4cc": {"en": "Should AI mark this task complete?", "zh": "AI 说任务完成了，要批准吗？", "keep": false},
   "551732d997ed": {"en": "I designed the Adaptive Interaction Framework for ROSA® and built the 3D demo. Try pausing an AI update when the task log contradicts it.", "zh": "我为 ROSA® 设计了自适应交互框架，并制作了 3D 演示。任务记录和 AI 的提议有矛盾时，试试暂停这次更新。", "keep": false},
   "bdd95bd2f0ac": {"en": "Open 3D demo", "zh": "打开 3D 演示", "keep": false},
@@ -6807,8 +6807,8 @@
   "440c275f358a": {"en": "Enter workstation", "zh": "进入工作站", "keep": false},
   "be6eb1fc3b05": {"en": "Collapse", "zh": "收起", "keep": false},
   "88a3444873af": {"en": "Who decides what AI can change?", "zh": "谁来批准 AI 的建议？", "keep": false},
-  "2133f4dff815": {"en": "We explored a ROSA® controller for workplace accessibility. How would employees check AI suggestions? I designed the Adaptive Interaction Framework to keep that review consistent across inputs.", "zh": "我们最初想为 ROSA® 设计一款无障碍控制器。但员工除了要能操作系统，还得核对 AI 的建议。我设计了自适应交互框架，让员工换了输入方式也能接着审核，自己决定是否批准。", "keep": false},
-  "e6a6dd743a18": {"en": "I built this 3D simulation to show how the framework works when AI suggests closing an unfinished task.", "zh": "在我做的 3D 模拟工作站里，AI 建议关闭一项任务，记录却显示它还在进行。你会怎么处理？", "keep": false},
+  "2133f4dff815": {"en": "We explored a ROSA® controller for workplace accessibility. How would employees check AI suggestions? I designed the Adaptive Interaction Framework to keep that review consistent across inputs.", "zh": "AI 建议把任务标为「已完成」，记录却显示「进行中」。我们原本想为 ROSA® 设计一款无障碍控制器。我更关心的是，员工按下确认键之前，怎么判断 AI 的建议靠不靠谱？我设计的流程让员工先核对记录，必要时要求 AI 修改，再决定是否批准。", "keep": false},
+  "e6a6dd743a18": {"en": "I built this 3D simulation to show how the framework works when AI suggests closing an unfinished task.", "zh": "在这个 3D 演示里，试着只批准添加备注，再查查任务状态有没有变化。", "keep": false},
   "3563270deed3": {"en": "Desktop recommended. Select “Start guided demo”. No microphone needed.", "zh": "建议用电脑打开，点击「Start guided demo」开始。不需要麦克风。", "keep": false},
   "192eb4525aab": {"en": "Framework", "zh": "框架", "keep": false},
   "8e8eb2214b20": {"en": "V4 guide", "zh": "V4 操作步骤", "keep": false},
@@ -6825,12 +6825,12 @@
   "c6f12e2275e1": {"en": "A button press tells me I acted. It can’t tell me what the service did.", "zh": "按键有反馈，只能说明按下了键。服务是否执行仍需核实。", "keep": false},
   "b4914761465c": {"en": "Separate receipt from outcome", "zh": "区分收到请求与执行结果", "keep": false},
   "f0f47349687c": {"en": "I gave the reviewer a way to check the original request when the result was unclear.", "zh": "结果不明时，审核人可以查询原请求，避免重复操作。", "keep": false},
-  "35f9684f1423": {"en": "02 / My framework", "zh": "02 / 我的交互框架", "keep": false},
+  "35f9684f1423": {"en": "02 / My framework", "zh": "02 / 我设计的自适应交互框架", "keep": false},
   "6066b8105059": {"en": "One decision across four inputs", "zh": "换一种方式，接着审核", "keep": false},
-  "1e78227768e2": {"en": "My framework keeps the same task, target, version, evidence and review stage across screen, keyboard, voice and controller. Switching inputs never grants approval.", "zh": "无论用屏幕、键盘、语音还是控制器，审核的都是同一项任务。操作对象、版本、依据和审核进度都会保留。切换输入方式不会自动批准操作。", "keep": false},
-  "97f946a6e249": {"en": "Flexible input", "zh": "灵活输入", "keep": false},
-  "45ffaf793767": {"en": "Human control", "zh": "由人把关", "keep": false},
-  "ccc30952dd41": {"en": "Clear feedback", "zh": "明确反馈", "keep": false},
+  "1e78227768e2": {"en": "My framework keeps the same task, target, version, evidence and review stage across screen, keyboard, voice and controller. Switching inputs never grants approval.", "zh": "用控制器暂停审核，换成键盘也能接着看。我让屏幕、键盘、语音和控制器共用同一份审核记录，保留任务、修改对象、版本、依据和进度。换一种操作方式不会自动批准修改。", "keep": false},
+  "97f946a6e249": {"en": "Flexible input", "zh": "换个方式继续", "keep": false},
+  "45ffaf793767": {"en": "Human control", "zh": "由你决定改什么", "keep": false},
+  "ccc30952dd41": {"en": "Clear feedback", "zh": "查清操作结果", "keep": false},
   "94278d2b82b0": {"en": "Pause v1 on the controller. Resume the same review with a typed voice command.", "zh": "用控制器暂停审核，再用文字模拟语音指令，接着审核 v1。", "keep": false},
   "c7aeda4292ef": {"en": "The log can’t confirm completion. Review v2 and authorize just the note.", "zh": "日志不能证明任务已经完成。核对 v2 后，你只批准添加备注。", "keep": false},
   "83fc6d4feb8b": {"en": "When the result is unknown, check the original request. Only the note was added.", "zh": "结果不明确时，查一下刚才的请求。你会看到备注已经加上，任务仍在进行。", "keep": false},
@@ -6846,7 +6846,7 @@
   "3d0251356187": {"en": "AI wants to close a task. The log still says “In progress.”", "zh": "AI 建议关闭任务，日志却写着「进行中」。", "keep": false},
   "a5e9c73c3432": {"en": "One task, two proposals", "zh": "同一项任务，两个版本的建议", "keep": false},
   "4cb4b9a9c4cf": {"en": "I made our team’s visual agenda, gap assessment, controller comparison and concept map. We still needed to identify who would benefit from a controller and for which task.", "zh": "我为团队制作了项目议程图、差距评估表、控制器对比表和概念图。有个问题还没解决：实体控制器能帮到谁，又适合哪些任务？", "keep": false},
-  "ae2e54b995d0": {"en": "I reviewed existing controls and how they were evaluated. I found no clear reason to favor custom hardware, so I designed the review process first.", "zh": "我查了已有的硬件和软件方案，也看了别人怎么评估它们。现有资料还不足以说明定制硬件有什么优势，所以我决定先设计审核流程。", "keep": false},
+  "ae2e54b995d0": {"en": "I reviewed existing controls and how they were evaluated. I found no clear reason to favor custom hardware, so I designed the review process first.", "zh": "我对照了现有的硬件、软件和评估方法，没找到足够的依据说明专用控制器更合适。于是我先想清楚一个问题：无论用什么设备，员工在批准前都需要看到什么？", "keep": false},
   "cf223c444a43": {"en": "Early email concept · Two inputs, one decision", "zh": "早期邮件构想 · 两种操作方式，同一个决定", "keep": false},
   "59944464f273": {"en": "Physical pad", "zh": "实体按键", "keep": false},
   "a14915dadd86": {"en": "On-screen control", "zh": "屏幕控件", "keep": false},
