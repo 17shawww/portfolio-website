@@ -3,7 +3,7 @@ import hashlib
 import struct
 import shutil
 import json
-from localize_site import render, CATALOG, PAGES, route, ORIGIN, ROOT, SOURCE
+from localize_site import CONTACTS, RESUMES, render, CATALOG, PAGES, route, ORIGIN, ROOT, SOURCE
 
 out = ROOT / "dist"
 pages = PAGES
@@ -52,7 +52,7 @@ assets.extend("assets/wmmp/inline/" + name + ".webp" for name in (
 assets += ["assets/wmmp/demo/" + name for name in case_demo]
 assets += ["assets/about/" + name for name in ("about.css", "portrait.webp", "portrait-small.webp", "model.webp", "footwear-sketch.webp", "sensory-garden-sketch.webp", "climb.webp", "detail.webp", "guitar.webp", "sim.webp", "snow.webp", "cat.webp", "steam-cs2.webp", "steam-apex.webp", "steam-wukong.webp", "steam-elden-ring.webp")]
 assets += ['mindaware.css', 'archive.css', 'reader.css', 'reader.js', 'navigate360.css', 'navigate360.js', 'portfolio-polish.css']
-assets += ["assets/about/yixiao-peng-resume.pdf"]
+assets.extend(RESUMES.values())
 assets += ['assets/navigate360/' + name + '.jpg' for name in ('home', 'goal', 'advisor', 'confirm', 'mobile-goal', 'mobile-confirm', 'confirmation-sketch', 'research-affinity', 'ued', 'confirmation-detail', 'success-storyboard')]
 
 
@@ -64,7 +64,7 @@ for name in pages + assets:
     if not source_path(name).is_file():
         raise FileNotFoundError(name)
 versions = {name: hashlib.sha256(source_path(name).read_bytes()).hexdigest()[:12]
-            for name in ["mindaware.css", "archive.css", "reader.css", "reader.js", "chakra.css", "chakra.js", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js", "localization.css", "i18n.js", "coming-soon.js", "ink-character.css", "ink-character.js", "assets/wmmp/editorial.css", "assets/about/about.css", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js", "navigate360.css", "navigate360.js", "portfolio-polish.css"]}
+            for name in [*RESUMES.values(), "mindaware.css", "archive.css", "reader.css", "reader.js", "chakra.css", "chakra.js", "styles.css", "site.js", "wmmp-case.css", "wmmp-case.js", "signature-motion.css", "signature-motion.js", "project-transitions.css", "project-transitions.js", "immersive-case.css", "immersive-case.js", "localization.css", "i18n.js", "coming-soon.js", "ink-character.css", "ink-character.js", "assets/wmmp/editorial.css", "assets/about/about.css", "lexflow.css", "lexflow-case.css", "lexflow-editorial.css", "lexflow-case.js", "navigate360.css", "navigate360.js", "portfolio-polish.css"]}
 # Rebuild generated output so an older case study/image cannot survive locally
 # or in a restored build cache. Source files outside dist are never removed.
 if out.is_symlink():
@@ -73,6 +73,9 @@ if out.exists():
     shutil.rmtree(out)
 out.mkdir()
 data = "window.portfolioTranslations=" + json.dumps(list(CATALOG.values()), ensure_ascii=False, separators=(",", ":")) + ";\n"
+contacts = {lang: dict(provider=provider, email=email, resume=f"/{RESUMES[lang]}?v={versions[RESUMES[lang]]}")
+            for lang, (provider, email) in CONTACTS.items()}
+data += "window.portfolioContacts=" + json.dumps(contacts) + ";\n"
 versions['i18n-data.js'] = hashlib.sha256(data.encode()).hexdigest()[:12]
 (out / 'i18n-data.js').write_text(data)
 for name in pages:

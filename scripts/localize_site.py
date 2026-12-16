@@ -24,15 +24,16 @@ def translated(s,lang):
     if key not in TRANSLATIONS:raise ValueError('Missing reviewed translation: '+key)
     return s if lang=='en' else s[:len(s)-len(s.lstrip())]+TRANSLATIONS[key]+s[len(s.rstrip()):]
 def route(page,lang):return ('/zh/' if lang=='zh' else '/')+('' if page=='index.html' and lang=='en' else page)
+CONTACTS = {
+    'en': ('gmail', 'pengyixiaoshaw@gmail.com'),
+    'zh': ('qq', '1277113023@qq.com'),
+}
+RESUMES = {'en': 'assets/about/yixiao-peng-resume.pdf', 'zh': 'assets/about/yixiao-peng-resume-zh.pdf'}
+
 def contact_emails_markup(language):
-    addresses = [('gmail', 'pengyixiaoshaw@gmail.com'), ('qq', '1277113023@qq.com')]
-    if language == 'zh':
-        addresses.reverse()
-    return ''.join(
-        f'<div class="contact-email" data-email="{provider}"><a class="email" href="mailto:{address}">'
-        f'{address} <span aria-hidden="true">↗</span></a></div>'
-        for provider, address in addresses
-    )
+    provider, address = CONTACTS[language]
+    return (f'<div class="contact-email" data-email="{provider}"><a class="email" href="mailto:{address}">'
+            f'{address} <span aria-hidden="true">↗</span></a></div>')
 
 def companion_markup():
     return ('<div class="ink-companion" aria-hidden="true" hidden>'
@@ -58,6 +59,8 @@ class LocalizedPage(HTMLParser):
         if t=='meta' and (a.get('name')=='description' or a.get('property') in ('og:title','og:description','og:image:alt')):a['content']=translated(a['content'],self.lang)
         if (t=='link' and a.get('rel')=='canonical') or (t=='meta' and a.get('property')=='og:url'):
             a['href' if t=='link' else 'content']=ORIGIN+route(self.page,self.lang)
+        if a.get('href') == RESUMES['en']:
+            a['href'] = RESUMES[self.lang]
         for key in ('href','src'):
             value=a.get(key,'')
             if not value or value.startswith(('#','/','http:','https:','mailto:','data:')):continue

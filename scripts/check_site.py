@@ -2,7 +2,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
-from localize_site import PAGES, ORIGIN, LISTING_ORDER
+from localize_site import CONTACTS, PAGES, ORIGIN, LISTING_ORDER
 from check_chakra import check_review
 ROOT=Path(__file__).resolve().parents[1]/'dist'
 class Page(HTMLParser):
@@ -37,6 +37,14 @@ if any(not ref.startswith('/') or ref.startswith('//') for ref in pages['404.htm
     raise ValueError('404 links must work from arbitrary nested paths')
 errors=[];checked=0
 for prefix, lang in (('', 'en'), ('zh/', 'zh')):
+    resume = '/assets/about/yixiao-peng-resume' + ('-zh' if lang == 'zh' else '') + '.pdf'
+    if [urlsplit(r).path for r in pages[prefix + 'about.html'].refs if '.pdf' in r] != [resume]:
+        errors.append(f'{prefix}about.html: incorrect resume for {lang}')
+    for page in PAGES:
+        refs = pages[prefix + page].refs
+        emails = [r for r in refs if r.startswith('mailto:')]
+        if (emails or 'contact' in pages[prefix + page].ids) and emails != ['mailto:' + CONTACTS[lang][1]]:
+            errors.append(f'{prefix}{page}: incorrect contact for {lang}')
     case = prefix + 'chakra.html'
     if case not in pages:
         errors.append(f'{case}: missing review page')
@@ -102,7 +110,7 @@ expected.update('assets/wmmp/demo/'+name for name in (
     'index.html', 'assets/index-ipdpVm6X.js', 'assets/index-DQ4IFDZL.css',
     'assets/login-industrial-C9ytOitd.png', 'assets/workbench-harbor-Bp7slw5B.png',
 ))
-expected.add('assets/about/yixiao-peng-resume.pdf')
+expected.update({'assets/about/yixiao-peng-resume.pdf', 'assets/about/yixiao-peng-resume-zh.pdf'})
 expected.update('assets/about/'+name for name in (
     'about.css', 'portrait.webp', 'portrait-small.webp', 'model.webp', 'footwear-sketch.webp', 'sensory-garden-sketch.webp',
     'climb.webp', 'detail.webp', 'guitar.webp', 'sim.webp', 'snow.webp', 'cat.webp', 'steam-cs2.webp', 'steam-apex.webp', 'steam-wukong.webp', 'steam-elden-ring.webp',

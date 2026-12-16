@@ -125,10 +125,15 @@
     busy=true;observer.disconnect();language=next;
     document.documentElement.lang=next==='zh'?'zh-Hans':'en';
     scan(document.documentElement);
-    const preferredEmail = document.querySelector(`[data-email="${next === 'zh' ? 'qq' : 'gmail'}"]`);
-    if (preferredEmail && preferredEmail !== preferredEmail.parentElement.firstElementChild) {
-      preferredEmail.parentElement.prepend(preferredEmail);
+    const contact = window.portfolioContacts[next];
+    const email = document.querySelector('.contact-email a.email');
+    if (email) {
+      email.parentElement.dataset.email = contact.provider;
+      email.href = 'mailto:' + contact.email;
+      email.firstChild.nodeValue = contact.email + ' ';
     }
+    const resume = document.querySelector('a.about-resume');
+    if (resume) resume.href = contact.resume;
     document.querySelectorAll('[data-language]').forEach(a=>{a.href=route(a.dataset.language)+location.hash;a.toggleAttribute('aria-current',a.dataset.language===next);if(a.dataset.language===next)a.setAttribute('aria-current','true');});
     const canonicalLink = document.querySelector('link[rel=canonical]');
     const canonicalURL = new URL(route(next), canonicalLink?.href || location.href).href;
