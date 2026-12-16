@@ -7,13 +7,13 @@
   // Editorial labels are separate from the descriptive alt text in each case.
   const labels = {
     "screen-dashboard.webp": ["Dashboard · Team concept", "工作台 · 团队设计稿"],
-    "screen-current-session.webp": ["Report for one session", "单次咨询报告"],
-    "screen-trends.webp": ["Session trends · Future concept", "多次咨询趋势 · 后续设想"],
+    "screen-current-session.webp": ["Report for one session", "单场会议报告"],
+    "screen-trends.webp": ["Session trends · Future concept", "多场会议趋势 · 后续设想"],
     "screen-improved-dashboard.webp": ["A second dashboard concept", "工作台的另一版设计"],
     "screen-calendar.webp": ["Weekly schedule · Full view", "完整周日历"],
     "screen-menus.webp": ["Add, schedule and edit", "添加资料、新建和修改预约"],
-    "ma-distribution.webp": ["Single session", "单次咨询"],
-    "ma-timeline.webp": ["Across sessions", "多次咨询"],
+    "ma-distribution.webp": ["Single session", "单场会议"],
+    "ma-timeline.webp": ["Across sessions", "多场会议"],
     "ma-overview.webp": ["Daily overview", "当天安排"],
     "ma-actions.webp": ["Appointment actions", "预约操作"],
     "ma-week.webp": ["Week view", "一周安排"],
