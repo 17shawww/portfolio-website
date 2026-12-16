@@ -1,7 +1,16 @@
 /* The fifth record closes the two-column home grid. */
 .home-page #main .plate.mindaware {grid-column:1/-1;display:grid;grid-template-columns:58% 1fr;align-items:center;gap:4%}
-#main .plate.mindaware .print {aspect-ratio:1200/630;background:#c5c7ed}
-#main .plate.mindaware .print img {width:100%;height:auto;box-shadow:none}
+:is(.work-page,.home-page) #main .plate.mindaware .print {
+  display:flex;align-items:center;justify-content:center;aspect-ratio:1.46;
+  background:linear-gradient(130deg,#edf0ff,#b3c2ed);
+}
+#main .plate.mindaware .print img {
+  width:74%;height:auto;object-fit:contain;box-shadow:0 10px 28px #152b6d22;
+}
+@media(max-width:760px){
+  :is(.work-page,.home-page) #main .plate.mindaware .print {aspect-ratio:1.27}
+  #main .plate.mindaware .print img {width:86%}
+}
 .home-page #main .plate.mindaware .caption {padding-top:0}
 @media(min-width:1040px){
   .home-page #main #case-guide {grid-template-columns:repeat(5,minmax(0,1fr));gap:2%}
